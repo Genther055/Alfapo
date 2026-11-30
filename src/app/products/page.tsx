@@ -56,8 +56,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Високоточний повноколірний друк ділових матеріалів, презентацій та комерційної документації на промислових машинах Konica Minolta. Чіткість найдрібніших шрифтів, насичені відтінки та видача готових накладів від 24 годин.",
     bannerImage: "/images/products/stationery-mockup.jpg",
-    videoSrc: "/videos/konica-digital.mp4",
-    posterSrc: "/videos/konica-digital-poster.jpg",
+    videoSrc: "/videos/production/konica-press-printing.mov",
+    posterSrc: "/videos/production/posters/konica-press-printing-poster.jpg",
     badge: "Терміново від 24 год",
     products: [
       {
@@ -142,10 +142,10 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     title: "Рекламно-презентаційна поліграфія",
     subtitle: "Представницькі матеріали, що підкреслюють статус компанії",
     leadText:
-      "Фірмові папки для документів, презентаційні каталоги продукції, корпоративні блокноти та настільні планінги. Створюємо комплексні набори для виставок, семінарів та ключових клієнтів.",
+      "Фірмові папки для документів, презентаційні каталоги продукції, корпоративні блокноти та настільні планінги. Створюємо набори для виставок, семінарів та партнерів.",
     bannerImage: "/images/branding/alfa-omega-showcase.png",
-    videoSrc: "/videos/packaging-line.mp4",
-    posterSrc: "/videos/packaging-line-poster.jpg",
+    videoSrc: "/videos/production/offset-production-line.mov",
+    posterSrc: "/videos/production/posters/offset-production-line-poster.jpg",
     badge: "Іміджевий стандарт",
     products: [
       {
@@ -231,8 +231,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Офіційні бланки суворої звітності, багатошарові самокопіювальні комплекти для логістики й складів, квитанції з захисною нумерацією та книги реєстрації наказів у відповідності до державних стандартів діловодства.",
     bannerImage: "/images/cases/luxury-hospitality.jpg",
-    videoSrc: "/videos/plant-hero.mp4",
-    posterSrc: "/videos/plant-hero-poster.jpg",
+    videoSrc: "/videos/production/business-records-stitching.mov",
+    posterSrc: "/videos/production/posters/business-records-stitching-poster.jpg",
     badge: "Звітність за ДСТУ",
     products: [
       {
@@ -284,19 +284,6 @@ const CATEGORIES_DATA: CategorySectionData[] = [
         image: "/images/branding/alfa-omega-showcase.png",
       },
       {
-        id: "young-banker-gift-sets",
-        name: "Подарункові набори «Школа юного банкіра»",
-        desc: "Фірмові дитячі блокноти для освітніх та презентаційних проєктів з інтерактивними завданнями з фінансової грамотності, пізнавальними інформаційними блоками та наборами тематичних наліпок.",
-        tags: ["Фінансова грамотність", "Інтерактивні завдання", "Стікери", "Освітні проєкти"],
-        specs: [
-          { label: "Формат", val: "А5, яскравий повноколірний друк 4+4" },
-          { label: "Комплектація", val: "Блокнот + стікерпак + диплом випускника" },
-          { label: "Палітурка", val: "Пружина або скоба, ламінована обкладинка" },
-        ],
-        image: "/images/cases/kids-books-games.png",
-        badge: "Освітній напрямок",
-      },
-      {
         id: "badges-lanyards-corp",
         name: "Бейджі та брендовані стрічки",
         desc: "Іменні бейджі для співробітників відділень та заходів. Надійні магнітні кліпси або шпильки, кишеньки зі зносостійкого ПВХ та текстильні брендовані стрічки (лан'ярди) з карабінами.",
@@ -341,8 +328,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Власна автоматична лінія виготовлення твердої палітурки 7БЦ. Випускаємо художні книги, ювілейні монографії, дипломні роботи, корпоративні хроніки та дорогі каталоги з золотим тисненням фольгою Kurz і шовковими стрічками-закладками (лясе).",
     bannerImage: "/images/products/hardcover-books-mockup.jpg",
-    videoSrc: "/videos/book-binding.mp4",
-    posterSrc: "/videos/book-binding-poster.jpg",
+    videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
+    posterSrc: "/videos/production/posters/hardcover-bookbinding-7bc-poster.jpg",
     badge: "Гарантія 10+ років",
     products: [
       {
@@ -428,8 +415,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Особливий напрямок мануфактури: випуск делікатних видань для психологів, коучів, центрів ментального здоров'я та корпоративного well-being. Приємні на дотик папери, надихаюча естетика, колоди карт у жорстких подарункових футлярах.",
     bannerImage: "/images/products/wellness-cards-mockup.jpg",
-    videoSrc: "/videos/hero-ambient.mp4",
-    posterSrc: "/videos/hero-ambient-poster.jpg",
+    videoSrc: "/videos/production/wellness-workbooks-printing.mov",
+    posterSrc: "/videos/production/posters/wellness-workbooks-printing-poster.jpg",
     badge: "Well-being напрямок",
     products: [
       {
@@ -527,8 +514,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Квартальні календарі з курсором для бухгалтерів та офісів, елегантні настільні перекидні будиночки, настінні художні календарі великих форматів А3/А2 та кишенькові ламіновані візитки-календарі.",
     bannerImage: "/images/products/calendars-planner-mockup.jpg",
-    videoSrc: "/videos/calendar-renz.mp4",
-    posterSrc: "/videos/calendar-renz-poster.jpg",
+    videoSrc: "/videos/production/luxury-notebooks-planners.mov",
+    posterSrc: "/videos/production/posters/luxury-notebooks-planners-poster.jpg",
     badge: "365 днів реклами",
     products: [
       {
@@ -589,8 +576,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Повний цикл виготовлення самоклейної маркувальної продукції: рулонна етикетка для автоматичних ліній розливу, стікерпаки з надсічкою Kiss-Cut, коробки зі щільного мікрогофрокартону та брендовані крафтові пакети з золотим тисненням.",
     bannerImage: "/images/capabilities/polypropylene-roll-labels.jpg",
-    videoSrc: "/videos/roll-label-vorey.mp4",
-    posterSrc: "/videos/roll-label-vorey-poster.jpg",
+    videoSrc: "/videos/production/roll-label-scorpio-vorey.mov",
+    posterSrc: "/videos/production/posters/roll-label-scorpio-vorey-poster.jpg",
     badge: "Власна лінія Konica Minolta",
     products: [
       {
@@ -676,8 +663,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Фінішне оздоблення, що перетворює звичайний відбиток на витвір поліграфічного мистецтва. Прецизійне гаряче тиснення золотою фольгою преміум-серій Kurz, об'ємні 3D-лаки, фігурна висічка штанцформами та бігування без заламування фарби.",
     bannerImage: "/images/branding/spirits-gold-foil.png",
-    videoSrc: "/videos/packaging-line.mp4",
-    posterSrc: "/videos/packaging-line-poster.jpg",
+    videoSrc: "/videos/production/hot-foil-stamping.mov",
+    posterSrc: "/videos/production/posters/hot-foil-stamping-poster.jpg",
     badge: "Німецька фольга Kurz",
     products: [
       {
@@ -738,8 +725,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Практичні та довговічні сувеніри з вашою фірмовою символікою. Комплектуємо подарункові набори разом із щоденниками та діловою поліграфією для партнерів, виставок та співробітників.",
     bannerImage: "/images/capabilities/mockup-delivery-box.jpg",
-    videoSrc: "/videos/plant-hero.mp4",
-    posterSrc: "/videos/plant-hero-poster.jpg",
+    videoSrc: "/videos/production/rigid-boxes-packaging.mov",
+    posterSrc: "/videos/production/posters/rigid-boxes-packaging-poster.jpg",
     badge: "Брендований мерч",
     products: [
       {
@@ -1160,16 +1147,23 @@ export default function ProductsPage() {
 
                 <div className="space-y-4 pt-5 border-t border-slate-200">
                   <span className="text-[11px] font-sans font-bold uppercase tracking-widest text-slate-400 block">
-                    ВІДДІЛ ПРОРАХУНКІВ ПОЛІГРАФІЇ
+                    ЗВ&apos;ЯЗОК З НАМИ
                   </span>
                   
-                  <div className="space-y-2 font-sans">
+                  <div className="space-y-2.5 font-sans">
                     <a
                       href="tel:+380689860016"
                       className="flex items-center gap-2.5 text-lg sm:text-xl font-bold text-slate-900 hover:text-edelvin-blue transition-colors"
                     >
                       <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
                       <span>+380 (68) 986-00-16</span>
+                    </a>
+                    <a
+                      href="tel:+380961793454"
+                      className="flex items-center gap-2.5 text-lg sm:text-xl font-bold text-slate-900 hover:text-edelvin-blue transition-colors"
+                    >
+                      <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
+                      <span>+380 (96) 179-34-54</span>
                     </a>
                   </div>
                 </div>
@@ -1186,7 +1180,7 @@ export default function ProductsPage() {
                 </div>
                 <div>
                   <span className="font-bold text-slate-900 block mb-1 text-[11px] uppercase tracking-wider">
-                    Виробничий комплекс:
+                    Наша локація:
                   </span>
                   <p className="text-slate-600">м. Вінниця, вул. 600-річчя, 17</p>
                 </div>

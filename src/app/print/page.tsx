@@ -239,7 +239,7 @@ const PRODUCTION_LINES = [
     specs: [
       "Рулонне нанесення: автоматичне маркування на лініях розливу та фасування замовника",
       "Цифрова контурна висічка Scorpio Vorey: довільні контури, заокруглення, складні форми",
-      "Основи: білий та прозорий поліпропілен, напівглянець, винний фактурний папір, металізована плівка",
+      "Основи: білий та прозорий поліпропілен, самоклейний напівглянець, металізована плівка",
       "Стійкість до вологи, конденсату, жирів, мастил та низьких температур морозильних камер",
       "Швидкісний запуск серійних SKU: зручно для тестування нових лінійок або ребрендингу",
     ],
@@ -348,8 +348,8 @@ export default function PrintPage() {
             <section className="relative pt-20 pb-20 md:pt-28 md:pb-28 border-b border-slate-200 overflow-hidden bg-slate-950 text-white">
         <div className="absolute inset-0 pointer-events-none opacity-25 mix-blend-screen filter contrast-125 brightness-95">
           <video
-            src="/videos/konica-digital.mp4"
-            poster="/videos/konica-digital-poster.jpg"
+            src="/videos/production/konica-press-printing.mov"
+            poster="/videos/production/posters/konica-press-printing-poster.jpg"
             autoPlay
             loop
             muted
@@ -458,8 +458,8 @@ export default function PrintPage() {
 
       {/* ВІДЕО НА ВСЮ ШИРИНУ: АВТОМАТИЗОВАНЕ СКРІПЛЕННЯ КАЛЕНДАРІВ ТА ПРУЖИННИЙ БЛОК */}
       <FullWidthVideoSection
-        videoSrc="/videos/calendar-renz.mp4"
-        posterSrc="/videos/calendar-renz-poster.jpg"
+        videoSrc="/videos/production/luxury-notebooks-planners.mov"
+        posterSrc="/videos/production/posters/luxury-notebooks-planners-poster.jpg"
         eyebrow="КОРПОРАТИВНІ ТА КВАРТАЛЬНІ КАЛЕНДАРІ"
         title="Швидкісна перфораційно-пружинна лінія RENZ"
         description="Промисловий монтаж металевої пружини Wire-O з ригелем для настінних перекидних та триблочних квартальних календарів. Висока продуктивність збирання тиражів від 50 до 10 000 примірників у стислі сезонні терміни."
@@ -524,8 +524,8 @@ export default function PrintPage() {
 
       {/* ВІДЕО НА ВСЮ ШИРИНУ: ДРУК НА KONICA MINOLTA ТА АВТОМАТИЧНА ПОДАЧА */}
       <FullWidthVideoSection
-        videoSrc="/videos/konica-digital.mp4"
-        posterSrc="/videos/konica-digital-poster.jpg"
+        videoSrc="/videos/production/konica-press-printing.mov"
+        posterSrc="/videos/production/posters/konica-press-printing-poster.jpg"
         eyebrow="ЦИФРОВИЙ КОМПЛЕКС KONICA MINOLTA"
         title="Швидкісний друк високої чіткості та автоматичний контроль"
         description="Флагманська продуктивність цифрового друку зі швидкістю понад 70 сторінок за хвилину. Тонер полімеризованого типу Simitri V забезпечує чіткі лінії креслень, соковиту плашку та глибокий матовий блиск без відблисків."
@@ -545,7 +545,7 @@ export default function PrintPage() {
             <div className="mb-14 pb-6 border-b border-slate-200">
               
               <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-slate-950 font-normal tracking-tight">
-                Ключові виробничі комплекси підприємства
+                Виробничі комплекси підприємства
               </h2>
             </div>
           </ScrollFadeIn>
@@ -668,7 +668,7 @@ export default function PrintPage() {
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-5">
               {[
                 { title: "Харчові продукти", desc: "Етикетка, пакування, картон", anchor: "/capabilities#food" },
-                { title: "Напої та алкоголь", desc: "Винна етикетка, тиснення", anchor: "/capabilities#drinks" },
+                { title: "Напої та соки", desc: "Поліпропіленова етикетка", anchor: "/capabilities#drinks" },
                 { title: "E-commerce", desc: "Брендовані коробки, стікери", anchor: "/capabilities#horeca" },
                 { title: "Косметика", desc: "Soft-Touch, вибірковий УФ", anchor: "/capabilities#nonfood" },
                 { title: "Фармація", desc: "Інструкції, блістери, пачки", anchor: "/capabilities#packaging" },

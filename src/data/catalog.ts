@@ -72,12 +72,6 @@ export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
     link: "/products#promo-print",
   },
   {
-    id: "ny-young-banker",
-    title: "Подарункові набори «Школа юного банкіра»",
-    image: "/images/products/square/young-banker-gift-set.jpg",
-    link: "/products#business-stationery",
-  },
-  {
     id: "ny-pens",
     title: "Фірмові ручки з нанесенням",
     image: "/images/products/square/luxury-boutique-souvenirs.jpg",
@@ -189,7 +183,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "1–2 робочих дні",
         minQty: 100,
         featured: true,
-        image: "/images/products/square/promo-business-cards.jpg",
+        image: "/images/catalog/promo-business-cards.jpg",
         badge: "Soft-Touch + Фольга",
       },
       {
@@ -201,7 +195,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "1–2 робочих дні",
         minQty: 100,
         featured: true,
-        image: "/images/products/square/promo-flyers.jpg",
+        image: "/images/catalog/promo-flyers.jpg",
         badge: "Konica Minolta",
       },
       {
@@ -213,7 +207,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "2–3 робочих дні",
         minQty: 50,
         featured: true,
-        image: "/images/products/square/promo-hangers.jpg",
+        image: "/images/catalog/promo-hangers.jpg",
         badge: "З вирубним гачком",
       },
       {
@@ -224,7 +218,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Фігурні рекламні воблери на гнучкій пластиковій ніжці та шельфтокери з бігуванням для полиць супермаркетів і аптек.",
         turnaround: "2–3 робочих дні",
         minQty: 50,
-        image: "/images/products/square/promo-wobblers.jpg",
+        image: "/images/catalog/promo-wobblers.jpg",
         badge: "POS-матеріали",
       },
       {
@@ -235,7 +229,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Ліфлети з 1 чи 2 фальцями гармошка чи намотка. Автоматичне бігування та фальцювання Horizon до 10 фальців.",
         turnaround: "2–3 робочих дні",
         minQty: 50,
-        image: "/images/products/square/promo-booklets.jpg",
+        image: "/images/catalog/promo-booklets.jpg",
         badge: "До 10 фальців",
       },
       {
@@ -246,7 +240,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Формати А3, А2, А1, А0. Інтер'єрний та офсетний друк стійкими пігментними фарбами високої роздільної здатності.",
         turnaround: "1–2 робочих дні",
         minQty: 1,
-        image: "/images/products/square/promo-posters.jpg",
+        image: "/images/catalog/promo-posters.jpg",
         badge: "1440 DPI",
       },
       {
@@ -258,7 +252,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "1–2 робочих дні",
         minQty: 10,
         featured: true,
-        image: "/images/products/square/promo-certificates.jpg",
+        image: "/images/catalog/promo-certificates.jpg",
         badge: "Дизайнерський папір",
       },
       {
@@ -269,7 +263,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Перфорація відривного корінця, наскрізна змінна нумерація, захисні фонові сітки та QR-коди для сканування.",
         turnaround: "1–2 робочих дні",
         minQty: 100,
-        image: "/images/products/square/promo-tickets.jpg",
+        image: "/images/catalog/promo-tickets.jpg",
         badge: "Змінні дані",
       },
       {
@@ -280,7 +274,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Нанесення захисного скретч-шару під монетку, генерація унікальних промокодів та пін-кодів для акцій.",
         turnaround: "3–4 робочих дні",
         minQty: 500,
-        image: "/images/products/square/promo-scratch-cards.jpg",
+        image: "/images/catalog/promo-scratch-cards.jpg",
         badge: "Скретч-покриття",
       },
     ],
@@ -299,7 +293,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Формат А4 на європейському папері 80–100 г/м², сумісному з усіма типами офісних лазерних і струменевих принтерів.",
         turnaround: "1–2 робочих дні",
         minQty: 200,
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/catalog/corp-letterheads.jpg",
         badge: "Сертифікований папір",
       },
       {
@@ -311,7 +305,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "1–2 робочих дні",
         minQty: 100,
         featured: true,
-        image: "/images/products/stationery-mockup.jpg",
+        image: "/images/catalog/corp-banking-blanks.jpg",
         badge: "Банківські бланки",
       },
       {
@@ -323,7 +317,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–5 робочих днів",
         minQty: 20,
         featured: true,
-        image: "/images/products/hardcover-books-mockup.jpg",
+        image: "/images/catalog/corp-vip-notebooks.jpg",
         badge: "VIP-серія",
       },
       {
@@ -335,7 +329,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–5 робочих днів",
         minQty: 20,
         featured: true,
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/catalog/corp-notebooks.jpg",
         badge: "Пружина / Тверда",
       },
       {
@@ -346,7 +340,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Розмір 90×90 мм. Проклеєні по одному краю або насипом у фірмовій картонній коробці-диспенсері.",
         turnaround: "2–3 робочих дні",
         minQty: 10,
-        image: "/images/packaging/box-botanica.png",
+        image: "/images/catalog/corp-cubes.jpg",
         badge: "Диспенсер",
       },
       {
@@ -357,7 +351,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Під документи А4. Цупкий картон 300–350 г/м², прорізи під візитку, варіанти з цільнокроєною або вклеєною кишенею.",
         turnaround: "3–4 робочих дні",
         minQty: 50,
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/catalog/corp-folders.jpg",
         badge: "Під формат А4",
       },
       {
@@ -368,7 +362,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Формати євро DL, С5, С4 з відривною силіконовою стрічкою, друк у 1–4 кольори або шовкодрук на дизайнерських паперах.",
         turnaround: "2–3 робочих дні",
         minQty: 100,
-        image: "/images/branding/horeca-local-branding.png",
+        image: "/images/catalog/corp-envelopes.jpg",
         badge: "Преміум конверти",
       },
       {
@@ -379,7 +373,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Іменні акрилові та пластикові бейджі з віконцем, металеві магнітні кріплення, брендовані стрічки (лан'ярди) з карабінами.",
         turnaround: "3–4 робочих дні",
         minQty: 25,
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/catalog/corp-badges.jpg",
         badge: "Брендовані стрічки",
       },
       {
@@ -390,7 +384,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Виготовлення круглих печаток та прямокутних штампів на автоматичних оснастках Trodat та Colop. Лазерне гравіювання захисної гуми.",
         turnaround: "1 робочий день",
         minQty: 1,
-        image: "/images/history/history-photo-1.jpg",
+        image: "/images/catalog/corp-stamps.jpg",
         badge: "Trodat / Colop",
       },
       {
@@ -401,7 +395,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Тверда коленкорова або бумвінілова обкладинка з тисненням золотом, вклейка бланків з захисними танкірними сітками, трудові книжки.",
         turnaround: "3–5 робочих днів",
         minQty: 20,
-        image: "/images/shop/registry-book.jpg",
+        image: "/images/catalog/corp-official-books.jpg",
         badge: "Держстандарт",
       },
     ],
@@ -421,7 +415,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "1–2 робочих дні",
         minQty: 50,
         featured: true,
-        image: "/images/labels/label-kvass.png",
+        image: "/images/catalog/labels-stickers.jpg",
         badge: "Raflatac / Ritrama",
       },
       {
@@ -433,7 +427,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–5 робочих днів",
         minQty: 500,
         featured: true,
-        image: "/images/production/roll-label-machine.png",
+        image: "/images/catalog/labels-roll-labels.jpg",
         badge: "AccurioLabel 400",
       },
       {
@@ -444,7 +438,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Рулонні самоклейні етикетки для термопринтерів, електронних ваг, логістичних операторів Нова Пошта, Rozetka та складського обліку.",
         turnaround: "1–2 робочих дні",
         minQty: 5,
-        image: "/images/shop/paper-reams.jpg",
+        image: "/images/catalog/labels-thermal-labels.jpg",
         badge: "Еко / Топ",
       },
       {
@@ -455,7 +449,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Для одягу, взуття, косметики та крафту. Свердління отворів, люверси, фігурна висічка, білий, крафтовий або дизайнерський картон.",
         turnaround: "2–3 робочих дні",
         minQty: 100,
-        image: "/images/labels/perfume-labels.png",
+        image: "/images/catalog/labels-tags.jpg",
         badge: "Фігурна висічка",
       },
       {
@@ -467,7 +461,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–4 робочих дні",
         minQty: 50,
         featured: true,
-        image: "/images/branding/packaging-mockup-line.png",
+        image: "/images/catalog/labels-shubers.jpg",
         badge: "Обічайки",
       },
       {
@@ -479,7 +473,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "4–6 робочих днів",
         minQty: 50,
         featured: true,
-        image: "/images/branding/packaging-mockup-line.png",
+        image: "/images/catalog/labels-boxes-srp.jpg",
         badge: "SRP & Showbox",
       },
       {
@@ -490,7 +484,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Екологічний бурий або вибілений крафт, кручені або плоскі ручки, нанесення логотипу в 1–4 кольори або тиснення металізованою фольгою.",
         turnaround: "3–5 робочих днів",
         minQty: 100,
-        image: "/images/packaging/bag-green-leaf.png",
+        image: "/images/catalog/labels-craft-bags.jpg",
         badge: "Крафт + Фольга",
       },
       {
@@ -501,7 +495,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Склейка лайнера з палітурним картоном товщиною до 3 мм. Преміальні подарункові бокси з ложементами, адвент-календарі та POS-дисплеї.",
         turnaround: "5–7 робочих днів",
         minQty: 50,
-        image: "/images/packaging/packaging-trio.png",
+        image: "/images/catalog/labels-kashering.jpg",
         badge: "Картон до 3 мм",
       },
     ],
@@ -521,7 +515,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "5–7 робочих днів",
         minQty: 10,
         featured: true,
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/catalog/pub-hardcover-books.jpg",
         badge: "7БЦ Horizon",
       },
       {
@@ -533,20 +527,8 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–5 робочих днів",
         minQty: 25,
         featured: true,
-        image: "/images/products/wellness-cards-mockup.jpg",
+        image: "/images/catalog/pub-wellbeing-workbooks.jpg",
         badge: "Wellbeing & МАК",
-      },
-      {
-        id: "young-banker-sets",
-        name: "Подарункові набори «Школа юного банкіра»",
-        slug: "young-banker",
-        category: "publishing",
-        shortDesc: "Фірмові дитячі блокноти для освітніх проєктів з інтерактивними завданнями з фінансової грамотності, пізнавальними блоками та тематичними наліпками.",
-        turnaround: "4–6 робочих днів",
-        minQty: 50,
-        featured: true,
-        image: "/images/cases/kids-books-games.png",
-        badge: "Освітні проєкти",
       },
       {
         id: "catalogs",
@@ -557,7 +539,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–5 робочих днів",
         minQty: 25,
         featured: true,
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/catalog/pub-catalogs.jpg",
         badge: "Євроскоба / КБС",
       },
       {
@@ -569,7 +551,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "4–6 робочих днів",
         minQty: 50,
         featured: true,
-        image: "/images/branding/carton-dieline-packaging.png",
+        image: "/images/catalog/pub-kids-print.jpg",
         badge: "Kids & Games",
       },
       {
@@ -580,7 +562,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Листовий друк Dominant 744 та Roland для періодики тиражами від 500 до 50 000+ примірників. Вигідна собівартість одиниці.",
         turnaround: "5–7 робочих днів",
         minQty: 500,
-        image: "/images/branding/wine-label-textured.png",
+        image: "/images/catalog/pub-offset-magazines.jpg",
         badge: "Dominant 744",
       },
       {
@@ -591,7 +573,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Виробництво бухгалтерських, кадрових, медичних, складських книг у твердій («то») та м'якій («мо») обкладинці з нумерацією сторінок і прошнуруванням.",
         turnaround: "2–4 робочих дні",
         minQty: 1,
-        image: "/images/shop/registry-book.jpg",
+        image: "/images/catalog/pub-notary-books.jpg",
         badge: "Тверда («то») / М'яка («мо»)",
       },
     ],
@@ -610,7 +592,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Натуральне бавовняне полотно, стійкі екосольвентні фарби без запаху, галерейна натяжка на дерев'яний підрамник.",
         turnaround: "1–2 робочих дні",
         minQty: 1,
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/catalog/large-canvas.jpg",
         badge: "Бавовняне полотно",
       },
       {
@@ -621,7 +603,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Литий вініл Frontlit 440–510 г/м², банерна сітка Mesh для вітрових навантажень. Проклейка підгинів, встановлення металевих люверсів.",
         turnaround: "1–2 робочих дні",
         minQty: 1,
-        image: "/images/branding/packaging-mockup-line.png",
+        image: "/images/catalog/large-banners.jpg",
         badge: "Frontlit / Mesh",
       },
       {
@@ -632,7 +614,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Основа з ПВХ-пластику 3–5 мм або композиту. Стійкість до перепадів температури, ультрафіолету та опадів. Настільні та фасадні рішення.",
         turnaround: "2–3 робочих дні",
         minQty: 1,
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/catalog/large-signage.jpg",
         badge: "Композит / ПВХ",
       },
       {
@@ -643,7 +625,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Алюмінієві касети 80×200 см, 100×200 см, 120×200 см із сумкою для транспортування. Полотно з блокаутом, що не просвічує.",
         turnaround: "1–2 робочих дні",
         minQty: 1,
-        image: "/images/branding/packaging-mockup-line.png",
+        image: "/images/catalog/large-rollups.jpg",
         badge: "Мобільні стенди",
       },
     ],
@@ -663,7 +645,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–5 робочих днів",
         minQty: 20,
         featured: true,
-        image: "/images/products/calendars-planner-mockup.jpg",
+        image: "/images/catalog/spec-calendars.jpg",
         badge: "Новорічна лінійка",
       },
       {
@@ -675,7 +657,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "2–4 робочих дні",
         minQty: 50,
         featured: true,
-        image: "/images/cases/luxury-boutique-souvenirs.jpg",
+        image: "/images/catalog/spec-souvenirs.jpg",
         badge: "Гравірування / УФ",
       },
       {
@@ -686,7 +668,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Візуальні постери для кімнат відпочинку, кухонь і бек-офісів: баланс роботи та відпочинку, цифрова гігієна, гімнастика для очей.",
         turnaround: "1–2 робочих дні",
         minQty: 1,
-        image: "/images/products/wellness-cards-mockup.jpg",
+        image: "/images/catalog/spec-wellbeing-posters.jpg",
         badge: "Зони відпочинку",
       },
       {
@@ -694,11 +676,11 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         name: "Меню для ресторанів та барів",
         slug: "restaurant-menus",
         category: "special",
-        shortDesc: "Шкіряні та оксамитові обкладинки з тисненням фольгою, водостійкі синтетичні папери, щільна матова ламінація Soft-Touch, винні карти.",
+        shortDesc: "Шкіряні та оксамитові обкладинки з тисненням фольгою, водостійкі синтетичні папери, щільна матова ламінація Soft-Touch, барні карти.",
         turnaround: "2–4 робочих дні",
         minQty: 5,
         featured: true,
-        image: "/images/branding/wine-label-textured.png",
+        image: "/images/catalog/spec-restaurant-menus.jpg",
         badge: "Luxury HoReCa",
       },
       {
@@ -710,7 +692,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–4 робочих дні",
         minQty: 25,
         featured: true,
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/catalog/spec-hospitality-suites.jpg",
         badge: "Hotel & Resort",
       },
       {
@@ -722,7 +704,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "Відправка в день замовлення",
         minQty: 1,
         featured: true,
-        image: "/images/branding/cosmetics-natural-line.png",
+        image: "/images/catalog/spec-sample-box.jpg",
         badge: "Зразки для B2B",
       },
     ],

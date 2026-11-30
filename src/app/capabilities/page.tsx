@@ -1077,7 +1077,7 @@ export default function CapabilitiesPage() {
                   <div className="p-6 bg-white border border-slate-200 rounded-xs space-y-2 hover:border-slate-950 transition-colors h-full">
                     <span className="font-serif text-xl text-slate-950 block">01 Нішева релевантність</span>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                      Харчові продукти • Винна продукція • HoReCa • Косметика • Фарма • Промисловість
+                      Харчові продукти • Побутова хімія • HoReCa • Косметика • Фарма • Промисловість
                     </p>
                   </div>
                 </ScrollFadeIn>

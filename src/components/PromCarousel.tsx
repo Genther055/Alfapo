@@ -94,9 +94,9 @@ export default function PromCarousel({
   return (
     <div className={`w-full ${className}`}>
       {/* Заголовок блоку: елегантна типографіка font-normal під стиль усього сайту та стрілки навігації */}
-      <div className="flex items-center justify-between gap-4 mb-4">
+      <div className="flex items-center justify-between gap-4 mb-5">
         <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-normal text-slate-950 tracking-tight">
-          «{title}»
+          {title}
         </h2>
 
         {/* Стрілки керування скролом */}
@@ -144,7 +144,7 @@ export default function PromCarousel({
         {items.map((item) => {
           const CardContent = (
             <div className="w-[140px] sm:w-[158px] md:w-[174px] shrink-0 bg-white border border-slate-200 hover:border-slate-400 hover:shadow-xs transition-all duration-200 rounded-lg p-2 sm:p-2.5 flex flex-col items-center justify-between text-center group cursor-pointer h-full">
-              {/* Фото товару — ідеальний квадрат як у блоці з шуберами, без порожніх білих смуг */}
+              {/* Фото товару – ідеальний квадрат як у блоці з шуберами, без порожніх білих смуг */}
               <div className="w-full aspect-square relative mb-2.5 rounded-md overflow-hidden bg-slate-100 group-hover:scale-103 transition-transform duration-300">
                 <Image
                   src={item.image}
@@ -156,8 +156,8 @@ export default function PromCarousel({
               </div>
 
               {/* Лише повний пропис назви товару без обрізання крапками */}
-              <div className="w-full min-h-[2.85rem] flex items-center justify-center">
-                <h3 className="text-[11px] sm:text-xs font-sans font-medium text-slate-900 group-hover:text-blue-600 transition-colors line-clamp-3 leading-tight">
+              <div className="w-full min-h-[3rem] flex items-center justify-center px-1">
+                <h3 className="text-[11px] sm:text-xs font-sans font-medium text-slate-900 group-hover:text-blue-600 transition-colors leading-tight text-center">
                   {item.title}
                 </h3>
               </div>

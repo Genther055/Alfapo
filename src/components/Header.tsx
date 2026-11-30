@@ -41,10 +41,10 @@ const PRODUCTION_DIRECTIONS: CatalogDirection[] = [
     title: "Етикетка, упаковка та наліпки",
     shortDesc: "Рулонний та листовий друк для автоматичних і ручних ліній нанесення",
     badge: "Raflatac • Будь-яка форма висічки",
-    specs: "Самоклейні папери, плівки, винний папір верже, захисні УФ-лаки",
+    specs: "Самоклейні папери, плівки, поліпропілен PP, захисні УФ-лаки",
     image: "/images/production/roll-label-machine.png",
     items: [
-      { name: "Рулонна етикетка", detail: "Для автоматичних аплікаторів, винні та харчові серії", minQty: "500 шт", turnaround: "2–3 дні", slug: "stickers" },
+      { name: "Рулонна етикетка", detail: "Для автоматичних аплікаторів, поліпропіленові та харчові серії", minQty: "500 шт", turnaround: "2–3 дні", slug: "stickers" },
       { name: "Листові наліпки та стікери", detail: "Папір Raflatac, плотерна контурна порізка під форму", minQty: "100 шт", turnaround: "24 год", slug: "stickers" },
       { name: "Картонні коробки та упаковка", detail: "Хром-ерзац, крафт-картон, висічка, склеювання на 1–3 точки", minQty: "200 шт", turnaround: "3–4 дні", slug: "boxes" },
       { name: "Етикетки на пляшки та банки", detail: "Вологостійкі клеї, стійкість до конденсату та тертя", minQty: "500 шт", turnaround: "2 дні", slug: "stickers" },
@@ -59,7 +59,7 @@ const PRODUCTION_DIRECTIONS: CatalogDirection[] = [
     shortDesc: "Класична тверда палітурка 7БЦ, м'яка обкладинка та ниткошвейка",
     badge: "7БЦ • PUR-клей • Ниткошвейка НШС",
     specs: "Палітурний картон 1.5–3.0 мм, лясе, каптал, золоте тиснення фольгою",
-    image: "/images/branding/wine-label-textured.png",
+    image: "/images/catalog/pub-hardcover-books.jpg",
     items: [
       { name: "Книги у твердій палітурці 7БЦ", detail: "Ниткошвейний блок, прямий або круглений корінець, лясе", minQty: "50 шт", turnaround: "5–7 днів", slug: "books-hardcover" },
       { name: "Книги у м'якій обкладинці PUR", detail: "Високоміцний поліуретановий клей, розгортання на 180°", minQty: "50 шт", turnaround: "3–4 дні", slug: "books-soft" },
@@ -95,7 +95,7 @@ const PRODUCTION_DIRECTIONS: CatalogDirection[] = [
     specs: "Харчопром, Напої, HoReCa, Фарма, Косметика, Агро, договори та казначейство",
     image: "/images/branding/carton-dieline-packaging.png",
     items: [
-      { name: "Харчова та винна поліграфія", detail: "Серійні етикетки для лінійок продукції, термочеки", minQty: "500 шт", turnaround: "2–3 дні", slug: "stickers" },
+      { name: "Харчова та промислова поліграфія", detail: "Серійні етикетки для лінійок продукції, термочеки", minQty: "500 шт", turnaround: "2–3 дні", slug: "stickers" },
       { name: "Ресторанні меню HoReCa", detail: "Вологостійка матова ламінація, пружинне кріплення, сети", minQty: "10 шт", turnaround: "24–48 год", slug: "menu" },
       { name: "Фармацевтичні інструкції та пачки", detail: "Друк на тонкому папері 45–60 г/м², точна дрібна висічка", minQty: "1000 шт", turnaround: "3–4 дні", slug: "boxes" },
       { name: "Брендовані елементи E-commerce", detail: "Стікери безпеки, пакувальний скотч, вкладки в замовлення", minQty: "200 шт", turnaround: "24 год", slug: "stickers" },
