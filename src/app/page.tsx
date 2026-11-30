@@ -692,6 +692,13 @@ export default function HomePage() {
                         <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
                         <span>+380 (68) 986-00-16</span>
                       </a>
+                      <a
+                        href="tel:+380961793454"
+                        className="text-lg sm:text-xl font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
+                      >
+                        <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
+                        <span>+380 (96) 179-34-54</span>
+                      </a>
                     </div>
                   </div>
 

@@ -79,6 +79,9 @@ export default function Footer() {
               <a href="tel:+380689860016" className="text-slate-200 hover:text-edelvin-blue block font-semibold transition-colors text-sm">
                 +380 (68) 986-00-16
               </a>
+              <a href="tel:+380961793454" className="text-slate-200 hover:text-edelvin-blue block font-semibold transition-colors text-sm">
+                +380 (96) 179-34-54
+              </a>
               <span className="text-slate-500 text-[11px] block">print@edelvin.com.ua</span>
             </div>
           </div>

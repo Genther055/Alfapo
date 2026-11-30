@@ -50,11 +50,32 @@ export default function PromCarousel({
     });
   };
 
+  const handleItemClick = (e: React.MouseEvent, itemTitle: string) => {
+    e.preventDefault();
+    const contactSection =
+      document.getElementById("direct-contact") ||
+      document.getElementById("quote-request") ||
+      document.getElementById("inquiry");
+
+    if (contactSection) {
+      contactSection.scrollIntoView({ behavior: "smooth" });
+      const messageInput = contactSection.querySelector("textarea") as HTMLTextAreaElement | null;
+      if (messageInput) {
+        messageInput.value = `Доброго дня! Цікавить розрахунок вартості: «${itemTitle}».`;
+        const ev = new Event("input", { bubbles: true });
+        messageInput.dispatchEvent(ev);
+        messageInput.focus();
+      }
+    } else {
+      window.location.href = `/#direct-contact`;
+    }
+  };
+
   return (
     <div className={`w-full ${className}`}>
-      {/* Заголовок блоку: лише назва «...» та стрілки навігації, без бейджів, без посилання переглянути всі */}
-      <div className="flex items-center justify-between gap-4 mb-3">
-        <h2 className="text-xl sm:text-2xl md:text-3xl font-serif font-bold text-slate-900 tracking-tight">
+      {/* Заголовок блоку: елегантна типографіка font-normal під стиль усього сайту та стрілки навігації */}
+      <div className="flex items-center justify-between gap-4 mb-4">
+        <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-normal text-slate-950 tracking-tight">
           «{title}»
         </h2>
 
@@ -65,7 +86,7 @@ export default function PromCarousel({
             onClick={() => scroll("left")}
             disabled={!canScrollLeft}
             aria-label="Гортати вліво"
-            className={`w-8 h-8 rounded-full border border-slate-300 flex items-center justify-center transition-all ${
+            className={`w-9 h-9 rounded-full border border-slate-300 flex items-center justify-center transition-all ${
               canScrollLeft
                 ? "bg-white hover:bg-slate-100 text-slate-800 shadow-xs cursor-pointer"
                 : "bg-slate-100 text-slate-300 cursor-not-allowed"
@@ -78,7 +99,7 @@ export default function PromCarousel({
             onClick={() => scroll("right")}
             disabled={!canScrollRight}
             aria-label="Гортати вправо"
-            className={`w-8 h-8 rounded-full border border-slate-300 flex items-center justify-center transition-all ${
+            className={`w-9 h-9 rounded-full border border-slate-300 flex items-center justify-center transition-all ${
               canScrollRight
                 ? "bg-white hover:bg-slate-100 text-slate-800 shadow-xs cursor-pointer"
                 : "bg-slate-100 text-slate-300 cursor-not-allowed"
@@ -119,14 +140,15 @@ export default function PromCarousel({
             </div>
           );
 
-          return item.link ? (
-            <Link key={item.id} href={item.link} className="block shrink-0">
+          return (
+            <button
+              key={item.id}
+              type="button"
+              onClick={(e) => handleItemClick(e, item.title)}
+              className="block shrink-0 text-left bg-transparent border-none p-0 cursor-pointer"
+            >
               {CardContent}
-            </Link>
-          ) : (
-            <div key={item.id} className="block shrink-0">
-              {CardContent}
-            </div>
+            </button>
           );
         })}
       </div>

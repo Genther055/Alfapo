@@ -44,31 +44,31 @@ export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
   {
     id: "ny-cash-boxes",
     title: "Подарункові кашировані бокси",
-    image: "/images/branding/alfa-omega-showcase.png",
+    image: "/images/products/alfa-omega-rigid-box.jpg",
     link: "/products#labels-packaging",
   },
   {
     id: "ny-craft-bags",
     title: "Крафтові пакети з тисненням",
-    image: "/images/packaging/bag-green-leaf.png",
+    image: "/images/products/alfa-omega-craft-bag.jpg",
     link: "/products#labels-packaging",
   },
   {
     id: "ny-cards-foil",
     title: "Новорічні вітальні листівки",
-    image: "/images/cases/gift-box-cards.png",
+    image: "/images/products/alfa-omega-greeting-cards.jpg",
     link: "/products#promo-print",
   },
   {
     id: "ny-shubers",
     title: "Шубери та святкові обічайки",
-    image: "/images/branding/packaging-mockup-line.png",
+    image: "/images/products/alfa-omega-packaging-sleeve.jpg",
     link: "/products#labels-packaging",
   },
   {
     id: "ny-hangers",
     title: "Хенгери для подарункових наборів",
-    image: "/images/labels/label-kvass.png",
+    image: "/images/products/alfa-omega-bottle-hanger.jpg",
     link: "/products#promo-print",
   },
   {
@@ -108,25 +108,25 @@ export const WELLBEING_MENTAL_ITEMS: PromCarouselItem[] = [
   {
     id: "wb-posters",
     title: "Плакати для зон відпочинку",
-    image: "/images/products/wellness-cards-mockup.jpg",
+    image: "/images/products/alfa-omega-mindfulness-posters.jpg",
     link: "/products#wellness-prints",
   },
   {
     id: "wb-notebooks",
     title: "Мотиваційні блокноти підтримки",
-    image: "/images/products/hardcover-books-mockup.jpg",
+    image: "/images/products/stationery-mockup.jpg",
     link: "/products#wellness-prints",
   },
   {
     id: "wb-trackers",
     title: "Трекери звичок, сну та балансу",
-    image: "/images/products/wellness-cards-mockup.jpg",
+    image: "/images/products/alfa-omega-tracker-notepad.jpg",
     link: "/products#wellness-prints",
   },
   {
     id: "wb-thanks-cards",
     title: "Набори карток вдячності «Дякую»",
-    image: "/images/cases/gift-box-cards.png",
+    image: "/images/products/alfa-omega-gratitude-cards.jpg",
     link: "/products#wellness-prints",
   },
   {
@@ -138,7 +138,7 @@ export const WELLBEING_MENTAL_ITEMS: PromCarouselItem[] = [
   {
     id: "wb-mak-cards",
     title: "Метафоричні карти (МАК-колоди)",
-    image: "/images/products/wellness-cards-mockup.jpg",
+    image: "/images/products/alfa-omega-mac-cards.jpg",
     link: "/products#wellness-prints",
   },
   {
@@ -162,13 +162,13 @@ export const WELLBEING_MENTAL_ITEMS: PromCarouselItem[] = [
   {
     id: "wb-packaging",
     title: "Пакування з теплими стікерами",
-    image: "/images/packaging/bag-coffee.png",
+    image: "/images/products/alfa-omega-eco-packaging.jpg",
     link: "/products#labels-packaging",
   },
   {
     id: "wb-stickers",
     title: "Ресурсні стікерпаки",
-    image: "/images/branding/carton-dieline-packaging.png",
+    image: "/images/products/alfa-omega-sticker-sheets.jpg",
     link: "/products#wellness-prints",
   },
 ];
