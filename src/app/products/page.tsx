@@ -25,6 +25,7 @@ import {
   X
 } from "lucide-react";
 import FullWidthVideoSection from "@/components/FullWidthVideoSection";
+import ProductionVideoPlayer from "@/components/ProductionVideoPlayer";
 
 interface ProductCardData {
   id: string;
@@ -45,6 +46,7 @@ interface CategorySectionData {
   videoSrc?: string;
   posterSrc?: string;
   badge: string;
+  processName?: string;
   products: ProductCardData[];
 }
 
@@ -56,9 +58,10 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Високоточний повноколірний друк ділових матеріалів, презентацій та комерційної документації на промислових машинах Konica Minolta. Чіткість найдрібніших шрифтів, насичені відтінки та видача готових накладів від 24 годин.",
     bannerImage: "/images/products/stationery-mockup.jpg",
-    videoSrc: "/videos/production/konica-press-printing.mov",
+    videoSrc: "/videos/production/konica-press-printing.mp4",
     posterSrc: "/videos/production/posters/konica-press-printing-poster.jpg",
     badge: "Терміново від 24 год",
+    processName: "Друк Konica Minolta AccurioPress",
     products: [
       {
         id: "business-cards",
@@ -144,9 +147,10 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Фірмові папки для документів, презентаційні каталоги продукції, корпоративні блокноти та настільні планінги. Створюємо набори для виставок, семінарів та партнерів.",
     bannerImage: "/images/branding/alfa-omega-showcase.png",
-    videoSrc: "/videos/production/offset-production-line.mov",
+    videoSrc: "/videos/production/offset-production-line.mp4",
     posterSrc: "/videos/production/posters/offset-production-line-poster.jpg",
     badge: "Іміджевий стандарт",
+    processName: "Офсетний комплекс Dominant: листова подача",
     products: [
       {
         id: "corporate-folders",
@@ -231,9 +235,10 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Офіційні бланки суворої звітності, багатошарові самокопіювальні комплекти для логістики й складів, квитанції з захисною нумерацією та книги реєстрації наказів у відповідності до державних стандартів діловодства.",
     bannerImage: "/images/cases/luxury-hospitality.jpg",
-    videoSrc: "/videos/production/business-records-stitching.mov",
+    videoSrc: "/videos/production/business-records-stitching.mp4",
     posterSrc: "/videos/production/posters/business-records-stitching-poster.jpg",
     badge: "Звітність за ДСТУ",
+    processName: "Ниткошвейне скріплення журналів та папок",
     products: [
       {
         id: "carbonless-forms",
@@ -331,6 +336,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
     posterSrc: "/videos/production/posters/hardcover-bookbinding-7bc-poster.jpg",
     badge: "Гарантія 10+ років",
+    processName: "Автоматична лінія твердої палітурки 7БЦ",
     products: [
       {
         id: "hardcover-7bc-luxury",
@@ -415,9 +421,10 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Особливий напрямок мануфактури: випуск делікатних видань для психологів, коучів, центрів ментального здоров'я та корпоративного well-being. Приємні на дотик папери, надихаюча естетика, колоди карт у жорстких подарункових футлярах.",
     bannerImage: "/images/products/wellness-cards-mockup.jpg",
-    videoSrc: "/videos/production/wellness-workbooks-printing.mov",
+    videoSrc: "/videos/production/wellness-workbooks-printing.mp4",
     posterSrc: "/videos/production/posters/wellness-workbooks-printing-poster.jpg",
     badge: "Well-being напрямок",
+    processName: "Повноколірний друк воркбуків та щоденників",
     products: [
       {
         id: "mindful-workbooks",
@@ -514,9 +521,10 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Квартальні календарі з курсором для бухгалтерів та офісів, елегантні настільні перекидні будиночки, настінні художні календарі великих форматів А3/А2 та кишенькові ламіновані візитки-календарі.",
     bannerImage: "/images/products/calendars-planner-mockup.jpg",
-    videoSrc: "/videos/production/luxury-notebooks-planners.mov",
+    videoSrc: "/videos/production/luxury-notebooks-planners.mp4",
     posterSrc: "/videos/production/posters/luxury-notebooks-planners-poster.jpg",
     badge: "365 днів реклами",
+    processName: "Палітурка та тиснення оксамитових планінгів",
     products: [
       {
         id: "quarterly-calendars",
@@ -576,9 +584,10 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Повний цикл виготовлення самоклейної маркувальної продукції: рулонна етикетка для автоматичних ліній розливу, стікерпаки з надсічкою Kiss-Cut, коробки зі щільного мікрогофрокартону та брендовані крафтові пакети з золотим тисненням.",
     bannerImage: "/images/capabilities/polypropylene-roll-labels.jpg",
-    videoSrc: "/videos/production/roll-label-scorpio-vorey.mov",
+    videoSrc: "/videos/production/roll-label-scorpio-vorey.mp4",
     posterSrc: "/videos/production/posters/roll-label-scorpio-vorey-poster.jpg",
     badge: "Власна лінія Konica Minolta",
+    processName: "Контурна висічка етикетки Scorpio Vorey",
     products: [
       {
         id: "roll-labels-auto",
@@ -663,9 +672,10 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Фінішне оздоблення, що перетворює звичайний відбиток на витвір поліграфічного мистецтва. Прецизійне гаряче тиснення золотою фольгою преміум-серій Kurz, об'ємні 3D-лаки, фігурна висічка штанцформами та бігування без заламування фарби.",
     bannerImage: "/images/branding/spirits-gold-foil.png",
-    videoSrc: "/videos/production/hot-foil-stamping.mov",
+    videoSrc: "/videos/production/hot-foil-stamping.mp4",
     posterSrc: "/videos/production/posters/hot-foil-stamping-poster.jpg",
     badge: "Німецька фольга Kurz",
+    processName: "Гаряче тиснення золотою фольгою Kurz",
     products: [
       {
         id: "foil-hot-stamping",
@@ -725,9 +735,10 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Практичні та довговічні сувеніри з вашою фірмовою символікою. Комплектуємо подарункові набори разом із щоденниками та діловою поліграфією для партнерів, виставок та співробітників.",
     bannerImage: "/images/capabilities/mockup-delivery-box.jpg",
-    videoSrc: "/videos/production/rigid-boxes-packaging.mov",
+    videoSrc: "/videos/production/rigid-boxes-packaging.mp4",
     posterSrc: "/videos/production/posters/rigid-boxes-packaging-poster.jpg",
     badge: "Брендований мерч",
+    processName: "Каширування та збирання преміум-коробок",
     products: [
       {
         id: "branded-pens-laser",
@@ -1021,25 +1032,26 @@ export default function ProductsPage() {
                 </div>
               </div>
 
-              {/* КОРОТКЕ ВІДЕО ВИРОБНИЦТВА: СПРАВА (ЧИСТЕ БЕЗ ТЕКСТОВИХ ОВЕРЛЕЇВ) */}
-              <div className="lg:col-span-6 relative aspect-16/10 rounded-sm overflow-hidden bg-slate-950 border border-slate-200 group shadow-lg order-2">
+              {/* ІНТЕРАКТИВНИЙ ВІДЕОПЛЕЄР ВИРОБНИЦТВА (УНІВЕРСАЛЬНИЙ H.264 MP4 З КНОПКАМИ КЕРУВАННЯ) */}
+              <div className="lg:col-span-6 flex flex-col justify-center order-2">
                 {cat.videoSrc ? (
-                  <video
-                    src={cat.videoSrc}
-                    poster={cat.posterSrc || cat.bannerImage}
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700 ease-out"
+                  <ProductionVideoPlayer
+                    videoSrc={cat.videoSrc}
+                    posterSrc={cat.posterSrc || cat.bannerImage}
+                    title={cat.title}
+                    processName={cat.processName || cat.badge}
+                    badge="Відео процесу наживо"
                   />
                 ) : (
-                  <Image
-                    src={cat.bannerImage}
-                    alt={cat.title}
-                    fill
-                    className="object-cover group-hover:scale-102 transition-transform duration-700 ease-out"
-                  />
+                  <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden bg-slate-950 border border-slate-700/80 shadow-2xl group">
+                    <Image
+                      src={cat.bannerImage}
+                      alt={cat.title}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-cover group-hover:scale-102 transition-transform duration-700 ease-out"
+                    />
+                  </div>
                 )}
               </div>
 

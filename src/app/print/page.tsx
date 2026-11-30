@@ -348,7 +348,7 @@ export default function PrintPage() {
             <section className="relative pt-20 pb-20 md:pt-28 md:pb-28 border-b border-slate-200 overflow-hidden bg-slate-950 text-white">
         <div className="absolute inset-0 pointer-events-none opacity-25 mix-blend-screen filter contrast-125 brightness-95">
           <video
-            src="/videos/production/konica-press-printing.mov"
+            src="/videos/production/konica-press-printing.mp4"
             poster="/videos/production/posters/konica-press-printing-poster.jpg"
             autoPlay
             loop
@@ -458,7 +458,7 @@ export default function PrintPage() {
 
       {/* ВІДЕО НА ВСЮ ШИРИНУ: АВТОМАТИЗОВАНЕ СКРІПЛЕННЯ КАЛЕНДАРІВ ТА ПРУЖИННИЙ БЛОК */}
       <FullWidthVideoSection
-        videoSrc="/videos/production/luxury-notebooks-planners.mov"
+        videoSrc="/videos/production/luxury-notebooks-planners.mp4"
         posterSrc="/videos/production/posters/luxury-notebooks-planners-poster.jpg"
         eyebrow="КОРПОРАТИВНІ ТА КВАРТАЛЬНІ КАЛЕНДАРІ"
         title="Швидкісна перфораційно-пружинна лінія RENZ"
@@ -524,7 +524,7 @@ export default function PrintPage() {
 
       {/* ВІДЕО НА ВСЮ ШИРИНУ: ДРУК НА KONICA MINOLTA ТА АВТОМАТИЧНА ПОДАЧА */}
       <FullWidthVideoSection
-        videoSrc="/videos/production/konica-press-printing.mov"
+        videoSrc="/videos/production/konica-press-printing.mp4"
         posterSrc="/videos/production/posters/konica-press-printing-poster.jpg"
         eyebrow="ЦИФРОВИЙ КОМПЛЕКС KONICA MINOLTA"
         title="Швидкісний друк високої чіткості та автоматичний контроль"

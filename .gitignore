@@ -34,9 +34,8 @@ public/extracted_pptx/
 scripts/
 scratch/
 
-# Large 4K video source binaries (exceeds GitHub 100MB limit; posters are tracked)
+# Large 4K video source binaries
 public/videos/production/*.mov
 public/videos/production/*.MOV
-public/videos/production/*.mp4
-!public/videos/production/posters/
+public/videos/production/*-web.mp4
 
