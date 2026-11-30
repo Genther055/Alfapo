@@ -3,9 +3,10 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { CATALOG_CLUSTERS } from "@/data/catalog";
+import { CATALOG_CLUSTERS, NEW_YEAR_GIFT_ITEMS, WELLBEING_MENTAL_ITEMS } from "@/data/catalog";
 import { Search, ArrowRight, Sparkles, Filter, CheckCircle2, ArrowUpRight } from "lucide-react";
 import ProductCarousel, { CarouselItem } from "@/components/ProductCarousel";
+import PromCarousel from "@/components/PromCarousel";
 
 // Вибрані серійні етикетки для інтерактивної каруселі
 const LABEL_SHOWCASE_ITEMS: CarouselItem[] = [
@@ -205,7 +206,29 @@ export default function CatalogPage() {
 
       <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 py-12">
 
-                {/* КАРУСЕЛЬ 1: СЕРІЙНІ ЛІНІЙКИ ЕТИКЕТОК SKU                  */}
+        {/* СПЕЦІАЛІЗОВАНА КАРУСЕЛЬ 1 (PROM-STYLE): НОВОРІЧНА ТА ПОДАРУНКОВА ПОЛІГРАФІЯ */}
+        <section className="pb-10 pt-2 border-b border-slate-200">
+          <PromCarousel
+            title="Новорічна та подарункова поліграфія"
+            subtitle="Квартальні календарі, настільні будиночки, VIP-блокноти, подарункові бокси з ложементом, крафтові пакети та святкові листівки"
+            badgeText="Сезонні замовлення"
+            items={NEW_YEAR_GIFT_ITEMS}
+            viewAllLink="/products#calendars-planning"
+          />
+        </section>
+
+        {/* СПЕЦІАЛІЗОВАНА КАРУСЕЛЬ 2 (PROM-STYLE): МЕНТАЛЬНЕ ЗДОРОВ'Я ТА WELLBEING-ПРОГРАМИ */}
+        <section className="py-10 border-b border-slate-200">
+          <PromCarousel
+            title="Турбота про команду, ментальне здоров’я та Wellbeing"
+            subtitle="Пам’ятки та гайди самодопомоги, постери для зон відпочинку, мотиваційні блокноти, трекери звичок, картки вдячності та МАК"
+            badgeText="HR & Wellbeing"
+            items={WELLBEING_MENTAL_ITEMS}
+            viewAllLink="/products#wellness-prints"
+          />
+        </section>
+
+        {/* КАРУСЕЛЬ 3: СЕРІЙНІ ЛІНІЙКИ ЕТИКЕТОК SKU */}
                 <section className="py-14 sm:py-18 border-b border-slate-200">
           <ProductCarousel
             eyebrow="Серійний рулонний друк"
