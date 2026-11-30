@@ -189,7 +189,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "1–2 робочих дні",
         minQty: 100,
         featured: true,
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/products/square/promo-business-cards.jpg",
         badge: "Soft-Touch + Фольга",
       },
       {
@@ -201,7 +201,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "1–2 робочих дні",
         minQty: 100,
         featured: true,
-        image: "/images/branding/horeca-local-branding.png",
+        image: "/images/products/square/promo-flyers.jpg",
         badge: "Konica Minolta",
       },
       {
@@ -213,7 +213,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "2–3 робочих дні",
         minQty: 50,
         featured: true,
-        image: "/images/labels/label-kvass.png",
+        image: "/images/products/square/promo-hangers.jpg",
         badge: "З вирубним гачком",
       },
       {
@@ -224,7 +224,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Фігурні рекламні воблери на гнучкій пластиковій ніжці та шельфтокери з бігуванням для полиць супермаркетів і аптек.",
         turnaround: "2–3 робочих дні",
         minQty: 50,
-        image: "/images/branding/packaging-mockup-line.png",
+        image: "/images/products/square/promo-wobblers.jpg",
         badge: "POS-матеріали",
       },
       {
@@ -235,7 +235,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Ліфлети з 1 чи 2 фальцями гармошка чи намотка. Автоматичне бігування та фальцювання Horizon до 10 фальців.",
         turnaround: "2–3 робочих дні",
         minQty: 50,
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/products/square/promo-booklets.jpg",
         badge: "До 10 фальців",
       },
       {
@@ -246,7 +246,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Формати А3, А2, А1, А0. Інтер'єрний та офсетний друк стійкими пігментними фарбами високої роздільної здатності.",
         turnaround: "1–2 робочих дні",
         minQty: 1,
-        image: "/images/branding/packaging-mockup-line.png",
+        image: "/images/products/square/promo-posters.jpg",
         badge: "1440 DPI",
       },
       {
@@ -258,7 +258,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "1–2 робочих дні",
         minQty: 10,
         featured: true,
-        image: "/images/products/stationery-mockup.jpg",
+        image: "/images/products/square/promo-certificates.jpg",
         badge: "Дизайнерський папір",
       },
       {
@@ -269,7 +269,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Перфорація відривного корінця, наскрізна змінна нумерація, захисні фонові сітки та QR-коди для сканування.",
         turnaround: "1–2 робочих дні",
         minQty: 100,
-        image: "/images/labels/label-kvass.png",
+        image: "/images/products/square/promo-tickets.jpg",
         badge: "Змінні дані",
       },
       {
@@ -280,7 +280,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Нанесення захисного скретч-шару під монетку, генерація унікальних промокодів та пін-кодів для акцій.",
         turnaround: "3–4 робочих дні",
         minQty: 500,
-        image: "/images/branding/packaging-mockup-line.png",
+        image: "/images/products/square/promo-scratch-cards.jpg",
         badge: "Скретч-покриття",
       },
     ],

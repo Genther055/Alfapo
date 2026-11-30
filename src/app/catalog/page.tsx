@@ -323,7 +323,7 @@ export default function CatalogPage() {
                     <div>
                       {/* Зображення виробу */}
                       {item.image && (
-                        <div className="relative aspect-[16/10] w-full bg-slate-50 overflow-hidden mb-4.5 rounded-xs border border-slate-100">
+                        <div className="relative aspect-square w-full bg-slate-50 overflow-hidden mb-4.5 rounded-xs border border-slate-100">
                           <Image
                             src={item.image}
                             alt={item.name}
