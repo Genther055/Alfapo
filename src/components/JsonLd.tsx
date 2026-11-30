@@ -22,7 +22,7 @@ export default function JsonLd() {
           "https://edelvin.com.ua/images/production/roll-label-machine.png",
           "https://edelvin.com.ua/images/team/team-office.jpg"
         ],
-        "telephone": "+380432550333",
+        "telephone": "+380689860016",
         "email": "print@edelvin.com.ua",
         "foundingDate": "1998-09-01",
         "description": "Виробничий комплекс замкнутого циклу площею 2 500 м² у Вінниці. Промисловий цифровий друк Konica Minolta AccurioPress C7090 Enhanced, палітурна мануфактура 7БЦ, виготовлення книг, рулонних етикеток, склад офісного паперу та канцелярії.",

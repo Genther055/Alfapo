@@ -262,19 +262,13 @@ export default function HomePage() {
           {/* КАРУСЕЛЬ 1: НОВОРІЧНА ТА ПОДАРУНКОВА ПОЛІГРАФІЯ */}
           <PromCarousel
             title="Новорічна та подарункова поліграфія"
-            subtitle="Квартальні календарі, настільні будиночки, VIP-блокноти, подарункові бокси з ложементом, крафтові пакети та святкові листівки"
-            badgeText="Сезонні замовлення"
             items={NEW_YEAR_GIFT_ITEMS}
-            viewAllLink="/catalog"
           />
 
           {/* КАРУСЕЛЬ 2: ТУРБОТА ПРО КОМАНДУ ТА МЕНТАЛЬНЕ ЗДОРОВ'Я */}
           <PromCarousel
             title="Турбота про команду, ментальне здоров’я та Wellbeing"
-            subtitle="Пам’ятки та гайди самодопомоги, постери для зон відпочинку, мотиваційні блокноти, трекери звичок, картки вдячності та МАК"
-            badgeText="HR & Wellbeing"
             items={WELLBEING_MENTAL_ITEMS}
-            viewAllLink="/products#wellness-prints"
           />
 
         </div>
@@ -692,25 +686,11 @@ export default function HomePage() {
                     </span>
                     <div className="flex flex-col gap-2 font-sans">
                       <a
-                        href="tel:+380432550333"
+                        href="tel:+380689860016"
                         className="text-lg sm:text-xl font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
                       >
                         <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                        <span>+38 (0432) 550-333</span>
-                      </a>
-                      <a
-                        href="tel:+380775153020"
-                        className="text-lg sm:text-xl font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
-                      >
-                        <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                        <span>+380 (77) 515 30 20</span>
-                      </a>
-                      <a
-                        href="tel:+380961793454"
-                        className="text-lg sm:text-xl font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
-                      >
-                        <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                        <span>+380 (96) 179 34 54</span>
+                        <span>+380 (68) 986-00-16</span>
                       </a>
                     </div>
                   </div>

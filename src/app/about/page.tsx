@@ -604,7 +604,7 @@ export default function AboutPage() {
             );
           })()}
 
-          {/* Інші напрямки виробництва — інтерактивні чисті картки */}
+          {/* Інші напрямки виробництва: інтерактивні чисті картки */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-10 border-t border-slate-200">
             {productionLines
               .map((line, idx) => ({ line, idx }))
@@ -664,7 +664,7 @@ export default function AboutPage() {
             </div>
           </ScrollFadeIn>
 
-          {/* 6 виробів без сірих плашок — чисті білі картки з ховером */}
+          {/* 6 виробів без сірих плашок: чисті білі картки з ховером */}
           <div className="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8">
             {productsList.map((prod, idx) => {
               const Icon = prod.accentIcon;

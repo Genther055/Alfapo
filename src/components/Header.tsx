@@ -92,7 +92,7 @@ const PRODUCTION_DIRECTIONS: CatalogDirection[] = [
     title: "Галузеві B2B-рішення під ринки",
     shortDesc: "Спеціалізована номенклатура: від сигнального зразка до серій SKU",
     badge: "Серійність десятків SKU • ПДВ 20%",
-    specs: "Харчопром, Напої, HoReCa, Фарма, Косметика, Агро — договори та казначейство",
+    specs: "Харчопром, Напої, HoReCa, Фарма, Косметика, Агро, договори та казначейство",
     image: "/images/branding/carton-dieline-packaging.png",
     items: [
       { name: "Харчова та винна поліграфія", detail: "Серійні етикетки для лінійок продукції, термочеки", minQty: "500 шт", turnaround: "2–3 дні", slug: "stickers" },
@@ -134,7 +134,7 @@ const PRODUCTION_DIRECTIONS: CatalogDirection[] = [
       { name: "Папки-реєстратори А4 75 мм", detail: "Важільний арочний механізм, металева окантовка", minQty: "1 шт", turnaround: "В наявності", slug: "folders" },
       { name: "Бухгалтерські книги та бланки", detail: "Товарно-транспортні накладні, авансові звіти, касові ордери", minQty: "10 шт", turnaround: "В наявності", slug: "blanks" },
       { name: "Паперові рушники та серветки", detail: "Рулонні 2-шарові для офісів та закладів HoReCa", minQty: "1 уп", turnaround: "В наявності", slug: "household" },
-      { name: "Sample Box — зразки матеріалів", detail: "Зразки паперів, картонів, плівок та видів ламінації друкарні", minQty: "1 шт", turnaround: "В наявності", slug: "sample-box" },
+      { name: "Sample Box, зразки матеріалів", detail: "Зразки паперів, картонів, плівок та видів ламінації друкарні", minQty: "1 шт", turnaround: "В наявності", slug: "sample-box" },
     ],
   },
 ];
@@ -272,10 +272,10 @@ export default function Header() {
                 <span>{t.header.banner}</span>
                 <span className="hidden md:inline text-slate-600 mx-2">|</span>
                 <a
-                  href="tel:+380432550333"
+                  href="tel:+380689860016"
                   className="hidden md:inline text-gold-200 hover:text-gold-300 font-medium transition-colors"
                 >
-                  +38 (0432) 550-333
+                  +380 (68) 986-00-16
                 </a>
               </div>
               <button

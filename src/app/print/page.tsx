@@ -799,25 +799,11 @@ export default function PrintPage() {
                   
                   <div className="flex flex-col gap-3 font-sans">
                     <a
-                      href="tel:+380432550333"
+                      href="tel:+380689860016"
                       className="flex items-center gap-3 text-lg sm:text-xl text-white hover:text-edelvin-blue font-bold transition-colors w-fit"
                     >
                       <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                      <span>+38 (0432) 550-333</span>
-                    </a>
-                    <a
-                      href="tel:+380775153020"
-                      className="flex items-center gap-3 text-lg sm:text-xl text-white hover:text-edelvin-blue font-bold transition-colors w-fit"
-                    >
-                      <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                      <span>+380 (77) 515 30 20</span>
-                    </a>
-                    <a
-                      href="tel:+380961793454"
-                      className="flex items-center gap-3 text-lg sm:text-xl text-white hover:text-edelvin-blue font-bold transition-colors w-fit"
-                    >
-                      <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                      <span>+380 (96) 179 34 54</span>
+                      <span>+380 (68) 986-00-16</span>
                     </a>
                   </div>
                 </div>

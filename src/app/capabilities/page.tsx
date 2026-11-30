@@ -360,7 +360,7 @@ export default function CapabilitiesPage() {
                     Повний цикл
                   </h3>
                   <p className="text-sm sm:text-base text-slate-600 font-normal mt-2 leading-relaxed">
-                    Від задуму — до готового продукту
+                    Від задуму до готового тиражу
                   </p>
                 </div>
               </ScrollFadeIn>
@@ -1131,7 +1131,7 @@ export default function CapabilitiesPage() {
                     під ваш продукт
                   </h2>
                   <p className="text-base sm:text-lg text-slate-300 font-normal mt-6 leading-relaxed">
-                    Надішліть макет або задачу — підберемо матеріал, формат, клей і запропонуємо оптимальний спосіб виробництва.
+                    Надішліть макет або задачу, і ми підберемо матеріал, формат, клей та спосіб виробництва.
                   </p>
                 </div>
               </ScrollFadeIn>
@@ -1143,18 +1143,11 @@ export default function CapabilitiesPage() {
                     <span className="text-slate-400 block text-xs uppercase tracking-wider mb-2">Телефон:</span>
                     <div className="flex flex-col gap-3">
                       <a
-                        href="tel:+380775153020"
+                        href="tel:+380689860016"
                         className="flex items-center gap-3 text-lg sm:text-xl text-white hover:text-edelvin-blue font-bold transition-colors w-fit"
                       >
                         <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                        <span>+380 (77) 515 30 20</span>
-                      </a>
-                      <a
-                        href="tel:+380961793454"
-                        className="flex items-center gap-3 text-lg sm:text-xl text-white hover:text-edelvin-blue font-bold transition-colors w-fit"
-                      >
-                        <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                        <span>+380 (96) 179 34 54</span>
+                        <span>+380 (68) 986-00-16</span>
                       </a>
                     </div>
                   </div>

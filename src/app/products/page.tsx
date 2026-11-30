@@ -571,7 +571,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       {
         id: "pocket-calendars",
         name: "Ламіновані кишенькові календарі (100×70 мм)",
-        desc: "Компактний роздатковий промо-матеріал: на лицьовій стороні реклама ваших послуг, на зворотній — річна календарна сітка. Обов'язкове заокруглення чотирьох кутів і щільна ламінація 100–250 мкм.",
+        desc: "Роздатковий промо-матеріал: на лицьовій стороні реклама послуг, а на звороті надрукована річна календарна сітка. Заокруглення чотирьох кутів і ламінація 100–250 мкм.",
         tags: ["100×70 мм", "Заокруглені кути", "Ламінація 250 мкм", "Масовий наклад"],
         specs: [
           { label: "Матеріал", val: "Цупкий картон 350 г/м²" },
@@ -836,7 +836,7 @@ export default function ProductsPage() {
             </h1>
 
             <p className="text-base sm:text-lg md:text-xl text-slate-300 font-light leading-relaxed max-w-3xl">
-              Повний виробничий цикл у Вінниці: оперативний листовий друк для бізнесу, рекламна поліграфія, діловий документообіг, класична тверда палітурка 7БЦ, психологічні воркбуки та серійна рулонна етикетка. Без посередників — прямі ціни та гарантія технолога.
+              Повний виробничий цикл у Вінниці: оперативний листовий друк для бізнесу, рекламна поліграфія, діловий документообіг, класична тверда палітурка 7БЦ, психологічні воркбуки та серійна рулонна етикетка. Без посередників, прямі ціни та перевірка технолога.
             </p>
 
             {/* Швидкі виробничі метрики */}
@@ -882,11 +882,11 @@ export default function ProductsPage() {
           <div className="flex items-center gap-3 text-xs font-sans">
             <span className="text-slate-500">Консультація чергового інженера:</span>
             <a
-              href="tel:+380432550333"
+              href="tel:+380689860016"
               className="font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-1.5"
             >
               <Phone className="w-3.5 h-3.5 text-edelvin-blue" />
-              <span>+38 (0432) 550-333</span>
+              <span>+380 (68) 986-00-16</span>
             </a>
           </div>
         </div>
@@ -978,10 +978,10 @@ export default function ProductsPage() {
               <div className="flex items-center justify-between text-xs font-sans">
                 <span className="text-slate-500">Прямий номер інженера:</span>
                 <a
-                  href="tel:+380432550333"
+                  href="tel:+380689860016"
                   className="font-bold text-slate-950 hover:text-edelvin-blue transition-colors"
                 >
-                  +38 (0432) 550-333
+                  +380 (68) 986-00-16
                 </a>
               </div>
               <button
@@ -1010,7 +1010,7 @@ export default function ProductsPage() {
             {/* ВЕРХНЯ ЕЛЕГАНТНА ПРЕЗЕНТАЦІЯ КОЛЕКЦІЇ (ОПИС ЗЛІВА, КОРОТКЕ ВІДЕО СПРАВА) */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center mb-16">
               
-              {/* ТЕКСТОВИЙ ОПИС КОЛЕКЦІЇ — ЗЛІВА */}
+              {/* ТЕКСТОВИЙ ОПИС КОЛЕКЦІЇ: ЗЛІВА */}
               <div className="lg:col-span-6 space-y-6 order-1">
                 <div>
                   <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-slate-950 tracking-tight leading-[1.12]">
@@ -1034,7 +1034,7 @@ export default function ProductsPage() {
                 </div>
               </div>
 
-              {/* КОРОТКЕ ВІДЕО ВИРОБНИЦТВА — СПРАВА (ЧИСТЕ БЕЗ ТЕКСТОВИХ ОВЕРЛЕЇВ) */}
+              {/* КОРОТКЕ ВІДЕО ВИРОБНИЦТВА: СПРАВА (ЧИСТЕ БЕЗ ТЕКСТОВИХ ОВЕРЛЕЇВ) */}
               <div className="lg:col-span-6 relative aspect-16/10 rounded-sm overflow-hidden bg-slate-950 border border-slate-200 group shadow-lg order-2">
                 {cat.videoSrc ? (
                   <video
@@ -1165,27 +1165,11 @@ export default function ProductsPage() {
                   
                   <div className="space-y-2 font-sans">
                     <a
-                      href="tel:+380432550333"
+                      href="tel:+380689860016"
                       className="flex items-center gap-2.5 text-lg sm:text-xl font-bold text-slate-900 hover:text-edelvin-blue transition-colors"
                     >
                       <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                      <span>+38 (0432) 550-333</span>
-                    </a>
-                    
-                    <a
-                      href="tel:+380775153020"
-                      className="flex items-center gap-2.5 text-lg sm:text-xl font-bold text-slate-900 hover:text-edelvin-blue transition-colors"
-                    >
-                      <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                      <span>+380 (77) 515 30 20</span>
-                    </a>
-
-                    <a
-                      href="tel:+380961793454"
-                      className="flex items-center gap-2.5 text-lg sm:text-xl font-bold text-slate-900 hover:text-edelvin-blue transition-colors"
-                    >
-                      <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                      <span>+380 (96) 179 34 54</span>
+                      <span>+380 (68) 986-00-16</span>
                     </a>
                   </div>
                 </div>

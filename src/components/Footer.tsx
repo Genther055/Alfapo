@@ -74,26 +74,12 @@ export default function Footer() {
               ПРЯМІ КОНТАКТИ
             </span>
             
-            <div className="space-y-1">
-              <span className="text-slate-500 block text-[10px] uppercase font-bold">Відділ поліграфії:</span>
-              <a href="tel:+380689860016" className="text-slate-200 hover:text-edelvin-blue block font-semibold transition-colors">
-                +38 (068) 986-00-16
+            <div className="space-y-1.5">
+              <span className="text-slate-500 block text-[10px] uppercase font-bold">Відділ замовлень та розрахунків:</span>
+              <a href="tel:+380689860016" className="text-slate-200 hover:text-edelvin-blue block font-semibold transition-colors text-sm">
+                +380 (68) 986-00-16
               </a>
-              <span className="text-slate-500 text-[11px]">print@edelvin.com.ua</span>
-            </div>
-
-            <div className="space-y-1 pt-2 border-t border-white/10">
-              <span className="text-slate-500 block text-[10px] uppercase font-bold">Канцтовари та папір:</span>
-              <a href="tel:+380671841731" className="text-slate-200 hover:text-edelvin-blue block font-semibold transition-colors">
-                +38 (067) 184-17-31
-              </a>
-            </div>
-
-            <div className="space-y-1 pt-2 border-t border-white/10">
-              <span className="text-slate-500 block text-[10px] uppercase font-bold">Сервісний центр:</span>
-              <a href="tel:+380432550333" className="text-slate-200 hover:text-edelvin-blue block font-semibold transition-colors">
-                +38 (0432) 550-333
-              </a>
+              <span className="text-slate-500 text-[11px] block">print@edelvin.com.ua</span>
             </div>
           </div>
 

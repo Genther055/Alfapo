@@ -154,18 +154,11 @@ export default function ProductInquiryForm({
         <span className="font-bold text-slate-900">Або зв'яжіться з нами напряму:</span>
         <div className="flex flex-wrap items-center gap-6">
           <a
-            href="tel:+380432550333"
-            className="flex items-center gap-1.5 text-slate-950 font-bold hover:text-edelvin-blue transition-colors"
-          >
-            <Phone className="w-3.5 h-3.5 text-edelvin-blue" />
-            <span>+38 (0432) 550-333</span>
-          </a>
-          <a
             href="tel:+380689860016"
             className="flex items-center gap-1.5 text-slate-950 font-bold hover:text-edelvin-blue transition-colors"
           >
             <Phone className="w-3.5 h-3.5 text-edelvin-blue" />
-            <span>+38 (068) 986-00-16</span>
+            <span>+380 (68) 986-00-16</span>
           </a>
           <a
             href="mailto:print@edelvin.com.ua"
