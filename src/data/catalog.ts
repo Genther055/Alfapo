@@ -74,7 +74,7 @@ export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
   {
     id: "ny-young-banker",
     title: "Подарункові набори «Школа юного банкіра»",
-    image: "/images/products/square/kids-books-games.jpg",
+    image: "/images/products/square/young-banker-gift-set.jpg",
     link: "/products#business-stationery",
   },
   {

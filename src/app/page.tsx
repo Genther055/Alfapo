@@ -274,10 +274,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 2 ВІДЕО З ВИРОБНИЦТВА ПОВНОГО ЦИКЛУ ПІСЛЯ КАРУСЕЛЕЙ */}
-      <DualVideoSection />
-
-            {/* 2. СІТКА НАПРЯМІВ ВИРОБНИЦТВА (CAPABILITIES ARCHITECTURE) */}
+      {/* 2. СІТКА НАПРЯМІВ ВИРОБНИЦТВА (CAPABILITIES ARCHITECTURE) */}
             <section className="py-20 lg:py-28 border-b border-slate-200 bg-white">
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           

@@ -155,9 +155,9 @@ export default function PromCarousel({
                 />
               </div>
 
-              {/* Лише пропис назви товару */}
-              <div className="w-full">
-                <h3 className="text-xs sm:text-[13px] font-sans font-medium text-slate-800 group-hover:text-blue-600 transition-colors line-clamp-2 leading-snug">
+              {/* Лише повний пропис назви товару без обрізання крапками */}
+              <div className="w-full min-h-[2.85rem] flex items-center justify-center">
+                <h3 className="text-[11px] sm:text-xs font-sans font-medium text-slate-900 group-hover:text-blue-600 transition-colors line-clamp-3 leading-tight">
                   {item.title}
                 </h3>
               </div>
