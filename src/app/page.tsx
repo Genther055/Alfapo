@@ -3,11 +3,13 @@
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { CATALOG_CLUSTERS } from "@/data/catalog";
+import { CATALOG_CLUSTERS, NEW_YEAR_GIFT_ITEMS, WELLBEING_MENTAL_ITEMS } from "@/data/catalog";
 import { useLanguage } from "@/context/LanguageContext";
 import ScrollRevealText from "@/components/ScrollRevealText";
 import ProductCarousel, { CarouselItem } from "@/components/ProductCarousel";
 import FullWidthVideoSection from "@/components/FullWidthVideoSection";
+import PromCarousel from "@/components/PromCarousel";
+import DualVideoSection from "@/components/DualVideoSection";
 
 // Вибрані кейси для головної каруселі
 const HOME_CAROUSEL_ITEMS: CarouselItem[] = [
@@ -253,13 +255,33 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ФЛАГМАНСЬКЕ ВІДЕО ВИРОБНИЦТВА НА ВСЮ ШИРИНУ */}
-      <FullWidthVideoSection
-        videoSrc="/videos/plant-hero.mp4"
-        posterSrc="/videos/plant-hero-poster.jpg"
-        title="Автоматизовані лінії та індустріальні комплекси"
-        description="Повний цикл поліграфії без посередників: автоматична лінія виготовлення твердої палітурки 7БЦ, прецизійні ниткошвейні комплекси, цифровий рулонний друк та контурна висічка."
-      />
+      {/* СПЕЦІАЛІЗОВАНІ КАРУСЕЛІ PROM-STYLE: НОВОРІЧНА ТА WELLBEING ПОЛІГРАФІЯ */}
+      <section className="py-12 sm:py-16 bg-white border-b border-slate-200">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 space-y-12">
+          
+          {/* КАРУСЕЛЬ 1: НОВОРІЧНА ТА ПОДАРУНКОВА ПОЛІГРАФІЯ */}
+          <PromCarousel
+            title="Новорічна та подарункова поліграфія"
+            subtitle="Квартальні календарі, настільні будиночки, VIP-блокноти, подарункові бокси з ложементом, крафтові пакети та святкові листівки"
+            badgeText="Сезонні замовлення"
+            items={NEW_YEAR_GIFT_ITEMS}
+            viewAllLink="/catalog"
+          />
+
+          {/* КАРУСЕЛЬ 2: ТУРБОТА ПРО КОМАНДУ ТА МЕНТАЛЬНЕ ЗДОРОВ'Я */}
+          <PromCarousel
+            title="Турбота про команду, ментальне здоров’я та Wellbeing"
+            subtitle="Пам’ятки та гайди самодопомоги, постери для зон відпочинку, мотиваційні блокноти, трекери звичок, картки вдячності та МАК"
+            badgeText="HR & Wellbeing"
+            items={WELLBEING_MENTAL_ITEMS}
+            viewAllLink="/products#wellness-prints"
+          />
+
+        </div>
+      </section>
+
+      {/* 2 ВІДЕО З ВИРОБНИЦТВА ПОВНОГО ЦИКЛУ ПІСЛЯ КАРУСЕЛЕЙ */}
+      <DualVideoSection />
 
             {/* 2. СІТКА НАПРЯМІВ ВИРОБНИЦТВА (CAPABILITIES ARCHITECTURE) */}
             <section className="py-20 lg:py-28 border-b border-slate-200 bg-white">
