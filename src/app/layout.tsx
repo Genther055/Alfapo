@@ -8,7 +8,7 @@ import { LanguageProvider } from "@/context/LanguageContext";
 export const metadata: Metadata = {
   metadataBase: new URL("https://edelvin.com.ua"),
   title: {
-    default: "Друкарня Вінниця — ТОВ «Альфа і Омега» | Цифровий друк Konica Minolta 2500 м²",
+    default: "Друкарня Вінниця – ТОВ «Альфа і Омега» | Цифровий друк Konica Minolta 2500 м²",
     template: "%s | ТОВ «Альфа і Омега» (Вінниця)",
   },
   description:
@@ -51,8 +51,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "uk_UA",
     url: "https://edelvin.com.ua",
-    siteName: "ТОВ «Альфа і Омега» — Поліграфія та видавництво",
-    title: "Друкарня Вінниця — ТОВ «Альфа і Омега» | Цифровий друк Konica Minolta 2500 м²",
+    siteName: "ТОВ «Альфа і Омега» – Поліграфія та видавництво",
+    title: "Друкарня Вінниця – ТОВ «Альфа і Омега» | Цифровий друк Konica Minolta 2500 м²",
     description:
       "Виробничий комплекс цифрової поліграфії площею 2 500 м² у Вінниці. Промислова Konica Minolta AccurioPress C7090, ниткошвейний комплекс 7БЦ, рулонна етикетка, склад паперу. Безготівка з ПДВ.",
     images: [
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Друкарня Вінниця — ТОВ «Альфа і Омега»",
+    title: "Друкарня Вінниця – ТОВ «Альфа і Омега»",
     description:
       "Виробнича друкарня 2 500 м² у Вінниці. Офсетний та цифровий друк, книги 7БЦ, етикетка.",
     images: ["/images/production/plant-facade.png"],

@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     }
   }
 
-  const title = product ? `${product.name} — Друк та виготовлення у Вінниці` : "Поліграфічна продукція";
+  const title = product ? `${product.name} – Друк та виготовлення у Вінниці` : "Поліграфічна продукція";
   const description = product
     ? `${product.shortDesc} Мінімальний тираж від ${product.minQty} шт. Термін виконання: ${product.turnaround}. Виробничий комплекс ТОВ «Альфа і Омега» у Вінниці.`
     : "Поліграфічна продукція від виробника ТОВ «Альфа і Омега».";

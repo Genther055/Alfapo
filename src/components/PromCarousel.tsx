@@ -26,6 +26,7 @@ export default function PromCarousel({
   const scrollRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);
+  const [isPaused, setIsPaused] = useState(false);
 
   const checkScroll = () => {
     const el = scrollRef.current;
@@ -39,6 +40,25 @@ export default function PromCarousel({
     window.addEventListener("resize", checkScroll);
     return () => window.removeEventListener("resize", checkScroll);
   }, [items]);
+
+  // Автоматичний циклічний скролінг каруселі з паузою при наведенні або дотику
+  useEffect(() => {
+    if (isPaused) return;
+
+    const interval = setInterval(() => {
+      const el = scrollRef.current;
+      if (!el) return;
+
+      const cardWidth = 180;
+      if (el.scrollLeft >= el.scrollWidth - el.clientWidth - 15) {
+        el.scrollTo({ left: 0, behavior: "smooth" });
+      } else {
+        el.scrollBy({ left: cardWidth, behavior: "smooth" });
+      }
+    }, 3200);
+
+    return () => clearInterval(interval);
+  }, [isPaused, items]);
 
   const scroll = (direction: "left" | "right") => {
     const el = scrollRef.current;
@@ -110,24 +130,28 @@ export default function PromCarousel({
         </div>
       </div>
 
-      {/* Горизонтальна стрічка плиток: білий фон, тонка рамка, фото зверху, чистий пропис назви знизу */}
+      {/* Горизонтальна стрічка плиток: рівні квадратні фото без білих полів, плавний автоскрол */}
       <div
         ref={scrollRef}
         onScroll={checkScroll}
+        onMouseEnter={() => setIsPaused(true)}
+        onMouseLeave={() => setIsPaused(false)}
+        onTouchStart={() => setIsPaused(true)}
+        onTouchEnd={() => setIsPaused(false)}
         className="flex items-stretch gap-3 sm:gap-4 overflow-x-auto scroll-smooth pb-2 pt-1 px-0.5 no-scrollbar select-none"
         style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
       >
         {items.map((item) => {
           const CardContent = (
-            <div className="w-[136px] sm:w-[155px] md:w-[172px] shrink-0 bg-white border border-slate-200 hover:border-slate-400 hover:shadow-xs transition-all duration-200 rounded-lg p-2.5 sm:p-3 flex flex-col items-center justify-between text-center group cursor-pointer h-full">
-              {/* Фото товару */}
-              <div className="w-full aspect-square relative mb-2.5 rounded-md overflow-hidden bg-slate-50 flex items-center justify-center p-2 group-hover:scale-103 transition-transform duration-200">
+            <div className="w-[140px] sm:w-[158px] md:w-[174px] shrink-0 bg-white border border-slate-200 hover:border-slate-400 hover:shadow-xs transition-all duration-200 rounded-lg p-2 sm:p-2.5 flex flex-col items-center justify-between text-center group cursor-pointer h-full">
+              {/* Фото товару — ідеальний квадрат як у блоці з шуберами, без порожніх білих смуг */}
+              <div className="w-full aspect-square relative mb-2.5 rounded-md overflow-hidden bg-slate-100 group-hover:scale-103 transition-transform duration-300">
                 <Image
                   src={item.image}
                   alt={item.title}
                   fill
-                  sizes="(max-width: 640px) 136px, (max-width: 768px) 155px, 172px"
-                  className="object-contain p-1"
+                  sizes="(max-width: 640px) 140px, (max-width: 768px) 158px, 174px"
+                  className="object-cover"
                 />
               </div>
 

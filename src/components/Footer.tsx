@@ -75,7 +75,7 @@ export default function Footer() {
             </span>
             
             <div className="space-y-1.5">
-              <span className="text-slate-500 block text-[10px] uppercase font-bold">Відділ замовлень та розрахунків:</span>
+              <span className="text-slate-500 block text-[10px] uppercase font-bold">Зв'язок з нами:</span>
               <a href="tel:+380689860016" className="text-slate-200 hover:text-edelvin-blue block font-semibold transition-colors text-sm">
                 +380 (68) 986-00-16
               </a>
@@ -92,7 +92,7 @@ export default function Footer() {
         <div className="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs font-sans text-slate-500">
           <div>© {new Date().getFullYear()} ТОВ «Альфа і Омега». Всі права захищено.</div>
           <div className="flex gap-6">
-            <span>м. Вінниця, вул. 600-річчя, 17</span>
+            <span>Наша локація: м. Вінниця, вул. 600-річчя, 17</span>
             <span>Поліграфія замкнутого циклу</span>
           </div>
         </div>

@@ -162,7 +162,7 @@ export default function TeamPage() {
               </p>
             </div>
 
-            {/* Права колонка: Інтерактивний рубрикатор напрямів (як на референсі Hemlock: 01 — Sales, 02 — Operations...) */}
+            {/* Права колонка: Інтерактивний рубрикатор напрямів (як на референсі Hemlock: 01 – Sales, 02 – Operations...) */}
             <div className="lg:col-span-5 space-y-1.5 lg:pl-8 lg:border-l lg:border-slate-200 pt-2 lg:pt-6">
               <span className="font-sans text-[10px] font-bold uppercase tracking-widest text-slate-400 block mb-3">
                 ВІДДІЛИ ТА НАПРЯМКИ
@@ -182,7 +182,7 @@ export default function TeamPage() {
                   >
                     <div className="flex items-center gap-3">
                       <span className="font-sans text-xs text-slate-400">
-                        {dept.code} —
+                        {dept.code} –
                       </span>
                       <span>{dept.name}</span>
                     </div>

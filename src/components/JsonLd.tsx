@@ -74,7 +74,7 @@ export default function JsonLd() {
         "@type": "WebSite",
         "@id": "https://edelvin.com.ua/#website",
         "url": "https://edelvin.com.ua",
-        "name": "ТОВ «Альфа і Омега» — Виробнича друкарня Вінниця",
+        "name": "ТОВ «Альфа і Омега» – Виробнича друкарня Вінниця",
         "publisher": {
           "@id": "https://edelvin.com.ua/#organization"
         },

@@ -135,7 +135,7 @@ export const translations: Record<LanguageCode, Translations> = {
       missionTag: "НАША МІСІЯ",
       missionTitle: "Втілювати ідеї клієнтів у бездоганний паперовий продукт найвищої якості",
       missionDesc:
-        "Забезпечувати українські підприємства, державні установи, освітні заклади та авторів повним спектром надійних поліграфічних рішень — від одного авторського примірника до промислових накладів, зберігаючи чесну собівартість та максимальну відповідальність за результат.",
+        "Забезпечувати українські підприємства, державні установи, освітні заклади та авторів повним спектром надійних поліграфічних рішень – від одного авторського примірника до промислових накладів, зберігаючи чесну собівартість та максимальну відповідальність за результат.",
       visionTag: "ВІЗІЯ",
       visionTitle: "Поєднувати класичні традиції друкарства з провідними інноваціями",
       visionDesc:
@@ -143,7 +143,7 @@ export const translations: Record<LanguageCode, Translations> = {
       goalTag: "НАША МЕТА",
       goalTitle: "100% впевненість клієнта у бездоганних дедлайнах та якості",
       goalDesc:
-        "Наша мета — щоб кожен замовник був абсолютно спокійний за свій наклад. Ми беремо на себе всі виробничі та логістичні клопоти: від первинного аудиту макета до адресної доставки на склад клієнта власним транспортом.",
+        "Наша мета – щоб кожен замовник був абсолютно спокійний за свій наклад. Ми беремо на себе всі виробничі та логістичні клопоти: від первинного аудиту макета до адресної доставки на склад клієнта власним транспортом.",
       teamTitle: "46 майстрів друкарської справи",
       teamDesc: "Оператори промислових комплексів, інженери, палітурники, технологи та менеджери ТОВ «Альфа і Омега».",
       trustTag: "СТАНДАРТИ ТА ГАРАНТІЇ",
@@ -304,7 +304,7 @@ export const translations: Record<LanguageCode, Translations> = {
           year: "1998",
           month: "Вересень",
           title: "Заснування підприємства",
-          text: "Створення Торгового Дому «Альфа і Омега» у Вінниці. Стартовий напрямок — прямі оптові та роздрібні поставки паперу і канцелярських товарів для організацій та державних установ.",
+          text: "Створення Торгового Дому «Альфа і Омега» у Вінниці. Стартовий напрямок – прямі оптові та роздрібні поставки паперу і канцелярських товарів для організацій та державних установ.",
         },
         {
           year: "2000-ті",
@@ -316,7 +316,7 @@ export const translations: Record<LanguageCode, Translations> = {
           year: "2011",
           month: "Масштабування",
           title: "Виробничий комплекс по вул. 600-річчя, 17",
-          text: "Розбудова власного повноцінного виробничого комплексу площею 2,5 тис. м² (5500 м² інфраструктури). Запуск замкнутого циклу — від дизайну та додруку до готових книг у твердій палітурці 7БЦ.",
+          text: "Розбудова власного повноцінного виробничого комплексу площею 2,5 тис. м² (5500 м² інфраструктури). Запуск замкнутого циклу – від дизайну та додруку до готових книг у твердій палітурці 7БЦ.",
         },
         {
           year: "2015-2020",
@@ -343,9 +343,9 @@ export const translations: Record<LanguageCode, Translations> = {
     contactSection: {
       title: "Швидкий розрахунок тиражу від технолога",
       subtitle: "Надішліть параметри проєкту або файл макета. Черговий інженер-технолог підбере оптимальне обладнання та надішле точну специфікацію з калькуляцією вартості.",
-      phoneDept: "Відділ прорахунків поліграфії",
+      phoneDept: "Зв'язок з нами",
       emailDept: "Прийом макетів та технічних завдань",
-      addressDept: "Виробничий комплекс",
+      addressDept: "Наша локація",
       addressVal: "м. Вінниця, вул. 600-річчя, 17",
       form: {
         firstName: "Ім'я *",
@@ -413,7 +413,7 @@ export const translations: Record<LanguageCode, Translations> = {
       missionTag: "OUR MISSION",
       missionTitle: "Transforming customer ideas into flawless paper products of highest quality",
       missionDesc:
-        "Providing businesses, government institutions, publishers, and authors with comprehensive, reliable print solutions — from single bespoke copies to high-volume industrial editions with fair pricing and total quality accountability.",
+        "Providing businesses, government institutions, publishers, and authors with comprehensive, reliable print solutions – from single bespoke copies to high-volume industrial editions with fair pricing and total quality accountability.",
       visionTag: "VISION",
       visionTitle: "Combining classical printing craftsmanship with cutting-edge digital innovation",
       visionDesc:
@@ -421,7 +421,7 @@ export const translations: Record<LanguageCode, Translations> = {
       goalTag: "OUR GOAL",
       goalTitle: "100% client peace of mind regarding strict deadlines and precision quality",
       goalDesc:
-        "Our priority is ensuring every client feels completely assured. We handle all manufacturing, pre-press audits, and logistics — delivering directly to client warehouses via our dedicated fleet.",
+        "Our priority is ensuring every client feels completely assured. We handle all manufacturing, pre-press audits, and logistics – delivering directly to client warehouses via our dedicated fleet.",
       teamTitle: "46 Master Printers & Specialists",
       teamDesc: "Press operators, pre-press engineers, bookbinders, technicians, and account managers at LLC 'Alfa & Omega'.",
       trustTag: "STANDARDS & GUARANTEES",
@@ -685,7 +685,7 @@ export const translations: Record<LanguageCode, Translations> = {
       missionTag: "NASZA MISJA",
       missionTitle: "Przekształcać idee klientów w nienaganny produkt papierowy najwyższej jakości",
       missionDesc:
-        "Zapewnianie przedsiębiorstwom, instytucjom publicznym, wydawnictwom i autorom kompleksowych usług poligraficznych — od pojedynczych egzemplarzy po nakłady przemysłowe.",
+        "Zapewnianie przedsiębiorstwom, instytucjom publicznym, wydawnictwom i autorom kompleksowych usług poligraficznych – od pojedynczych egzemplarzy po nakłady przemysłowe.",
       visionTag: "WIZJA",
       visionTitle: "Łączenie klasycznych tradycji drukarskich z nowoczesnymi innowacjami",
       visionDesc:
@@ -732,7 +732,7 @@ export const translations: Record<LanguageCode, Translations> = {
         {
           num: "07",
           title: "Synergia technologii",
-          desc: "Optymalny podział zamówień: duże nakłady na maszynach offsetowych, a zlecenia ekspresowe i personalizowane — na druku cyfrowym.",
+          desc: "Optymalny podział zamówień: duże nakłady na maszynach offsetowych, a zlecenia ekspresowe i personalizowane – na druku cyfrowym.",
         },
         {
           num: "08",
@@ -957,7 +957,7 @@ export const translations: Record<LanguageCode, Translations> = {
       missionTag: "UNSERE MISSION",
       missionTitle: "Kundenideen in makellose Papierprodukte von höchster Qualität verwandeln",
       missionDesc:
-        "Unternehmen, Verlage, Bildungseinrichtungen und Autoren mit erstklassigen, verlässlichen Drucklösungen zu versorgen — vom signifikanten Einzelexemplar bis hin zu industriellen Großauflagen.",
+        "Unternehmen, Verlage, Bildungseinrichtungen und Autoren mit erstklassigen, verlässlichen Drucklösungen zu versorgen – vom signifikanten Einzelexemplar bis hin zu industriellen Großauflagen.",
       visionTag: "VISION",
       visionTitle: "Klassische Buchdrucktradition mit führenden digitalen Innovationen vereinen",
       visionDesc:

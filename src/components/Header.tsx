@@ -174,7 +174,7 @@ export default function Header() {
     let lastDirection: "up" | "down" | null = null;
 
     const onScroll = () => {
-      // Якщо відкрита шторка або модалка — нічого не ховаємо і не перемикаємо
+      // Якщо відкрита шторка або модалка – нічого не ховаємо і не перемикаємо
       if (isCatalogOpen || isRegionModalOpen || document.body.style.overflow === "hidden") return;
 
       const currentScrollY =
@@ -204,12 +204,12 @@ export default function Header() {
         return;
       }
 
-      // Накопичений скрол униз понад 12px — плавно ховаємо хедер (лише коли шторка не відкрита)
+      // Накопичений скрол униз понад 12px – плавно ховаємо хедер (лише коли шторка не відкрита)
       if (diff > 12) {
         setIsVisible(false);
         lastScrollY = currentScrollY;
       }
-      // Накопичений скрол угору понад 8px — плавно показуємо хедер
+      // Накопичений скрол угору понад 8px – плавно показуємо хедер
       else if (diff < -8) {
         setIsVisible(true);
         lastScrollY = currentScrollY;
@@ -220,7 +220,7 @@ export default function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, [isRegionModalOpen, isCatalogOpen]);
 
-  // Коли каталог відкрито — гарантуємо, що хедер завжди видимий на екрані
+  // Коли каталог відкрито – гарантуємо, що хедер завжди видимий на екрані
   useEffect(() => {
     if (isCatalogOpen) {
       setIsVisible(true);
