@@ -392,8 +392,8 @@ export default function HomePage() {
               <div className="space-y-4 group">
                 <div className="relative aspect-[4/3] bg-white overflow-hidden border border-slate-200 group-hover:border-slate-950 transition-colors rounded-xs shadow-xs">
                   <Image
-                    src="/images/capabilities/mockup-spirits-gold.jpg"
-                    alt="Серійні рулонні етикетки для скляної тари"
+                    src="/images/capabilities/polypropylene-roll-labels.jpg"
+                    alt="Поліпропіленові рулонні етикетки для ліній розливу"
                     fill
                     className="object-cover group-hover:scale-108 transition-transform duration-700 ease-out"
                   />
@@ -406,7 +406,7 @@ export default function HomePage() {
                     Рулонні етикетки для ліній розливу
                   </h4>
                   <p className="text-sm sm:text-base text-slate-700 font-normal leading-relaxed">
-                    AccurioLabel 400 + плотер Scorpio Vorey: нанесення на пляшки, флакони та банки. Стійкість до вологи, олій та глибокого холоду.
+                    AccurioLabel 400 + плотер Scorpio Vorey: нанесення на флакони, банки та пляшки. Стійкість до вологи, олій та стирання.
                   </p>
                 </div>
               </div>
@@ -442,34 +442,28 @@ export default function HomePage() {
         </div>
       </section>
 
-            {/* 3.5 ВИРОБНИЧИЙ КОМПЛЕКС ТА ПЛОЩА 2 500 М²                */}
+            {/* 3.5 ПІДГОТУЄМО РІШЕННЯ ПІД ВАШ ПРОДУКТ */}
             <section className="py-20 lg:py-28 border-b border-slate-200 bg-white">
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           <ScrollFadeIn>
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
               <div className="lg:col-span-5 space-y-6">
                 <span className="font-sans text-xs font-bold tracking-[0.25em] text-edelvin-blue uppercase block">
-                  ВЛАСНА ІНФРАСТРУКТУРА У ВІННИЦІ
+                  ТОВ «Торговий Дім «Альфа і Омега»
                 </span>
-                <h2 className="font-serif text-4xl sm:text-5xl font-normal text-slate-950 leading-tight">
-                  2 500 м² виробничих площ без посередників
+                <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-slate-950 leading-tight">
+                  Підготуємо рішення під ваш продукт
                 </h2>
                 <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
-                  ТОВ «Торговий Дім «Альфа і Омега» поєднує флагманські цифрові комплекси Konica Minolta, промислову рулонну лінію етикеток, палітурну мануфактуру 7БЦ Horizon, офсетне обладнання та великий склад сертифікованого офісного паперу й канцелярських товарів.
+                  Надішліть макет або задачу – підберемо матеріал, формат, клей і запропонуємо оптимальний спосіб виробництва.
                 </p>
-                <div className="pt-2 flex flex-col sm:flex-row gap-4 font-sans text-xs font-bold">
+                <div className="pt-2 font-sans text-xs font-bold">
                   <Link
                     href="/capabilities"
-                    className="px-7 py-3.5 bg-slate-950 text-white uppercase tracking-wider rounded-xs hover:bg-edelvin-blue transition-colors flex items-center justify-center gap-2"
+                    className="px-7 py-3.5 bg-slate-950 text-white uppercase tracking-wider rounded-xs hover:bg-edelvin-blue transition-colors inline-flex items-center justify-center gap-2"
                   >
                     <span>Технічні потужності B2B</span>
                     <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
-                  <Link
-                    href="/about"
-                    className="px-7 py-3.5 bg-white border border-slate-300 text-slate-900 uppercase tracking-wider rounded-xs hover:border-slate-950 hover:text-slate-950 transition-colors flex items-center justify-center"
-                  >
-                    <span>Історія та команда</span>
                   </Link>
                 </div>
               </div>
@@ -478,20 +472,11 @@ export default function HomePage() {
                 <div className="relative aspect-[16/10] w-full rounded-xs overflow-hidden border border-slate-200 shadow-xl group">
                   <Image
                     src="/images/production/plant-facade.png"
-                    alt="Виробничий комплекс ТОВ «Альфа і Омега» у Вінниці"
+                    alt="Виробничий комплекс ТОВ «ТД «Альфа і Омега» у Вінниці"
                     fill
                     sizes="(max-width: 1024px) 100vw, 60vw"
                     className="object-cover group-hover:scale-103 transition-transform duration-700 ease-out"
                   />
-                  <div className="absolute bottom-4 left-4 right-4 bg-slate-950/85 backdrop-blur-xs text-white p-4 rounded-xs text-xs font-sans flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
-                    <div>
-                      <span className="font-bold block text-sm">Виробничий комплекс ТОВ «Альфа і Омега»</span>
-                      <span className="text-slate-300 text-[11px]">м. Вінниця, вул. 600-річчя, 17 • Власний автопарк доставки</span>
-                    </div>
-                    <span className="text-edelvin-blue font-bold uppercase tracking-wider text-[11px]">
-                      5 500 м² інфраструктури
-                    </span>
-                  </div>
                 </div>
               </div>
             </div>

@@ -588,7 +588,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     subtitle: "Рулонний друк Konica Minolta AccurioLabel 400 та фігурна висічка",
     leadText:
       "Повний цикл виготовлення самоклейної маркувальної продукції: рулонна етикетка для автоматичних ліній розливу, стікерпаки з надсічкою Kiss-Cut, коробки зі щільного мікрогофрокартону та брендовані крафтові пакети з золотим тисненням.",
-    bannerImage: "/images/capabilities/mockup-spirits-gold.jpg",
+    bannerImage: "/images/capabilities/polypropylene-roll-labels.jpg",
     videoSrc: "/videos/roll-label-vorey.mp4",
     posterSrc: "/videos/roll-label-vorey-poster.jpg",
     badge: "Власна лінія Konica Minolta",
@@ -603,7 +603,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Клеї", val: "Стандартний акрил, посилений каучук, знімний" },
           { label: "Фініш", val: "Лакування, ламінація, фігурна плотерна висічка" },
         ],
-        image: "/images/capabilities/mockup-spirits-gold.jpg",
+        image: "/images/capabilities/polypropylene-roll-labels.jpg",
         badge: "Промисловий сектор",
       },
       {

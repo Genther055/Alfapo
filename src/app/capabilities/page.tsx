@@ -462,10 +462,10 @@ export default function CapabilitiesPage() {
             {/* Зразки продукції з паралакс-ефектом та збільшенням */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
               <ScrollParallaxCard
-                src="/images/capabilities/mockup-spirits-gold.jpg"
-                alt="Етикетка для міцних напоїв"
-                title="Етикетка для міцних напоїв"
-                sub="Вологостійка основа • Глибокий темний друк"
+                src="/images/capabilities/polypropylene-roll-labels.jpg"
+                alt="Поліпропіленова етикетка для флаконів"
+                title="Поліпропіленова етикетка для флаконів"
+                sub="Вологостійка поліпропіленова основа • Стійкий друк"
               />
               <ScrollParallaxCard
                 src="/images/capabilities/mockup-craft-distillery.jpg"
@@ -643,10 +643,10 @@ export default function CapabilitiesPage() {
             {/* Зразки продукції */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
               <ScrollParallaxCard
-                src="/images/capabilities/mockup-spirits-gold.jpg"
-                alt="Преміальна винна етикетка"
-                title="Преміальна винна етикетка"
-                sub="Винний фактурний папір • Тиснення золотом"
+                src="/images/capabilities/polypropylene-roll-labels.jpg"
+                alt="Поліпропіленова самоклейна етикетка"
+                title="Поліпропіленова самоклейна етикетка"
+                sub="Біла та прозора плівка • Рулонна висічка"
               />
               <ScrollParallaxCard
                 src="/images/capabilities/mockup-craft-distillery.jpg"
