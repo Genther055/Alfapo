@@ -301,8 +301,8 @@ export default function HomePage() {
             >
               <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[280px] overflow-hidden bg-slate-100">
                 <Image
-                  src="/images/products/wellness-cards-mockup.jpg"
-                  alt="Поліграфія для ментального здоров'я та підтримки команди"
+                  src="/images/seasonal/wellbeing-spotlight.jpg"
+                  alt="Набір карток вдячності «Дякую» для команди та Wellbeing"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 40vw, 25vw"
                   className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
