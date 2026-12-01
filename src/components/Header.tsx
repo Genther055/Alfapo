@@ -267,7 +267,9 @@ export default function Header() {
           <div className="bg-[#111111] text-white text-[11px] sm:text-xs py-2 px-4 transition-all border-b border-gold-400/20">
             <div className="w-full max-w-[1680px] mx-auto px-2 sm:px-6 flex items-center justify-between">
               <div className="flex-1 text-center font-light tracking-wide text-slate-300 truncate">
-                <span className="text-gold-300 font-medium">«Альфа і Омега»</span>
+                <span className="text-gold-300 font-medium">
+                  {lang === "UA" ? "«Альфа і Омега»" : "ALFA & OMEGA"}
+                </span>
                 <span className="mx-2 text-slate-500">•</span>
                 <span>{t.header.banner}</span>
                 <span className="hidden md:inline text-slate-600 mx-2">|</span>
@@ -376,11 +378,11 @@ export default function Header() {
               </nav>
             </div>
 
-            {/* ЦЕНТРАЛЬНА ЧАСТИНА: АЛЬФА І ОМЕГА В ОДНОМУ ШРИФТІ ТА КОЛЬОРІ */}
+            {/* ЦЕНТРАЛЬНА ЧАСТИНА: АЛЬФА І ОМЕГА (АБО ALFA & OMEGA ДЛЯ ІНОЗЕМНИХ МОВ) */}
             <div className="hidden md:flex items-center justify-center text-center px-2 lg:px-4 shrink min-w-0">
               <Link href="/" className="group inline-flex items-center gap-2">
                 <span className="font-serif text-lg sm:text-xl xl:text-2xl font-semibold tracking-[0.16em] sm:tracking-[0.2em] text-slate-950 uppercase group-hover:text-gold-700 transition-colors whitespace-nowrap">
-                  АЛЬФА І ОМЕГА
+                  {lang === "UA" ? "АЛЬФА І ОМЕГА" : "ALFA & OMEGA"}
                 </span>
                 <span className="hidden xl:inline-block w-1.5 h-1.5 rounded-full bg-gold-400"></span>
               </Link>
@@ -388,7 +390,7 @@ export default function Header() {
 
             {/* ПРАВА ЧАСТИНА: МОВА ТА РЕГІОН, ПОШУК, КЛІЄНТ, КОШИК */}
             <div className="flex items-center gap-1.5 sm:gap-2 shrink-0 ml-auto md:ml-0 pr-1 sm:pr-2">
-              {/* Перемикач мови та регіону доставки: відкриває вікно Welcome to Edelvin */}
+              {/* Перемикач мови та регіону доставки */}
               <button
                 type="button"
                 onClick={() => setIsRegionModalOpen(true)}
@@ -396,7 +398,18 @@ export default function Header() {
                 title="Оберіть мову та регіон доставки / Select Language & Region"
                 aria-label="Вибір мови та регіону доставки"
               >
-                <span>{lang} - {country.length > 8 ? country.slice(0, 7) + "…" : country}</span>
+                <span>
+                  {lang} -{" "}
+                  {lang === "UA"
+                    ? country.length > 8
+                      ? country.slice(0, 7) + "…"
+                      : country
+                    : lang === "EN"
+                    ? "GLOBAL"
+                    : lang === "PL"
+                    ? "POLSKA"
+                    : "DE"}
+                </span>
                 <ChevronDown className="w-2.5 h-2.5 text-slate-500" />
               </button>
 

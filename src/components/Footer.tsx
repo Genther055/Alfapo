@@ -1,8 +1,14 @@
+"use client";
+
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function Footer() {
+  const { lang } = useLanguage();
+  const brandName = lang === "UA" ? "АЛЬФА І ОМЕГА" : "ALFA & OMEGA";
+
   return (
     <footer className="bg-[#0c0e10] text-slate-400 text-xs py-20 border-t border-white/10">
       <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
@@ -14,14 +20,14 @@ export default function Footer() {
               <div className="relative w-12 h-12 shrink-0">
                 <Image
                   src="/images/ao-logo.png"
-                  alt="ТОВ «Альфа і Омега»"
+                  alt={brandName}
                   fill
                   className="object-contain transition-transform duration-200 group-hover:scale-105"
                 />
               </div>
               <div>
                 <span className="font-serif text-2xl sm:text-3xl font-normal tracking-[0.16em] text-white uppercase group-hover:text-edelvin-blue transition-colors block">
-                  АЛЬФА І ОМЕГА
+                  {brandName}
                 </span>
                 <span className="font-sans text-xs text-slate-400 uppercase tracking-[0.14em] block mt-0.5 font-medium">
                   Поліграфічний комплекс • Вінниця • З 1998 року
@@ -90,7 +96,10 @@ export default function Footer() {
 
         {/* Нижня лінія */}
         <div className="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs font-sans text-slate-500">
-          <div>© {new Date().getFullYear()} ТОВ «Альфа і Омега». Всі права захищено.</div>
+          <div>
+            © {new Date().getFullYear()}{" "}
+            {lang === "UA" ? "ТОВ «Альфа і Омега». Всі права захищено." : "ALFA & OMEGA. All rights reserved."}
+          </div>
           <div className="flex gap-6">
             <span>Наша локація: м. Вінниця, вул. 600-річчя, 17</span>
             <span>Поліграфія замкнутого циклу</span>
