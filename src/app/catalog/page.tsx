@@ -206,19 +206,21 @@ export default function CatalogPage() {
 
       <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 py-12">
 
-        {/* СПЕЦІАЛІЗОВАНА КАРУСЕЛЬ 1 (PROM-STYLE): НОВОРІЧНА ТА ПОДАРУНКОВА ПОЛІГРАФІЯ */}
+        {/* СПЕЦІАЛІЗОВАНА КАРУСЕЛЬ 1 (PROM-STYLE): НОВОРІЧНА ТА ПОДАРУНКОВА ПОЛІГРАФІЯ (РУХ ВПРАВО →) */}
         <section className="pb-8 pt-2 border-b border-slate-200">
           <PromCarousel
             title="Новорічна та подарункова поліграфія"
             items={NEW_YEAR_GIFT_ITEMS}
+            direction="right"
           />
         </section>
 
-        {/* СПЕЦІАЛІЗОВАНА КАРУСЕЛЬ 2 (PROM-STYLE): МЕНТАЛЬНЕ ЗДОРОВ'Я ТА WELLBEING-ПРОГРАМИ */}
+        {/* СПЕЦІАЛІЗОВАНА КАРУСЕЛЬ 2 (PROM-STYLE): МЕНТАЛЬНЕ ЗДОРОВ'Я ТА WELLBEING-ПРОГРАМИ (РУХ ВЛІВО ←) */}
         <section className="py-8 border-b border-slate-200">
           <PromCarousel
             title="Турбота про команду, ментальне здоров’я та Wellbeing"
             items={WELLBEING_MENTAL_ITEMS}
+            direction="left"
           />
         </section>
 

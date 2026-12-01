@@ -14,16 +14,19 @@ export interface PromCarouselItem {
 interface PromCarouselProps {
   title: string;
   items: PromCarouselItem[];
+  direction?: "left" | "right";
   className?: string;
 }
 
 export default function PromCarousel({
   title,
   items,
+  direction = "left",
   className = "",
 }: PromCarouselProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const isPausedRef = useRef(false);
+  const posRef = useRef<number | null>(null);
   const [isPaused, setIsPaused] = useState(false);
 
   const pauseCarousel = () => {
@@ -32,15 +35,19 @@ export default function PromCarousel({
   };
 
   const resumeCarousel = () => {
+    const el = scrollRef.current;
+    if (el) {
+      posRef.current = el.scrollLeft;
+    }
     isPausedRef.current = false;
     setIsPaused(false);
   };
 
-  // Безперервний плавний рух каруселі (60fps) з миттєвою зупинкою при наведенні
+  // Безперервний плавний рух (з float-акумулятором, щоб працювало ідеально на 60Hz/120Hz екранах)
   useEffect(() => {
     let animationId: number;
     let lastTime = performance.now();
-    const speedPxPerSec = 38; // Комфортна спокійна швидкість плавного руху
+    const speedPxPerSec = 42;
 
     const step = (now: number) => {
       const dt = Math.min((now - lastTime) / 1000, 0.05);
@@ -50,10 +57,26 @@ export default function PromCarousel({
       if (el && !isPausedRef.current) {
         const halfWidth = el.scrollWidth / 2;
         if (halfWidth > 0) {
-          el.scrollLeft += speedPxPerSec * dt;
-          if (el.scrollLeft >= halfWidth) {
-            el.scrollLeft -= halfWidth;
+          if (posRef.current === null) {
+            posRef.current = direction === "right" ? halfWidth : 0;
+            el.scrollLeft = posRef.current;
           }
+
+          if (direction === "right") {
+            // Елементи плавно рухаються вправо (→)
+            posRef.current -= speedPxPerSec * dt;
+            if (posRef.current <= 0) {
+              posRef.current += halfWidth;
+            }
+          } else {
+            // Елементи плавно рухаються вліво (←)
+            posRef.current += speedPxPerSec * dt;
+            if (posRef.current >= halfWidth) {
+              posRef.current -= halfWidth;
+            }
+          }
+
+          el.scrollLeft = posRef.current;
         }
       }
 
@@ -62,15 +85,15 @@ export default function PromCarousel({
 
     animationId = requestAnimationFrame(step);
     return () => cancelAnimationFrame(animationId);
-  }, [items]);
+  }, [items, direction]);
 
-  const scrollManual = (direction: "left" | "right") => {
+  const scrollManual = (dir: "left" | "right") => {
     const el = scrollRef.current;
     if (!el) return;
     const halfWidth = el.scrollWidth / 2;
-    const delta = direction === "left" ? -360 : 360;
+    const delta = dir === "left" ? -340 : 340;
 
-    if (direction === "left" && el.scrollLeft <= 10 && halfWidth > 0) {
+    if (dir === "left" && el.scrollLeft <= 10 && halfWidth > 0) {
       el.scrollLeft += halfWidth;
     }
 
@@ -78,6 +101,12 @@ export default function PromCarousel({
       left: delta,
       behavior: "smooth",
     });
+
+    setTimeout(() => {
+      if (scrollRef.current) {
+        posRef.current = scrollRef.current.scrollLeft;
+      }
+    }, 400);
   };
 
   const handleItemClick = (e: React.MouseEvent, itemTitle: string) => {
@@ -101,7 +130,7 @@ export default function PromCarousel({
     }
   };
 
-  // Дублюємо елементи для безшовного нескінченного циклу
+  // Дублюємо елементи для абсолютно безшовного нескінченного руху
   const loopItems = [...items, ...items];
 
   return (
@@ -136,7 +165,7 @@ export default function PromCarousel({
         </div>
       </div>
 
-      {/* Безперервна плавна стрічка з зупинкою і виділенням картки при наведенні */}
+      {/* Безперервна стрічка з елегантною анімацією наведення та миттєвою зупинкою */}
       <div
         ref={scrollRef}
         onMouseEnter={pauseCarousel}
@@ -144,7 +173,7 @@ export default function PromCarousel({
         onTouchStart={pauseCarousel}
         onTouchEnd={resumeCarousel}
         data-paused={isPaused ? "true" : "false"}
-        className="flex items-stretch gap-3 sm:gap-4 overflow-x-auto pb-3 pt-2 px-1 no-scrollbar select-none"
+        className="flex items-stretch gap-3 sm:gap-4 overflow-x-auto pb-4 pt-3 px-1.5 no-scrollbar select-none"
         style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
       >
         {loopItems.map((item, idx) => (
@@ -154,21 +183,21 @@ export default function PromCarousel({
             onClick={(e) => handleItemClick(e, item.title)}
             className="block shrink-0 text-left bg-transparent border-none p-0 cursor-pointer"
           >
-            <div className="w-[144px] sm:w-[162px] md:w-[178px] shrink-0 bg-white border border-slate-200 hover:border-slate-950 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-200 rounded-sm p-2 sm:p-2.5 flex flex-col items-center justify-between text-center group cursor-pointer h-full">
+            <div className="w-[146px] sm:w-[164px] md:w-[180px] shrink-0 bg-white border border-slate-200 hover:border-slate-950 hover:shadow-[0_16px_32px_-10px_rgba(15,23,42,0.22)] hover:-translate-y-2 hover:scale-[1.03] transition-all duration-300 ease-out rounded-sm p-2 sm:p-2.5 flex flex-col items-center justify-between text-center group cursor-pointer h-full">
               {/* Фото товару */}
               <div className="w-full aspect-square relative mb-2.5 rounded-xs overflow-hidden bg-slate-100">
                 <Image
                   src={item.image}
                   alt={item.title}
                   fill
-                  sizes="(max-width: 640px) 144px, (max-width: 768px) 162px, 178px"
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
+                  sizes="(max-width: 640px) 146px, (max-width: 768px) 164px, 180px"
+                  className="object-cover group-hover:scale-108 transition-transform duration-500 ease-out"
                 />
               </div>
 
               {/* Повна назва без обрізання */}
               <div className="w-full min-h-[3rem] flex items-center justify-center px-1">
-                <h3 className="text-[11px] sm:text-xs font-sans font-medium text-slate-900 group-hover:text-edelvin-blue transition-colors leading-tight text-center">
+                <h3 className="text-[11px] sm:text-xs font-sans font-medium text-slate-900 group-hover:text-edelvin-blue transition-colors duration-200 leading-tight text-center">
                   {item.title}
                 </h3>
               </div>
