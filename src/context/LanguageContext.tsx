@@ -2,7 +2,58 @@
 
 import React, { createContext, useContext, useState, useEffect } from "react";
 
-export type LanguageCode = "UA" | "EN" | "PL" | "DE";
+export type LanguageCode = "UA" | "EN" | "PL" | "DE" | "FR" | "ES" | "IT" | "CS";
+
+export interface LanguageOption {
+  code: LanguageCode;
+  label: string;
+  shortRegion: string;
+  country: string;
+  googleCode: string;
+}
+
+export const LANGUAGE_OPTIONS: LanguageOption[] = [
+  { code: "UA", label: "Українська (Україна)", shortRegion: "УКРАЇНА", country: "Україна", googleCode: "uk" },
+  { code: "EN", label: "English (International)", shortRegion: "GLOBAL", country: "International", googleCode: "en" },
+  { code: "PL", label: "Polski (Polska)", shortRegion: "POLSKA", country: "Polska", googleCode: "pl" },
+  { code: "DE", label: "Deutsch (Deutschland / DACH)", shortRegion: "DE", country: "Deutschland", googleCode: "de" },
+  { code: "FR", label: "Français (France)", shortRegion: "FRANCE", country: "France", googleCode: "fr" },
+  { code: "ES", label: "Español (España)", shortRegion: "ESPAÑA", country: "España", googleCode: "es" },
+  { code: "IT", label: "Italiano (Italia)", shortRegion: "ITALIA", country: "Italia", googleCode: "it" },
+  { code: "CS", label: "Čeština (Česko)", shortRegion: "ČESKO", country: "Česko", googleCode: "cs" },
+];
+
+const VALID_LANGS: LanguageCode[] = ["UA", "EN", "PL", "DE", "FR", "ES", "IT", "CS"];
+
+function detectAutoLanguage(): LanguageCode | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    if (tz.includes("Kyiv") || tz.includes("Kiev") || tz.includes("Uzhgorod") || tz.includes("Zaporozhye")) return "UA";
+    if (tz.includes("Warsaw")) return "PL";
+    if (tz.includes("Berlin") || tz.includes("Vienna") || tz.includes("Zurich")) return "DE";
+    if (tz.includes("Paris")) return "FR";
+    if (tz.includes("Madrid")) return "ES";
+    if (tz.includes("Rome")) return "IT";
+    if (tz.includes("Prague")) return "CS";
+
+    const navLangs = navigator.languages && navigator.languages.length > 0 ? navigator.languages : [navigator.language];
+    for (const raw of navLangs) {
+      const lower = (raw || "").toLowerCase();
+      if (lower.startsWith("uk")) return "UA";
+      if (lower.startsWith("pl")) return "PL";
+      if (lower.startsWith("de")) return "DE";
+      if (lower.startsWith("fr")) return "FR";
+      if (lower.startsWith("es")) return "ES";
+      if (lower.startsWith("it")) return "IT";
+      if (lower.startsWith("cs")) return "CS";
+      if (lower.startsWith("en")) return "EN";
+    }
+  } catch {
+    // ignore
+  }
+  return null;
+}
 
 export interface Translations {
   header: {
@@ -110,7 +161,7 @@ export interface Translations {
   };
 }
 
-export const translations: Record<LanguageCode, Translations> = {
+export const translations: Partial<Record<LanguageCode, Translations>> & { UA: Translations } = {
   UA: {
     header: {
       banner: "Вінниця, вул. 600-річчя, 17",
@@ -1216,6 +1267,7 @@ interface LanguageContextType {
   t: Translations;
   isRegionModalOpen: boolean;
   setIsRegionModalOpen: (open: boolean) => void;
+  confirmRegionModal: () => void;
   isCatalogOpen: boolean;
   setIsCatalogOpen: (open: boolean) => void;
 }
@@ -1230,13 +1282,46 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     try {
-      const savedLang = localStorage.getItem("edelvin_lang") as LanguageCode;
-      if (savedLang && ["UA", "EN", "PL", "DE"].includes(savedLang)) {
-        setLangState(savedLang);
-      }
+      const savedLang = localStorage.getItem("edelvin_lang") as LanguageCode | null;
       const savedCountry = localStorage.getItem("edelvin_country");
-      if (savedCountry) {
-        setCountry(savedCountry);
+      const detectedLang = detectAutoLanguage();
+
+      if (savedLang && VALID_LANGS.includes(savedLang)) {
+        setLangState(savedLang);
+        if (savedCountry) {
+          setCountry(savedCountry);
+        } else {
+          const opt = LANGUAGE_OPTIONS.find((o) => o.code === savedLang);
+          if (opt) setCountry(opt.country);
+        }
+      } else if (detectedLang) {
+        setLangState(detectedLang);
+        const opt = LANGUAGE_OPTIONS.find((o) => o.code === detectedLang);
+        if (opt) setCountry(opt.country);
+      }
+
+      const confirmedThisSession = sessionStorage.getItem("ao_lang_confirmed");
+      if (!confirmedThisSession) {
+        // Якщо у браузері вже надано доступ до геолокації Google — автоматично підтягуємо мову без зайвого вікна
+        if (typeof navigator !== "undefined" && navigator.permissions && navigator.permissions.query) {
+          navigator.permissions
+            .query({ name: "geolocation" as PermissionName })
+            .then((status) => {
+              if (status.state === "granted" && detectedLang) {
+                setLangState(detectedLang);
+                const opt = LANGUAGE_OPTIONS.find((o) => o.code === detectedLang);
+                if (opt) setCountry(opt.country);
+                sessionStorage.setItem("ao_lang_confirmed", "1");
+              } else {
+                setIsRegionModalOpen(true);
+              }
+            })
+            .catch(() => {
+              setIsRegionModalOpen(true);
+            });
+        } else {
+          setIsRegionModalOpen(true);
+        }
       }
     } catch {
       // ignore
@@ -1247,10 +1332,14 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     setLangState(newLang);
     try {
       localStorage.setItem("edelvin_lang", newLang);
-      if (newLang === "EN") setCountry("Міжнародна доставка");
-      else if (newLang === "PL") setCountry("Польща");
-      else if (newLang === "DE") setCountry("Німеччина");
-      else setCountry("Україна");
+      const opt = LANGUAGE_OPTIONS.find((o) => o.code === newLang);
+      if (opt) {
+        setCountry(opt.country);
+        localStorage.setItem("edelvin_country", opt.country);
+      }
+      if (typeof document !== "undefined") {
+        document.documentElement.lang = opt?.googleCode || "uk";
+      }
     } catch {
       // ignore
     }
@@ -1265,6 +1354,17 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
+  const confirmRegionModal = () => {
+    try {
+      sessionStorage.setItem("ao_lang_confirmed", "1");
+      localStorage.setItem("edelvin_lang", lang);
+      localStorage.setItem("edelvin_country", country);
+    } catch {
+      // ignore
+    }
+    setIsRegionModalOpen(false);
+  };
+
   const t = translations[lang] || translations.UA;
 
   return (
@@ -1277,6 +1377,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
         t,
         isRegionModalOpen,
         setIsRegionModalOpen,
+        confirmRegionModal,
         isCatalogOpen,
         setIsCatalogOpen,
       }}
@@ -1297,6 +1398,7 @@ export function useLanguage() {
       t: translations.UA,
       isRegionModalOpen: false,
       setIsRegionModalOpen: () => {},
+      confirmRegionModal: () => {},
       isCatalogOpen: false,
       setIsCatalogOpen: () => {},
     };

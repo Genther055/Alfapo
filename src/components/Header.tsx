@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { CATALOG_CLUSTERS } from "@/data/catalog";
-import { useLanguage, LanguageCode } from "@/context/LanguageContext";
+import { useLanguage, LanguageCode, LANGUAGE_OPTIONS } from "@/context/LanguageContext";
 import {
   ChevronDown,
   ShoppingBag,
@@ -148,9 +148,13 @@ export default function Header() {
     t,
     isRegionModalOpen,
     setIsRegionModalOpen,
+    confirmRegionModal,
     isCatalogOpen,
     setIsCatalogOpen,
   } = useLanguage();
+
+  const currentLangOption =
+    LANGUAGE_OPTIONS.find((o) => o.code === lang) || LANGUAGE_OPTIONS[0];
 
   const [activeClusterId, setActiveClusterId] = useState<string>("promo");
   const [catalogViewMode, setCatalogViewMode] = useState<"lookbook" | "grid">("lookbook");
@@ -379,7 +383,7 @@ export default function Header() {
             </div>
 
             {/* ЦЕНТРАЛЬНА ЧАСТИНА: АЛЬФА І ОМЕГА (АБО ALFA & OMEGA ДЛЯ ІНОЗЕМНИХ МОВ) */}
-            <div className="hidden md:flex items-center justify-center text-center px-2 lg:px-4 shrink min-w-0">
+            <div className="hidden md:flex items-center justify-center text-center px-2 lg:px-4 shrink min-w-0" data-no-translate="true">
               <Link href="/" className="group inline-flex items-center gap-2">
                 <span className="font-serif text-lg sm:text-xl xl:text-2xl font-semibold tracking-[0.16em] sm:tracking-[0.2em] text-slate-950 uppercase group-hover:text-gold-700 transition-colors whitespace-nowrap">
                   {lang === "UA" ? "АЛЬФА І ОМЕГА" : "ALFA & OMEGA"}
@@ -393,22 +397,14 @@ export default function Header() {
               {/* Перемикач мови та регіону доставки */}
               <button
                 type="button"
+                data-no-translate="true"
                 onClick={() => setIsRegionModalOpen(true)}
                 className="text-[11px] sm:text-xs font-sans font-semibold tracking-wider text-slate-800 hover:text-slate-950 flex items-center gap-1 transition-colors uppercase py-1 px-1.5 sm:px-2 rounded-xs hover:bg-slate-100 cursor-pointer"
                 title="Оберіть мову та регіон доставки / Select Language & Region"
                 aria-label="Вибір мови та регіону доставки"
               >
                 <span>
-                  {lang} -{" "}
-                  {lang === "UA"
-                    ? country.length > 8
-                      ? country.slice(0, 7) + "…"
-                      : country
-                    : lang === "EN"
-                    ? "GLOBAL"
-                    : lang === "PL"
-                    ? "POLSKA"
-                    : "DE"}
+                  {lang} - {currentLangOption.shortRegion}
                 </span>
                 <ChevronDown className="w-2.5 h-2.5 text-slate-500" />
               </button>
@@ -832,21 +828,24 @@ export default function Header() {
         aria-hidden="true"
       />
 
-            {/* 2. БІЧНА ПАНЕЛЬ ВИБОРУ МОВИ ТА РЕГІОНУ (Лише коли відкрито)  */}
+            {/* 2. БІЧНА ПАНЕЛЬ ВИБОРУ МОВИ ТА РЕГІОНУ */}
             {isRegionModalOpen && (
         <>
           <div
             className="fixed inset-0 z-[100] bg-slate-950/40 backdrop-blur-sm transition-opacity duration-300 animate-fade-in"
-            onClick={() => setIsRegionModalOpen(false)}
+            onClick={confirmRegionModal}
           />
 
-          <div className="fixed top-0 right-0 bottom-0 w-full sm:w-[440px] md:w-[480px] bg-white z-[101] shadow-2xl p-8 sm:p-12 flex flex-col justify-between transition-transform duration-300 ease-out animate-slide-left">
+          <div
+            data-no-translate="true"
+            className="fixed top-0 right-0 bottom-0 w-full sm:w-[440px] md:w-[480px] bg-white z-[101] shadow-2xl p-8 sm:p-12 flex flex-col justify-between transition-transform duration-300 ease-out animate-slide-left overflow-y-auto"
+          >
             <div>
               {/* Кнопка закриття */}
               <div className="flex justify-end mb-6">
                 <button
                   type="button"
-                  onClick={() => setIsRegionModalOpen(false)}
+                  onClick={confirmRegionModal}
                   className="p-2 text-slate-900 hover:text-slate-600 transition-colors cursor-pointer"
                   aria-label="Закрити вікно"
                 >
@@ -856,16 +855,18 @@ export default function Header() {
 
               {/* Заголовок */}
               <h2 className="font-serif text-3xl sm:text-4xl text-slate-950 font-normal leading-tight">
-                Welcome to Edelvin
+                {lang === "UA" ? "Вітаємо в «Альфа і Омега»" : "Welcome to Alfa & Omega"}
               </h2>
 
               <p className="mt-4 text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
-                Please select your delivery country and language. We are proud to deliver premium European printing solutions.
+                {lang === "UA"
+                  ? "Оберіть зручну мову сайту та країну доставки. Ми забезпечуємо повний цикл поліграфії в Україні та країнах Європи."
+                  : "Please select your preferred language and delivery country. We deliver full-cycle European printing and packaging solutions."}
               </p>
 
-              {/* Поля форми: Мова сайту перша, Країна доставки друга (без дужок) */}
+              {/* Поля форми: Мова сайту та Країна доставки */}
               <div className="mt-10 space-y-7">
-                {/* 1. Мова сайту (ПЕРША) */}
+                {/* 1. Мова сайту (8 європейських та міжнародних мов) */}
                 <div className="space-y-2">
                   <label className="block text-xs font-sans font-semibold uppercase tracking-wider text-slate-700">
                     Language / Мова сайту
@@ -876,10 +877,11 @@ export default function Header() {
                       onChange={(e) => setLang(e.target.value as LanguageCode)}
                       className="w-full px-4 pr-10 py-3.5 bg-white border border-slate-950 text-slate-950 text-sm font-medium focus:outline-none focus:ring-1 focus:ring-slate-950 appearance-none cursor-pointer"
                     >
-                      <option value="UA">Україна UA</option>
-                      <option value="EN">English EN</option>
-                      <option value="PL">Polska PL</option>
-                      <option value="DE">Deutschland DE</option>
+                      {LANGUAGE_OPTIONS.map((opt) => (
+                        <option key={opt.code} value={opt.code}>
+                          {opt.label}
+                        </option>
+                      ))}
                     </select>
                     <div className="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-slate-700">
                       <ChevronDown className="w-4 h-4" />
@@ -887,7 +889,7 @@ export default function Header() {
                   </div>
                 </div>
 
-                {/* 2. Країна доставки (ДРУГА, без дужок) */}
+                {/* 2. Країна доставки */}
                 <div className="space-y-2">
                   <label className="block text-xs font-sans font-semibold uppercase tracking-wider text-slate-700">
                     Shipping to / Країна доставки
@@ -901,10 +903,11 @@ export default function Header() {
                       onChange={(e) => setCountry(e.target.value)}
                       className="w-full pl-10 pr-10 py-3.5 bg-white border border-slate-300 hover:border-slate-950 text-slate-950 text-sm font-medium focus:outline-none focus:ring-1 focus:ring-slate-950 appearance-none cursor-pointer"
                     >
-                      <option value="Україна">Україна</option>
-                      <option value="Польща">Польща</option>
-                      <option value="Німеччина">Німеччина</option>
-                      <option value="Міжнародна доставка">Міжнародна доставка</option>
+                      {LANGUAGE_OPTIONS.map((opt) => (
+                        <option key={opt.country} value={opt.country}>
+                          {opt.country}
+                        </option>
+                      ))}
                     </select>
                     <div className="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-slate-700">
                       <ChevronDown className="w-4 h-4" />
@@ -918,10 +921,10 @@ export default function Header() {
             <div className="pt-8">
               <button
                 type="button"
-                onClick={() => setIsRegionModalOpen(false)}
-                className="w-full bg-slate-950 text-white font-sans text-xs uppercase tracking-[0.2em] font-bold py-4 hover:bg-slate-800 transition-colors text-center cursor-pointer shadow-md"
+                onClick={confirmRegionModal}
+                className="w-full bg-slate-950 text-white font-sans text-xs uppercase tracking-[0.2em] font-bold py-4 hover:bg-edelvin-blue transition-colors text-center cursor-pointer shadow-md"
               >
-                CONTINUE / ЗБЕРЕГТИ
+                {lang === "UA" ? "ПРОДОВЖИТИ / ЗБЕРЕГТИ" : "CONTINUE / SAVE"}
               </button>
             </div>
           </div>

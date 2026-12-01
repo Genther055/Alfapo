@@ -3,6 +3,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
+import PageTranslator from "@/components/PageTranslator";
 import { LanguageProvider } from "@/context/LanguageContext";
 
 export const metadata: Metadata = {
@@ -96,6 +97,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen flex flex-col font-sans selection:bg-neutral-900 selection:text-white">
         <LanguageProvider>
+          <PageTranslator />
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />
