@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { Phone, ArrowRight, CheckCircle2 } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { submitLeadToTelegram } from "@/lib/telegram";
 
 export default function ContactSection() {
   const { t } = useLanguage();
@@ -130,8 +131,16 @@ export default function ContactSection() {
               </div>
             ) : (
               <form
-                onSubmit={(e) => {
+                onSubmit={async (e) => {
                   e.preventDefault();
+                  await submitLeadToTelegram({
+                    source: "Сторінка «Про нас» – Форма зв'язку",
+                    name: `${formData.firstName} ${formData.lastName}`.trim(),
+                    phone: formData.phone,
+                    email: formData.email,
+                    company: formData.company,
+                    message: formData.message,
+                  });
                   setFormSubmitted(true);
                 }}
                 className="space-y-6"

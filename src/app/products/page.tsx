@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 import FullWidthVideoSection from "@/components/FullWidthVideoSection";
 import ProductionVideoPlayer from "@/components/ProductionVideoPlayer";
+import { submitLeadToTelegram } from "@/lib/telegram";
 
 interface ProductCardData {
   id: string;
@@ -786,8 +787,18 @@ export default function ProductsPage() {
     setFormSubmitted(false);
   };
 
-  const handleSubmitInquiry = (e: React.FormEvent) => {
+  const handleSubmitInquiry = async (e: React.FormEvent) => {
     e.preventDefault();
+    await submitLeadToTelegram({
+      source: isModalOpen
+        ? "Продукція – Швидкий прорахунок (модальне вікно)"
+        : "Продукція – Індивідуальний прорахунок",
+      product: inquiryProduct || undefined,
+      name: formData.name,
+      phone: formData.phone,
+      email: formData.email,
+      message: formData.comment,
+    });
     setFormSubmitted(true);
   };
 

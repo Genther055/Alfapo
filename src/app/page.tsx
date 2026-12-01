@@ -15,6 +15,7 @@ import ProductCarousel from "@/components/ProductCarousel";
 import FullWidthVideoSection from "@/components/FullWidthVideoSection";
 import PromCarousel from "@/components/PromCarousel";
 import DualVideoSection from "@/components/DualVideoSection";
+import { submitLeadToTelegram } from "@/lib/telegram";
 import {
   ArrowRight,
   ShieldCheck,
@@ -767,8 +768,18 @@ export default function HomePage() {
                   </div>
                 ) : (
                   <form
-                    onSubmit={(e) => {
+                    onSubmit={async (e) => {
                       e.preventDefault();
+                      await submitLeadToTelegram({
+                        source: "Головна сторінка – Прямий зв'язок",
+                        name: `${formData.firstName} ${formData.lastName}`.trim(),
+                        phone: formData.phone,
+                        email: formData.email,
+                        company: formData.company,
+                        requestType: formData.requestType,
+                        country: formData.country,
+                        message: formData.message,
+                      });
                       setFormSubmitted(true);
                     }}
                     className="space-y-6"

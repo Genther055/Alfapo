@@ -91,6 +91,14 @@ export default function Footer() {
               <a href="tel:+380987669737" className="text-slate-200 hover:text-edelvin-blue block font-semibold transition-colors text-sm">
                 +380 (98) 766-97-37
               </a>
+              <a
+                href="https://t.me/edelveis_i_k_bot"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-400 hover:text-white block font-semibold transition-colors text-xs pt-1"
+              >
+                Telegram: @edelveis_i_k_bot
+              </a>
               <span className="text-slate-500 text-[11px] block">print@edelvin.com.ua</span>
             </div>
           </div>

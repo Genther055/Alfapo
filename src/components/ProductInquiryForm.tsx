@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { CheckCircle2, Phone, Mail, Send, ShieldCheck } from "lucide-react";
+import { submitLeadToTelegram } from "@/lib/telegram";
 
 interface ProductInquiryFormProps {
   productName: string;
@@ -20,13 +21,19 @@ export default function ProductInquiryForm({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setSubmitted(true);
-    }, 500);
+    await submitLeadToTelegram({
+      source: "Сторінка виробу в каталозі",
+      product: productName,
+      name,
+      phone,
+      quantity: qty,
+      message: notes,
+    });
+    setIsSubmitting(false);
+    setSubmitted(true);
   };
 
   return (

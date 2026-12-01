@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { submitLeadToTelegram } from "@/lib/telegram";
 import { ArrowRight, ArrowUpRight, Check, Phone, Mail } from "lucide-react";
 import ScrollRevealText from "@/components/ScrollRevealText";
 import FullWidthVideoSection from "@/components/FullWidthVideoSection";
@@ -132,8 +133,17 @@ export default function CapabilitiesPage() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    await submitLeadToTelegram({
+      source: "Сторінка «Можливості» – Швидкий прорахунок тиражу",
+      name: formData.name,
+      phone: formData.phone,
+      email: formData.email,
+      category: formData.category,
+      quantity: `${formData.runSize} (${formData.formatType})`,
+      message: formData.message,
+    });
     setFormSubmitted(true);
   };
 

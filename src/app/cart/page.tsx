@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { Trash2, ArrowRight, CheckCircle2, ShieldCheck, Truck, Building2 } from "lucide-react";
+import { submitLeadToTelegram } from "@/lib/telegram";
 
 export default function CartPage() {
   const [deliveryType, setDeliveryType] = useState<"pickup" | "novaposhta">("pickup");
@@ -25,8 +26,22 @@ export default function CartPage() {
     setItems(items.filter((i) => i.id !== id));
   };
 
-  const handleCheckout = (e: React.FormEvent) => {
+  const handleCheckout = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const fd = new FormData(e.currentTarget);
+    const itemsSummary =
+      items.length > 0
+        ? items.map((i) => `• ${i.title} (${i.specs}) × ${i.qty} – ${i.price.toFixed(2)} ₴`).join("\n")
+        : "Кошик порожній / індивідуальне замовлення";
+    await submitLeadToTelegram({
+      source: "Кошик – Оформлення замовлення",
+      name: String(fd.get("customer") || ""),
+      phone: String(fd.get("phone") || ""),
+      delivery: deliveryType === "pickup" ? "Самовивіз (вул. 600-річчя, 17)" : "Нова Пошта",
+      payment: paymentType === "vat" ? "Безготівковий з ПДВ" : "Оплата карткою / Monobank",
+      total: `${subtotal.toFixed(2)} ₴`,
+      items: itemsSummary,
+    });
     setOrderSent(true);
   };
 
@@ -151,6 +166,7 @@ export default function CartPage() {
                     Контактна особа або назва компанії *
                   </label>
                   <input
+                    name="customer"
                     type="text"
                     required
                     className="w-full bg-white border border-slate-300 p-3.5 text-slate-950 text-sm focus:outline-none focus:border-slate-950 transition-colors"
@@ -163,6 +179,7 @@ export default function CartPage() {
                     Контактний номер телефону *
                   </label>
                   <input
+                    name="phone"
                     type="tel"
                     required
                     className="w-full bg-white border border-slate-300 p-3.5 text-slate-950 text-sm focus:outline-none focus:border-slate-950 transition-colors"

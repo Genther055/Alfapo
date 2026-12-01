@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { CheckCircle2, ShieldCheck, TrendingDown, RefreshCw, FileText } from "lucide-react";
+import { submitLeadToTelegram } from "@/lib/telegram";
 
 export default function B2BPage() {
   const [submitted, setSubmitted] = useState(false);
@@ -104,8 +105,16 @@ export default function B2BPage() {
               </p>
 
               <form
-                onSubmit={(e) => {
+                onSubmit={async (e) => {
                   e.preventDefault();
+                  const fd = new FormData(e.currentTarget);
+                  await submitLeadToTelegram({
+                    source: "B2B – Заявка на договір та прайс",
+                    company: String(fd.get("company") || ""),
+                    edrpou: String(fd.get("edrpou") || ""),
+                    phone: String(fd.get("phone") || ""),
+                    message: String(fd.get("needs") || ""),
+                  });
                   setSubmitted(true);
                 }}
                 className="mt-8 space-y-5 text-xs font-sans"
@@ -115,6 +124,7 @@ export default function B2BPage() {
                     Назва компанії (ТОВ / ПП / ФОП) *
                   </label>
                   <input
+                    name="company"
                     type="text"
                     required
                     placeholder="ТОВ «Назва підприємства»"
@@ -128,6 +138,7 @@ export default function B2BPage() {
                       Код ЄДРПОУ / ІПН *
                     </label>
                     <input
+                      name="edrpou"
                       type="text"
                       required
                       placeholder="8 цифр коду"
@@ -139,6 +150,7 @@ export default function B2BPage() {
                       Контактний телефон *
                     </label>
                     <input
+                      name="phone"
                       type="tel"
                       required
                       placeholder="+38 (0__) ___-__-__"
@@ -152,6 +164,7 @@ export default function B2BPage() {
                     Орієнтовні потреби
                   </label>
                   <textarea
+                    name="needs"
                     rows={3}
                     placeholder="Щомісячне постачання паперу А4, друк рекламної поліграфії, обслуговування принтерів..."
                     className="w-full bg-white border border-slate-300 p-3.5 text-slate-950 text-sm focus:outline-none focus:border-slate-950 transition-colors"
