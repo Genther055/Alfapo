@@ -511,48 +511,6 @@ export default function HomePage() {
         </div>
       </section>
 
-            {/* 3.5 ПІДГОТУЄМО РІШЕННЯ ПІД ВАШ ПРОДУКТ */}
-            <section className="py-20 lg:py-28 border-b border-slate-200 bg-white">
-        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
-          <ScrollFadeIn>
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-              <div className="lg:col-span-5 space-y-6">
-                <span className="font-sans text-xs font-bold tracking-[0.25em] text-edelvin-blue uppercase block">
-                  ТОВ «Торговий Дім «Альфа і Омега»
-                </span>
-                <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-slate-950 leading-tight">
-                  Підготуємо рішення під ваш продукт
-                </h2>
-                <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
-                  Надішліть макет або задачу – підберемо матеріал, формат, клей і запропонуємо оптимальний спосіб виробництва.
-                </p>
-                <div className="pt-2 font-sans text-xs font-bold">
-                  <Link
-                    href="/capabilities"
-                    className="px-7 py-3.5 bg-slate-950 text-white uppercase tracking-wider rounded-xs hover:bg-edelvin-blue transition-colors inline-flex items-center justify-center gap-2"
-                  >
-                    <span>Технічні потужності B2B</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
-                </div>
-              </div>
-
-              <div className="lg:col-span-7">
-                <div className="relative aspect-[16/10] w-full rounded-xs overflow-hidden border border-slate-200 shadow-xl group">
-                  <Image
-                    src="/images/production/plant-facade.png"
-                    alt="Виробничий комплекс ТОВ «ТД «Альфа і Омега» у Вінниці"
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 60vw"
-                    className="object-cover group-hover:scale-103 transition-transform duration-700 ease-out"
-                  />
-                </div>
-              </div>
-            </div>
-          </ScrollFadeIn>
-        </div>
-      </section>
-
             {/* 4. СКЛАДСЬКА ПРОГРАМА ТА МАГАЗИН (СУЧАСНИЙ ЕДИТОРІАЛ)    */}
             <section className="py-20 lg:py-28 border-b border-slate-200 bg-white">
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
@@ -707,6 +665,48 @@ export default function HomePage() {
 
           </div>
 
+        </div>
+      </section>
+
+            {/* 4.5 ПІДГОТУЄМО РІШЕННЯ ПІД ВАШ ПРОДУКТ (ПІД ОФІСНИМ ПАПЕРОМ ТА БЛАНКАМИ) */}
+            <section className="py-20 lg:py-28 border-b border-slate-200 bg-white">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
+          <ScrollFadeIn>
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+              <div className="lg:col-span-5 space-y-6">
+                <span className="font-sans text-xs font-bold tracking-[0.25em] text-edelvin-blue uppercase block">
+                  ТОВ «Торговий Дім «Альфа і Омега»
+                </span>
+                <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-slate-950 leading-tight">
+                  Підготуємо рішення під ваш продукт
+                </h2>
+                <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
+                  Надішліть макет або задачу – підберемо матеріал, формат, клей і запропонуємо оптимальний спосіб виробництва.
+                </p>
+                <div className="pt-2 font-sans text-xs font-bold">
+                  <Link
+                    href="/capabilities"
+                    className="px-7 py-3.5 bg-slate-950 text-white uppercase tracking-wider rounded-xs hover:bg-edelvin-blue transition-colors inline-flex items-center justify-center gap-2"
+                  >
+                    <span>Технічні потужності B2B</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+              </div>
+
+              <div className="lg:col-span-7">
+                <div className="relative aspect-[16/10] w-full rounded-xs overflow-hidden border border-slate-200 shadow-xl group">
+                  <Image
+                    src="/images/production/plant-facade.png"
+                    alt="Виробничий комплекс ТОВ «ТД «Альфа і Омега» у Вінниці"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 60vw"
+                    className="object-cover group-hover:scale-103 transition-transform duration-700 ease-out"
+                  />
+                </div>
+              </div>
+            </div>
+          </ScrollFadeIn>
         </div>
       </section>
 
