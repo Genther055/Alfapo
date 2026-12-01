@@ -101,6 +101,52 @@ export default function Footer() {
               </a>
               <span className="text-slate-500 text-[11px] block">print@edelvin.com.ua</span>
             </div>
+
+            {/* Соціальні мережі */}
+            <div className="pt-2">
+              <span className="text-slate-500 block text-[10px] uppercase font-bold mb-2.5">Ми в соцмережах:</span>
+              <div className="flex items-center gap-3.5">
+                <a
+                  href="https://www.instagram.com/alfa_i_omega_vinn?fqnt=MXRndmVjcnhjNHB2YQ=="
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram Альфа і Омега"
+                  className="text-slate-200 hover:text-white hover:scale-110 transition-all duration-200"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.9"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="w-6 h-6"
+                    aria-hidden="true"
+                  >
+                    <rect x="2.5" y="2.5" width="19" height="19" rx="5.2" />
+                    <circle cx="12" cy="12" r="4.3" />
+                    <circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none" />
+                  </svg>
+                </a>
+
+                <a
+                  href="https://www.facebook.com/share/1CHtD77ePQ/?mibextid=wwXIfr"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook Альфа і Омега"
+                  className="text-slate-200 hover:text-white hover:scale-110 transition-all duration-200"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    className="w-6 h-6"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879v-6.988H7.898V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.891h-2.33v6.988C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
           </div>
 
         </div>
