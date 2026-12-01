@@ -1116,59 +1116,61 @@ export default function ProductsPage() {
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
             
-            {/* Ліва колонка: контакти з ідеальним вирівнюванням по висоті */}
-            <div className="lg:col-span-4 flex flex-col justify-between py-1">
+            {/* Ліва колонка: контакти з ідеальним вирівнюванням верху і низу з формою */}
+            <div className="lg:col-span-4 flex flex-col justify-between lg:py-12">
               <div>
-                <span className="text-[11px] font-sans font-bold uppercase tracking-widest text-edelvin-blue block mb-2.5">
-                  ПРЯМИЙ ЗВ'ЯЗОК З ТЕХНОЛОГОМ
-                </span>
-                
-                <h2 className="font-serif text-3xl sm:text-4xl lg:text-[40px] text-slate-950 font-normal leading-[1.12] mb-3">
-                  Швидкий розрахунок тиражу від технолога
+                <h2 className="font-serif text-3xl sm:text-4xl lg:text-[40px] text-slate-950 font-normal leading-[1.12] mb-3.5">
+                  Швидкий розрахунок тиражу
                 </h2>
                 
-                <p className="text-slate-600 text-sm leading-relaxed mb-6 font-normal">
-                  Надішліть параметри проєкту або файл макета. Черговий інженер-технолог підбере оптимальне обладнання, розрахує розкладку та надішле точну специфікацію з калькуляцією вартості.
+                <p className="text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
+                  Надішліть параметри проєкту або файл макета. Інженер-технолог надішле точну специфікацію з калькуляцією вартості.
                 </p>
+              </div>
 
-                <div className="space-y-4 pt-5 border-t border-slate-200">
+              <div className="space-y-5 pt-6 border-t border-slate-200 mt-6">
+                <div className="space-y-3">
                   <span className="text-[11px] font-sans font-bold uppercase tracking-widest text-slate-400 block">
                     ЗВ&apos;ЯЗОК З НАМИ
                   </span>
                   
-                  <div className="space-y-2.5 font-sans">
+                  <div className="space-y-2 font-sans">
                     <a
                       href="tel:+380689860016"
-                      className="flex items-center gap-2.5 text-lg sm:text-xl font-bold text-slate-900 hover:text-edelvin-blue transition-colors"
+                      className="flex items-center gap-2.5 text-lg sm:text-xl font-bold text-slate-900 hover:text-edelvin-blue transition-colors w-fit"
                     >
                       <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
                       <span>+380 (68) 986-00-16</span>
                     </a>
                     <a
                       href="tel:+380961793454"
-                      className="flex items-center gap-2.5 text-lg sm:text-xl font-bold text-slate-900 hover:text-edelvin-blue transition-colors"
+                      className="flex items-center gap-2.5 text-lg sm:text-xl font-bold text-slate-900 hover:text-edelvin-blue transition-colors w-fit"
                     >
                       <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
                       <span>+380 (96) 179-34-54</span>
                     </a>
                   </div>
                 </div>
-              </div>
 
-              {/* Email та Адреса компактно у 2 колонки для рівного закінчення з формою */}
-              <div className="pt-4 border-t border-slate-200 mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-sans text-slate-700">
-                <div>
-                  <span className="font-bold text-slate-900 block mb-1 text-[11px] uppercase tracking-wider">
-                    Прийом макетів:
-                  </span>
-                  <p className="hover:text-edelvin-blue cursor-pointer">print@edelvin.com.ua</p>
-                  <p className="hover:text-edelvin-blue cursor-pointer">etiqueta.es@gmail.com</p>
-                </div>
-                <div>
-                  <span className="font-bold text-slate-900 block mb-1 text-[11px] uppercase tracking-wider">
-                    Наша локація:
-                  </span>
-                  <p className="text-slate-600">м. Вінниця, вул. 600-річчя, 17</p>
+                {/* Email та Адреса компактно у 2 колонки для рівного закінчення з формою */}
+                <div className="pt-4 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-sans text-slate-700">
+                  <div>
+                    <span className="font-bold text-slate-400 block mb-1 text-[11px] uppercase tracking-wider">
+                      Прийом макетів:
+                    </span>
+                    <a href="mailto:print@edelvin.com.ua" className="hover:text-edelvin-blue block transition-colors">
+                      print@edelvin.com.ua
+                    </a>
+                    <a href="mailto:etiqueta.es@gmail.com" className="hover:text-edelvin-blue block transition-colors">
+                      etiqueta.es@gmail.com
+                    </a>
+                  </div>
+                  <div>
+                    <span className="font-bold text-slate-400 block mb-1 text-[11px] uppercase tracking-wider">
+                      Наша локація:
+                    </span>
+                    <p className="text-slate-700">м. Вінниця, вул. 600-річчя, 17</p>
+                  </div>
                 </div>
               </div>
             </div>

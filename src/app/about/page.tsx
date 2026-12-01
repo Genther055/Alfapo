@@ -21,6 +21,7 @@ import {
 import ScrollRevealText from "@/components/ScrollRevealText";
 import FullWidthVideoSection from "@/components/FullWidthVideoSection";
 import ProductionVideoPlayer from "@/components/ProductionVideoPlayer";
+import ContactSection from "@/components/ContactSection";
 import { useLanguage } from "@/context/LanguageContext";
 
 const trustIcons = [
@@ -718,6 +719,9 @@ export default function AboutPage() {
 
         </div>
       </section>
+
+      {/* БЛОК ЗВ'ЯЗКУ */}
+      <ContactSection />
 
     </div>
   );
