@@ -156,6 +156,13 @@ export default function ProductInquiryForm({
             <span>+380 (96) 179-34-54</span>
           </a>
           <a
+            href="tel:+380987669737"
+            className="flex items-center gap-1.5 text-slate-950 font-bold hover:text-edelvin-blue transition-colors"
+          >
+            <Phone className="w-3.5 h-3.5 text-edelvin-blue" />
+            <span>+380 (98) 766-97-37</span>
+          </a>
+          <a
             href="mailto:print@edelvin.com.ua"
             className="flex items-center gap-1.5 text-slate-700 hover:text-edelvin-blue transition-colors"
           >

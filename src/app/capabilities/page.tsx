@@ -1149,6 +1149,20 @@ export default function CapabilitiesPage() {
                         <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
                         <span>+380 (68) 986-00-16</span>
                       </a>
+                      <a
+                        href="tel:+380961793454"
+                        className="flex items-center gap-3 text-lg sm:text-xl text-white hover:text-edelvin-blue font-bold transition-colors w-fit"
+                      >
+                        <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
+                        <span>+380 (96) 179-34-54</span>
+                      </a>
+                      <a
+                        href="tel:+380987669737"
+                        className="flex items-center gap-3 text-lg sm:text-xl text-white hover:text-edelvin-blue font-bold transition-colors w-fit"
+                      >
+                        <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
+                        <span>+380 (98) 766-97-37</span>
+                      </a>
                     </div>
                   </div>
 

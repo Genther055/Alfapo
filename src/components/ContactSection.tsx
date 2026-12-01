@@ -54,6 +54,13 @@ export default function ContactSection() {
                     <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
                     <span>+380 (96) 179-34-54</span>
                   </a>
+                  <a
+                    href="tel:+380987669737"
+                    className="text-lg sm:text-xl font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
+                  >
+                    <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
+                    <span>+380 (98) 766-97-37</span>
+                  </a>
                 </div>
               </div>
 
