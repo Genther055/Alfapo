@@ -95,77 +95,66 @@ function ScrollFadeIn({
   );
 }
 
-// Parallax scroll image component
+// Photo slider component with clean left/right navigation arrows
 function ScrollParallaxImage({
   src,
+  images,
   alt,
 }: {
-  src: string;
+  src?: string;
+  images?: string[];
   alt: string;
 }) {
-  const containerRef = useRef<HTMLDivElement>(null);
+  const slides = images && images.length > 0 ? images : src ? [src] : [];
+  const [activeIdx, setActiveIdx] = useState(0);
 
-  useEffect(() => {
-    let ticking = false;
-
-    const updateParallax = () => {
-      const el = containerRef.current;
-      if (!el) return;
-
-      const rect = el.getBoundingClientRect();
-      const vh = window.innerHeight;
-
-      if (rect.bottom < -100 || rect.top > vh + 100) {
-        ticking = false;
-        return;
-      }
-
-      const total = vh + rect.height;
-      const current = vh - rect.top;
-      const progress = Math.max(0, Math.min(1, current / total));
-
-      const translateY = (0.5 - progress) * 36;
-      const opacity = progress < 0.1 ? Math.max(0.7, 0.7 + (progress / 0.1) * 0.3) : 1;
-
-      el.style.transform = `translate3d(0, ${translateY.toFixed(1)}px, 0)`;
-      el.style.opacity = opacity.toFixed(2);
-
-      ticking = false;
-    };
-
-    const onScroll = () => {
-      if (!ticking) {
-        window.requestAnimationFrame(updateParallax);
-        ticking = true;
-      }
-    };
-
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll, { passive: true });
-    updateParallax();
-
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-    };
-  }, []);
+  const prev = () => setActiveIdx((i) => (i - 1 + slides.length) % slides.length);
+  const next = () => setActiveIdx((i) => (i + 1) % slides.length);
 
   return (
-    <div
-      ref={containerRef}
-      className="relative aspect-[16/10] w-full overflow-hidden shadow-md bg-slate-100 will-change-transform rounded-sm border border-slate-200"
-      style={{
-        transform: "translate3d(0, 0px, 0)",
-        transition: "opacity 0.2s ease-out",
-      }}
-    >
+    <div className="relative aspect-[16/10] w-full overflow-hidden shadow-md bg-slate-100 rounded-sm border border-slate-200 group">
       <Image
-        src={src}
+        src={slides[activeIdx] || ""}
         alt={alt}
         fill
         sizes="(max-width: 768px) 100vw, 50vw"
-        className="object-cover object-center transition-transform duration-700 hover:scale-105"
+        className="object-cover object-center transition-all duration-500"
       />
+
+      {slides.length > 1 && (
+        <>
+          <button
+            type="button"
+            onClick={prev}
+            aria-label="Попереднє фото"
+            className="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-slate-900 border border-slate-200/80 shadow-md flex items-center justify-center transition-all cursor-pointer opacity-90 hover:opacity-100 hover:scale-105 z-10"
+          >
+            <ChevronLeft className="w-4 h-4" />
+          </button>
+          <button
+            type="button"
+            onClick={next}
+            aria-label="Наступне фото"
+            className="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-slate-900 border border-slate-200/80 shadow-md flex items-center justify-center transition-all cursor-pointer opacity-90 hover:opacity-100 hover:scale-105 z-10"
+          >
+            <ChevronRight className="w-4 h-4" />
+          </button>
+
+          <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-1.5 z-10">
+            {slides.map((_, idx) => (
+              <button
+                key={idx}
+                type="button"
+                onClick={() => setActiveIdx(idx)}
+                aria-label={`Фото ${idx + 1}`}
+                className={`h-1.5 rounded-full transition-all cursor-pointer ${
+                  idx === activeIdx ? "w-6 bg-white shadow-xs" : "w-1.5 bg-white/60 hover:bg-white/90"
+                }`}
+              />
+            ))}
+          </div>
+        </>
+      )}
     </div>
   );
 }
@@ -354,7 +343,11 @@ export default function AboutPage() {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
                 <div className="lg:col-span-6 order-2 lg:order-1">
                   <ScrollParallaxImage
-                    src="/images/products/stationery-mockup.jpg"
+                    images={[
+                      "/images/products/stationery-mockup.jpg",
+                      "/images/catalog/promo-flyers.jpg",
+                      "/images/catalog/corp-envelopes.jpg",
+                    ]}
                     alt="Фірмова поліграфічна продукція ТОВ «Альфа і Омега»"
                   />
                 </div>
@@ -390,7 +383,11 @@ export default function AboutPage() {
 
                 <div className="lg:col-span-6">
                   <ScrollParallaxImage
-                    src="/images/production/plant-facade.png"
+                    images={[
+                      "/images/production/plant-facade.png",
+                      "/images/catalog/labels-roll-labels.jpg",
+                      "/images/catalog/labels-kashering.jpg",
+                    ]}
                     alt="Виробничий комплекс ТОВ «Альфа і Омега» у Вінниці"
                   />
                 </div>
@@ -402,7 +399,11 @@ export default function AboutPage() {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
                 <div className="lg:col-span-6 order-2 lg:order-1">
                   <ScrollParallaxImage
-                    src="/images/products/hardcover-books-mockup.jpg"
+                    images={[
+                      "/images/products/hardcover-books-mockup.jpg",
+                      "/images/catalog/pub-catalogs.jpg",
+                      "/images/catalog/spec-calendars.jpg",
+                    ]}
                     alt="Зразки твердої палітурки 7БЦ та фірмових видань"
                   />
                 </div>
@@ -681,10 +682,18 @@ export default function AboutPage() {
             </div>
           </ScrollFadeIn>
 
-          {/* 6 виробів без сірих плашок: чисті білі картки з ховером */}
-          <div className="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8">
+          {/* 6 виробів з реальними фото-мокапами */}
+          <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {productsList.map((prod, idx) => {
-              const Icon = prod.accentIcon;
+              const productImages = [
+                "/images/catalog/pub-hardcover-books.jpg",
+                "/images/catalog/pub-kids-print.jpg",
+                "/images/catalog/labels-roll-labels.jpg",
+                "/images/catalog/promo-flyers.jpg",
+                "/images/catalog/corp-banking-blanks.jpg",
+                "/images/catalog/large-signage.jpg",
+              ];
+              const imgSrc = productImages[idx % productImages.length];
               return (
                 <ScrollFadeIn key={idx} delay={idx * 60}>
                   <Link
@@ -692,8 +701,14 @@ export default function AboutPage() {
                     className="p-6 bg-white border border-slate-200 hover:border-slate-950 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 rounded-xs flex flex-col justify-between group h-full block cursor-pointer"
                   >
                     <div>
-                      <div className="relative aspect-[4/3] bg-white border border-slate-100 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform duration-500">
-                        <Icon className="w-8 h-8 text-slate-500 group-hover:text-edelvin-blue transition-colors" />
+                      <div className="relative aspect-[4/3] bg-slate-100 border border-slate-100 overflow-hidden mb-5 rounded-xs">
+                        <Image
+                          src={imgSrc}
+                          alt={prod.title}
+                          fill
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                          className="object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
                       </div>
 
                       <span className="text-xs font-sans font-bold tracking-wider text-slate-400 uppercase block mb-1">

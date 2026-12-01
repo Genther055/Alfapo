@@ -79,7 +79,7 @@ export default function ProductionVideoPlayer({
   return (
     <div
       onClick={() => togglePlay()}
-      className={`relative aspect-[16/10] w-full rounded-xl overflow-hidden bg-slate-950 border border-slate-700/80 shadow-2xl group cursor-pointer select-none ${className}`}
+      className={`relative aspect-[16/10] w-full rounded-sm overflow-hidden bg-slate-950 border border-slate-200 shadow-lg group cursor-pointer select-none ${className}`}
     >
       {/* 1. Початковий постер-заглушка з плавною появою відео */}
       <div
@@ -114,16 +114,8 @@ export default function ProductionVideoPlayer({
       {/* 3. Градієнтні затемнення для читабельності інтерфейсу */}
       <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-slate-950/40 pointer-events-none" />
 
-      {/* 4. Верхня панель: фірмовий бейдж та статус запису */}
-      <div className="absolute top-3 sm:top-4 left-3 sm:left-4 right-3 sm:right-4 flex items-center justify-between pointer-events-none z-10">
-        <div className="inline-flex items-center gap-2 bg-slate-950/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/15 text-white shadow-lg">
-          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-          <span className="text-[10px] sm:text-xs font-sans font-bold uppercase tracking-wider text-slate-200">
-            {badge}
-          </span>
-        </div>
-
-        {/* Кнопки керування звуком та повним екраном */}
+      {/* 4. Верхня панель: лише мінімалістичні кнопки керування звуком та повним екраном */}
+      <div className="absolute top-3 sm:top-4 right-3 sm:right-4 flex items-center justify-end pointer-events-none z-10">
         <div className="flex items-center gap-1.5 pointer-events-auto">
           <button
             type="button"
@@ -134,7 +126,7 @@ export default function ProductionVideoPlayer({
             {isMuted ? (
               <VolumeX className="w-3.5 h-3.5 text-slate-300" />
             ) : (
-              <Volume2 className="w-3.5 h-3.5 text-emerald-400" />
+              <Volume2 className="w-3.5 h-3.5 text-white" />
             )}
           </button>
 
@@ -158,14 +150,9 @@ export default function ProductionVideoPlayer({
         </div>
       )}
 
-      {/* 6. Нижня панель: назва процесу та стан відтворення */}
+      {/* 6. Нижня панель: лише лаконічна назва та кнопка паузи/запуску */}
       <div className="absolute bottom-3 sm:bottom-4 left-3 sm:left-4 right-3 sm:right-4 flex items-end justify-between z-10 pointer-events-none">
-        <div className="space-y-0.5 max-w-[80%]">
-          {processName && (
-            <span className="text-[10px] sm:text-xs font-sans uppercase font-bold tracking-widest text-emerald-400 block drop-shadow-xs">
-              {processName}
-            </span>
-          )}
+        <div className="max-w-[82%]">
           <span className="text-xs sm:text-sm font-sans font-medium text-white block drop-shadow-md truncate">
             {title}
           </span>

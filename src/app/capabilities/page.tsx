@@ -88,7 +88,7 @@ function ScrollParallaxCard({
             alt={alt}
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-            className="object-contain p-2 group-hover:scale-110 transition-transform duration-700 ease-out"
+            className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
           />
         </div>
         <div>
@@ -1336,7 +1336,7 @@ export default function CapabilitiesPage() {
 
                   <button
                     type="submit"
-                    className="w-full py-4.5 bg-slate-950 hover:bg-edelvin-blue text-white font-sans text-xs uppercase font-bold tracking-[0.2em] transition-all duration-300 cursor-pointer shadow-lg hover:shadow-xl flex items-center justify-center gap-3 group"
+                    className="w-full py-4 px-6 bg-slate-950 hover:bg-edelvin-blue text-white font-sans text-xs uppercase font-bold tracking-[0.2em] rounded-xs transition-all duration-300 cursor-pointer shadow-lg hover:shadow-xl flex items-center justify-center gap-3 group"
                   >
                     <span>Отримати розрахунок та зразки матеріалів</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
