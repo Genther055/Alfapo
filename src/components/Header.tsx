@@ -323,25 +323,34 @@ export default function Header() {
 
               {/* Навігаційні посилання антиквою */}
               <nav className="hidden lg:flex items-center gap-4 xl:gap-6">
-                {/* Кнопка "Каталог" з повною інтерактивністю та плавною анімацією розкриття */}
-                <div className="relative">
+                {/* Розділена кнопка "Каталог": клік по назві веде на /catalog, стрілка збоку відкриває панель */}
+                <div className="relative flex items-center gap-0.5">
+                  <Link
+                    href="/catalog"
+                    onClick={() => setIsCatalogOpen(false)}
+                    className={`font-serif text-lg lg:text-xl xl:text-2xl font-normal transition-colors py-1 select-none ${
+                      pathname === "/catalog" || pathname.startsWith("/catalog")
+                        ? "text-edelvin-blue font-medium"
+                        : "text-slate-950 hover:text-edelvin-blue"
+                    }`}
+                  >
+                    {t.header.catalog}
+                  </Link>
                   <button
                     type="button"
                     onClick={() => {
                       setIsVisible(true);
                       setIsCatalogOpen(!isCatalogOpen);
                     }}
-                    className={`font-serif text-lg lg:text-xl xl:text-2xl font-normal transition-all flex items-center gap-1 cursor-pointer py-1 group select-none ${
-                      isCatalogOpen || pathname === "/catalog" || pathname.startsWith("/catalog")
-                        ? "text-edelvin-blue font-medium"
-                        : "text-slate-950 hover:text-edelvin-blue"
+                    className={`p-1.5 rounded-sm hover:bg-slate-100 transition-all cursor-pointer flex items-center justify-center ${
+                      isCatalogOpen ? "text-edelvin-blue bg-slate-100" : "text-slate-500 hover:text-edelvin-blue"
                     }`}
                     aria-expanded={isCatalogOpen}
-                    aria-label="Відкрити меню каталогу"
+                    aria-label="Відкрити спливаючу панель каталогу"
+                    title="Швидке меню каталогу"
                   >
-                    <span>{t.header.catalog}</span>
                     <ChevronDown
-                      className={`w-3.5 h-3.5 text-slate-500 group-hover:text-edelvin-blue transition-transform duration-300 ease-out ${
+                      className={`w-4 h-4 transition-transform duration-300 ease-out ${
                         isCatalogOpen ? "rotate-180 text-edelvin-blue" : ""
                       }`}
                     />
@@ -427,17 +436,31 @@ export default function Header() {
           {/* Мобільне розкривне меню */}
           {mobileMenuOpen && (
             <div className="lg:hidden border-t border-slate-200 bg-white p-6 space-y-4">
-              <button
-                type="button"
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  setIsVisible(true);
-                  setIsCatalogOpen(true);
-                }}
-                className="block text-left w-full font-serif text-2xl text-slate-950 hover:text-edelvin-blue transition-colors cursor-pointer"
-              >
-                {t.header.catalog} →
-              </button>
+              <div className="flex items-center justify-between gap-3">
+                <Link
+                  href="/catalog"
+                  onClick={() => {
+                    setMobileMenuOpen(false);
+                    setIsCatalogOpen(false);
+                  }}
+                  className="font-serif text-2xl text-slate-950 hover:text-edelvin-blue transition-colors"
+                >
+                  {t.header.catalog}
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMobileMenuOpen(false);
+                    setIsVisible(true);
+                    setIsCatalogOpen(true);
+                  }}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm bg-slate-100 hover:bg-slate-200 text-xs font-sans font-semibold text-slate-700 cursor-pointer transition-colors"
+                  aria-label="Відкрити панель каталогу"
+                >
+                  <span>Розділи</span>
+                  <ChevronDown className="w-3.5 h-3.5" />
+                </button>
+              </div>
               <Link
                 href="/products"
                 onClick={() => setMobileMenuOpen(false)}

@@ -259,69 +259,69 @@ export default function HomePage() {
       <section className="py-12 sm:py-16 bg-white border-b border-slate-200">
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 space-y-12">
           
-          {/* 2 АКТУАЛЬНІ НОВОРІЧНІ БЛОКИ (НАЙБІЛЬШИЙ АКЦЕНТ) */}
+          {/* 2 АКТУАЛЬНІ АКЦЕНТНІ БЛОКИ: НОВИЙ РІК ТА МЕНТАЛЬНЕ ЗДОРОВ'Я */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
-            {/* Новорічний блок 1 */}
+            {/* Акцентний блок 1: Новорічні подарункові книги */}
             <a
               href="#direct-contact"
-              className="group relative grid grid-cols-1 sm:grid-cols-12 overflow-hidden rounded-sm border border-slate-200 bg-slate-50 hover:border-slate-950 hover:shadow-xl transition-all duration-300"
+              className="group relative grid grid-cols-1 sm:grid-cols-12 overflow-hidden rounded-sm border border-slate-800 bg-slate-950 text-white hover:shadow-2xl hover:-translate-y-0.5 transition-all duration-300"
             >
-              <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[240px] overflow-hidden bg-slate-100">
+              <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[270px] overflow-hidden bg-slate-900">
                 <Image
-                  src="/images/seasonal/new-year-promo-1.jpg"
-                  alt="Новорічні подарункові видання та комплекти"
+                  src="/images/seasonal/new-year-promo-2.jpg"
+                  alt="Новорічні подарункові книги зі стрічками"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 40vw, 25vw"
                   className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
                 />
               </div>
-              <div className="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-4">
-                <div className="space-y-2.5">
-                  <span className="font-sans text-[11px] font-bold tracking-[0.22em] text-edelvin-blue uppercase block">
-                    АКТУАЛЬНО ДО СВЯТ
+              <div className="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-5">
+                <div className="space-y-3">
+                  <span className="inline-flex items-center gap-1.5 font-sans text-[11px] font-bold tracking-[0.22em] text-gold-300 uppercase">
+                    ЗИМОВА КОЛЕКЦІЯ 🎄
                   </span>
-                  <h2 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950 leading-snug group-hover:text-edelvin-blue transition-colors">
-                    Новорічні подарункові книги та набори
+                  <h2 className="font-serif text-2xl sm:text-3xl font-normal text-white leading-snug group-hover:text-gold-300 transition-colors">
+                    Подаруйте історію, що зігріває взимку
                   </h2>
-                  <p className="font-sans text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
-                    Святкове оформлення корпоративних подарунків, дитячих книг і фірмової поліграфії з доставкою до свят.
+                  <p className="font-sans text-sm sm:text-[15px] text-slate-300 font-normal leading-relaxed">
+                    Найкращі подарунки – це ті, в яких живуть дивовижні історії 🎄 Цієї зими подаруйте не просто книгу, а маленький світ, сповнений добра, магії та чарівних пригод.
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-2 text-xs font-sans font-bold uppercase tracking-widest text-slate-950 group-hover:text-edelvin-blue transition-colors pt-2">
+                <span className="inline-flex items-center gap-2 text-xs font-sans font-bold uppercase tracking-widest text-gold-300 group-hover:text-white transition-colors pt-2 border-t border-white/10">
                   <span>Замовити до Нового року</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </span>
               </div>
             </a>
 
-            {/* Новорічний блок 2 */}
+            {/* Акцентний блок 2: Турбота про команду та ментальне здоров'я */}
             <a
               href="#direct-contact"
-              className="group relative grid grid-cols-1 sm:grid-cols-12 overflow-hidden rounded-sm border border-slate-200 bg-slate-50 hover:border-slate-950 hover:shadow-xl transition-all duration-300"
+              className="group relative grid grid-cols-1 sm:grid-cols-12 overflow-hidden rounded-sm border border-emerald-950/20 bg-[#0f241e] text-white hover:shadow-2xl hover:-translate-y-0.5 transition-all duration-300"
             >
-              <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[240px] overflow-hidden bg-slate-100">
+              <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[270px] overflow-hidden bg-emerald-950">
                 <Image
-                  src="/images/seasonal/new-year-promo-2.jpg"
-                  alt="Святкова поліграфія та корпоративні подарунки"
+                  src="/images/products/wellness-cards-mockup.jpg"
+                  alt="Поліграфія для ментального здоров'я та підтримки команди"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 40vw, 25vw"
                   className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
                 />
               </div>
-              <div className="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-4">
-                <div className="space-y-2.5">
-                  <span className="font-sans text-[11px] font-bold tracking-[0.22em] text-edelvin-blue uppercase block">
-                    СЕЗОННА ПРОПОЗИЦІЯ
+              <div className="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-5">
+                <div className="space-y-3">
+                  <span className="inline-flex items-center gap-1.5 font-sans text-[11px] font-bold tracking-[0.22em] text-emerald-300 uppercase">
+                    ТУРБОТА ПРО КОМАНДУ • WELLBEING
                   </span>
-                  <h2 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950 leading-snug group-hover:text-edelvin-blue transition-colors">
-                    Святкове пакування та поліграфія
+                  <h2 className="font-serif text-2xl sm:text-3xl font-normal text-white leading-snug group-hover:text-emerald-300 transition-colors">
+                    Підтримка, яку відчувають щодня
                   </h2>
-                  <p className="font-sans text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
-                    Брендовані календарі, листівки, пакети й подарункові бокси для партнерів і співробітників.
+                  <p className="font-sans text-sm sm:text-[15px] text-slate-200 font-normal leading-relaxed">
+                    Воркбуки, щоденники вдячності та колоди МАК – теплий спосіб підтримати команду, зняти напругу й нагадати про турботу без зайвих слів.
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-2 text-xs font-sans font-bold uppercase tracking-widest text-slate-950 group-hover:text-edelvin-blue transition-colors pt-2">
-                  <span>Отримати прорахунок</span>
+                <span className="inline-flex items-center gap-2 text-xs font-sans font-bold uppercase tracking-widest text-emerald-300 group-hover:text-white transition-colors pt-2 border-t border-white/10">
+                  <span>Підібрати набір для команди</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </span>
               </div>

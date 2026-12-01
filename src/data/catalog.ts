@@ -24,6 +24,12 @@ export interface CatalogCluster {
 // 1. Спеціалізована карусель: «Новорічна та подарункова поліграфія»
 export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
   {
+    id: "ny-gift-books",
+    title: "Новорічні подарункові книги",
+    image: "/images/seasonal/new-year-promo-1.jpg",
+    link: "/products#books-binding",
+  },
+  {
     id: "ny-quarter-cal",
     title: "Квартальні календарі (1 або 3 пружини)",
     image: "/images/products/square/calendars-planner-mockup.jpg",
