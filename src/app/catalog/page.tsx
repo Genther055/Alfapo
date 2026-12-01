@@ -363,20 +363,20 @@ export default function CatalogPage() {
         <div className="mt-24 p-8 sm:p-12 border border-slate-200 bg-white rounded-xs flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6">
           <div className="max-w-2xl">
             <span className="font-sans text-xs font-bold uppercase tracking-widest text-edelvin-blue block mb-2">
-              НЕ ЗНАЙШЛИ ПОТРІБНОГО ВИРОБУ ЧИ СКЛАДНОГО ТЗ?
+              НЕ ЗНАЙШЛИ ПОТРІБНОГО ВИРОБУ?
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl text-slate-950 font-normal">
-              Виготовляємо індивідуальну та нестандартну поліграфію за вашими параметрами
+              Виготовляємо індивідуальну поліграфію за вашими параметрами
             </h3>
             <p className="text-sm text-slate-700 mt-2 font-normal leading-relaxed">
-              Індивідуальні вирубні контури Scorpio Vorey, білий тонер на прозорих плівках, тиснення фольгою Kurz, тверда палітурка великих форматів, рулонна етикетка для автоматичних аплікаторів.
+              Індивідуальні вирубні контури Scorpio Vorey, білий тонер на прозорих плівках, тиснення фольгою Kurz, тверда палітурка великих форматів, рулонна етикетка.
             </p>
           </div>
           <Link
             href="/#direct-contact"
             className="px-7 py-4 bg-slate-950 text-white font-sans text-xs font-bold uppercase tracking-wider rounded-xs hover:bg-edelvin-blue transition-colors shrink-0 flex items-center gap-2 shadow-sm hover:shadow-lg"
           >
-            <span>Зв'язатися з технологом</span>
+            <span>Зв'язатися з менеджером</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
