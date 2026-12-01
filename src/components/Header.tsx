@@ -292,7 +292,7 @@ export default function Header() {
 
         {/* Головна висока панель хедера */}
         <header className="bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-[0_4px_30px_rgba(0,0,0,0.02)] transition-all">
-          <div className="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 h-20 sm:h-24 md:h-26 flex items-center justify-between gap-4">
+          <div className="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 h-20 sm:h-24 flex items-center justify-between gap-4">
             
             {/* ЛІВА ЧАСТИНА: ЛОГОТИП ПО ВСІЙ ВИСОТІ + МЕНЮ */}
             <div className="flex items-center gap-4 lg:gap-7 shrink-0">
@@ -791,7 +791,10 @@ export default function Header() {
       )}
 
       {/* Прозорий спейсер для компенсації фіксованого хедера в потоці документа */}
-      <div className="h-22 sm:h-28 w-full shrink-0" aria-hidden="true" />
+      <div
+        className={`${showTopBar ? "h-[114px] sm:h-[132px]" : "h-[80px] sm:h-[96px]"} w-full shrink-0 transition-all`}
+        aria-hidden="true"
+      />
 
             {/* 2. БІЧНА ПАНЕЛЬ ВИБОРУ МОВИ ТА РЕГІОНУ (Лише коли відкрито)  */}
             {isRegionModalOpen && (

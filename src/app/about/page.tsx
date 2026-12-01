@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 import ScrollRevealText from "@/components/ScrollRevealText";
 import FullWidthVideoSection from "@/components/FullWidthVideoSection";
+import ProductionVideoPlayer from "@/components/ProductionVideoPlayer";
 import { useLanguage } from "@/context/LanguageContext";
 
 const trustIcons = [
@@ -151,7 +152,7 @@ function ScrollParallaxImage({
   return (
     <div
       ref={containerRef}
-      className="relative aspect-[4/3] w-full overflow-hidden shadow-sm bg-white will-change-transform rounded-xs border border-slate-200"
+      className="relative aspect-[16/10] w-full overflow-hidden shadow-md bg-slate-100 will-change-transform rounded-sm border border-slate-200"
       style={{
         transform: "translate3d(0, 0px, 0)",
         transition: "opacity 0.2s ease-out",
@@ -162,7 +163,7 @@ function ScrollParallaxImage({
         alt={alt}
         fill
         sizes="(max-width: 768px) 100vw, 50vw"
-        className="object-cover transition-transform duration-700 hover:scale-105"
+        className="object-cover object-center transition-transform duration-700 hover:scale-105"
       />
     </div>
   );
@@ -352,8 +353,8 @@ export default function AboutPage() {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
                 <div className="lg:col-span-6 order-2 lg:order-1">
                   <ScrollParallaxImage
-                    src="/images/team/team-office.jpg"
-                    alt="Команда та технічний відділ ТОВ «Альфа і Омега»"
+                    src="/images/products/stationery-mockup.jpg"
+                    alt="Фірмова поліграфічна продукція ТОВ «Альфа і Омега»"
                   />
                 </div>
 
@@ -400,8 +401,8 @@ export default function AboutPage() {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
                 <div className="lg:col-span-6 order-2 lg:order-1">
                   <ScrollParallaxImage
-                    src="/images/cases/luxury-restaurant-menu.jpg"
-                    alt="Зразки твердої палітурки 7БЦ та ресторанної поліграфії"
+                    src="/images/products/hardcover-books-mockup.jpg"
+                    alt="Зразки твердої палітурки 7БЦ та фірмових видань"
                   />
                 </div>
 
@@ -573,29 +574,46 @@ export default function AboutPage() {
                   </div>
 
                   <div className="lg:col-span-6">
-                    <div className="relative aspect-[16/10] bg-slate-950 overflow-hidden shadow-xl border border-slate-200 rounded-xs group">
-                      <Image
-                        src={
-                          activeProductionTab === 0
-                            ? "/images/cases/fest-limited-edition.jpg"
-                            : activeProductionTab === 1
-                            ? "/images/production/roll-label-machine.png"
-                            : activeProductionTab === 2
-                            ? "/images/cases/luxury-restaurant-menu.jpg"
-                            : activeProductionTab === 3
-                            ? "/images/cases/kids-books-games.png"
-                            : "/images/cases/luxury-resort-navigation.jpg"
-                        }
-                        alt={current.title}
-                        fill
-                        className="object-cover group-hover:scale-105 transition-transform duration-700"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent flex items-end p-6">
-                        <span className="text-base text-white tracking-wide font-normal">
-                          {current.category} • ТОВ «Альфа і Омега»
-                        </span>
-                      </div>
-                    </div>
+                    {(() => {
+                      const tabVideos = [
+                        {
+                          video: "/videos/production/konica-press-printing.mp4",
+                          poster: "/videos/production/posters/konica-press-printing-poster.jpg",
+                          process: "Цифровий друк продукції",
+                        },
+                        {
+                          video: "/videos/production/roll-label-scorpio-vorey.mp4",
+                          poster: "/videos/production/posters/roll-label-scorpio-vorey-poster.jpg",
+                          process: "Виготовлення рулонної етикетки",
+                        },
+                        {
+                          video: "/videos/production/hardcover-bookbinding-7bc.mp4",
+                          poster: "/videos/production/posters/hardcover-bookbinding-7bc-poster.jpg",
+                          process: "Книжкова палітурка 7БЦ",
+                        },
+                        {
+                          video: "/videos/production/offset-production-line.mp4",
+                          poster: "/videos/production/posters/offset-production-line-poster.jpg",
+                          process: "Офсетні серійні тиражі",
+                        },
+                        {
+                          video: "/videos/production/hot-foil-stamping.mp4",
+                          poster: "/videos/production/posters/hot-foil-stamping-poster.jpg",
+                          process: "Гаряче тиснення фольгою",
+                        },
+                      ];
+                      const activeMedia = tabVideos[activeProductionTab] || tabVideos[0];
+                      return (
+                        <ProductionVideoPlayer
+                          key={activeMedia.video}
+                          videoSrc={activeMedia.video}
+                          posterSrc={activeMedia.poster}
+                          title={current.title}
+                          processName={activeMedia.process}
+                          badge="Відео з виробництва"
+                        />
+                      );
+                    })()}
                   </div>
                 </div>
               </ScrollFadeIn>

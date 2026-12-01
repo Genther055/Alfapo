@@ -860,9 +860,9 @@ export default function ProductsPage() {
         </div>
       </section>
 
-      {/* 2. ЛАКОНІЧНА СТАТИЧНА СТРІЧКА УПРАВЛІННЯ (НЕ ЛИПНЕ І НЕ ПЕРЕКРИВАЄ ТЕКСТ) */}
-      <div className="border-b border-slate-200 bg-slate-50 py-4">
-        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 flex flex-wrap items-center justify-between gap-4">
+      {/* 2. ЗРУЧНА ПАНЕЛЬ НАВІГАЦІЇ ПО КОЛЕКЦІЯХ (ЗАКРІПЛЕНА ЗВЕРХУ, НІЧОГО НЕ ПЕРЕКРИВАЄ) */}
+      <div className="sticky top-0 z-30 border-b border-slate-200 bg-slate-50/95 backdrop-blur-md py-3.5 shadow-xs">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <button
               type="button"
@@ -878,7 +878,7 @@ export default function ProductsPage() {
           </div>
 
           <div className="flex items-center gap-3 text-xs font-sans">
-            <span className="text-slate-500">Консультація чергового інженера:</span>
+            <span className="text-slate-500 hidden sm:inline">Консультація технолога:</span>
             <a
               href="tel:+380689860016"
               className="font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-1.5"
@@ -888,27 +888,6 @@ export default function ProductsPage() {
             </a>
           </div>
         </div>
-      </div>
-
-      {/* ПЛАВАЮЧА КНОПКА БУРГЕР-МЕНЮ ЗБОКУ (ЗАВЖДИ ЗРУЧНО ВІДКРИТИ ПРИ СКРОЛІ) */}
-      <div className="fixed right-5 sm:right-8 bottom-8 z-40">
-        <button
-          type="button"
-          onClick={() => setIsDrawerOpen(true)}
-          className="flex items-center gap-3 px-5 py-3.5 bg-slate-950/95 hover:bg-edelvin-blue text-white rounded-full shadow-2xl border border-white/20 transition-all duration-300 hover:scale-105 cursor-pointer backdrop-blur-md group"
-          title="Відкрити меню напрямів продукції"
-        >
-          <Menu className="w-4 h-4 text-gold-300 group-hover:rotate-90 transition-transform duration-300" />
-          <span className="text-xs font-sans font-bold uppercase tracking-wider hidden sm:inline">
-            Колекції виробництва
-          </span>
-          <span className="text-xs font-sans font-bold uppercase tracking-wider sm:hidden">
-            Меню
-          </span>
-          <span className="w-5 h-5 rounded-full bg-white/20 text-[10px] font-bold flex items-center justify-center text-white">
-            9
-          </span>
-        </button>
       </div>
 
       {/* БІЧНИЙ БУРГЕР-DRAWER (САЙДБАР ЗБОКУ) */}
@@ -1065,16 +1044,11 @@ export default function ProductsPage() {
                   className="bg-white border border-slate-200 rounded-sm p-6 sm:p-8 flex flex-col justify-between hover:border-slate-950 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
                 >
                   <div className="space-y-4">
-                    {/* Заголовок та бейдж */}
+                    {/* Заголовок */}
                     <div className="flex items-start justify-between gap-4">
                       <h3 className="font-serif text-2xl sm:text-[26px] text-slate-950 font-normal group-hover:text-edelvin-blue transition-colors leading-snug">
                         {item.name}
                       </h3>
-                      {item.badge && (
-                        <span className="px-2.5 py-1 bg-blue-50 text-edelvin-blue border border-blue-200/60 rounded-xs text-[10px] font-sans font-bold uppercase tracking-wider shrink-0">
-                          {item.badge}
-                        </span>
-                      )}
                     </div>
 
                     {/* Живий читабельний опис */}

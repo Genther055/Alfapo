@@ -490,13 +490,13 @@ export default function CapabilitiesPage() {
           </div>
         </section>
 
-        {/* ВІДЕО-ПРОЦЕС: КОМПЛЕКС РУЛОННОЇ ЕТИКЕТКИ VOREY VD3350 ТА KONICA MINOLTA */}
+        {/* ВІДЕО-ПРОЦЕС: РУЛОННА ЕТИКЕТКА ТА ФІГУРНА ВИСІЧКА */}
         <FullWidthVideoSection
-          videoSrc="/videos/roll-label-vorey.mp4"
-          posterSrc="/videos/roll-label-vorey-poster.jpg"
-          eyebrow="ЦИФРОВИЙ РУЛОННИЙ ДРУК ТА ФІГУРНА ВИСІЧКА"
-          title="Промислова фінішна лінія етикетки Vorey VD3350"
-          description="Повний цикл виробництва самоклейної етикетки в рулонах: ламінування в лінію, цифрова контурна висічка зняттям облою та автоматична розпускна намотка на втулку. Ідеально підходить для швидкісних автоматичних аплікаторів на лініях розливу."
+          videoSrc="/videos/production/roll-label-scorpio-vorey.mp4"
+          posterSrc="/videos/production/posters/roll-label-scorpio-vorey-poster.jpg"
+          eyebrow="РУЛОННА ЕТИКЕТКА ДЛЯ БІЗНЕСУ"
+          title="Поліпропіленові та харчові етикетки з фігурною висічкою"
+          description="Повний цикл виготовлення самоклейної етикетки в рулонах: ламінування, контурна висічка будь-якої форми та намотка під автоматичні лінії розливу."
         />
 
         {/* Розділ: Серійні лінійки SKU */}
@@ -743,13 +743,13 @@ export default function CapabilitiesPage() {
           </div>
         </section>
 
-        {/* ВІДЕО-ПРОЦЕС 1: НИТКОШВЕЙНА ТА ПАЛІТУРНА ЛІНІЯ 7БЦ */}
+        {/* ВІДЕО-ПРОЦЕС 1: КНИЖКОВА ПРОДУКЦІЯ 7БЦ */}
         <FullWidthVideoSection
-          videoSrc="/videos/book-binding.mp4"
-          posterSrc="/videos/book-binding-poster.jpg"
-          eyebrow="КНИЖКОВО-ЖУРНАЛЬНА МАНУФАКТУРА 7БЦ"
-          title="Автоматичне ниткошвейне скріплення блоків"
-          description="Швидкісна промислова лінія Horizon та НШС забезпечує надійне зшивання книжкових блоків нитками з подальшим обтисканням на гідравлічних пресах. Жодних випадкових розпадів блоку навіть при щоденному навантаженні."
+          videoSrc="/videos/production/hardcover-bookbinding-7bc.mp4"
+          posterSrc="/videos/production/posters/hardcover-bookbinding-7bc-poster.jpg"
+          eyebrow="КНИГИ ТА ТВЕРДА ПАЛІТУРКА 7БЦ"
+          title="Книги, щоденники та каталоги з прошивкою ниткою"
+          description="Виготовлення книжкових блоків із ниткошвейним скріпленням і міцною твердою палітуркою 7БЦ. Зручне розкриття на 180° та висока зносостійкість при щоденному використанні."
         />
 
         {/* Розділ: Косметика, масла та непродовольчі товари */}
@@ -999,13 +999,13 @@ export default function CapabilitiesPage() {
         </div>
       </section>
 
-        {/* ВІДЕО-ПРОЦЕС 2: АВТОМАТИЗОВАНЕ СКЛАДСЬКЕ ПАКУВАННЯ ТА ЛОГІСТИКА */}
+        {/* ВІДЕО-ПРОЦЕС 2: ПОДАРУНКОВЕ ПАКУВАННЯ ТА КАШИРОВАНІ БОКСИ */}
         <FullWidthVideoSection
-          videoSrc="/videos/packaging-line.mp4"
-          posterSrc="/videos/packaging-line-poster.jpg"
-          eyebrow="СКЛАДСЬКА ЛОГІСТИКА ТА ПАЛЕТУВАННЯ"
-          title="Захищене пакування та автоматизоване стрейчування"
-          description="Кожна партія продукції пакується у вологозахисні короби та автоматично обмотується на палетувальній лінії. Гарантована цілісність тиражу при міжрегіональній доставці власним автопарком або кур'єрськими службами."
+          videoSrc="/videos/production/rigid-boxes-packaging.mp4"
+          posterSrc="/videos/production/posters/rigid-boxes-packaging-poster.jpg"
+          eyebrow="ПАКУВАННЯ ТА ПОДАРУНКОВІ БОКСИ"
+          title="Жорсткі кашировані коробки та комплектація тиражів"
+          description="Виготовлення брендованих коробок, подарункових наборів і захисне пакування готових партій для безпечної доставки по Вінниці та всій Україні."
         />
 
             {/* 6. ISO ТА ЧОМУ ЦЕ ПРАЦЮЄ ДЛЯ B2B                             */}

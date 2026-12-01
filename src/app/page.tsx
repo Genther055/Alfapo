@@ -255,10 +255,79 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* СПЕЦІАЛІЗОВАНІ КАРУСЕЛІ PROM-STYLE: НОВОРІЧНА ТА WELLBEING ПОЛІГРАФІЯ */}
+      {/* АКТУАЛЬНА ПРОПОЗИЦІЯ: 2 НОВОРІЧНІ АКЦЕНТНІ БЛОКИ + КАРУСЕЛІ */}
       <section className="py-12 sm:py-16 bg-white border-b border-slate-200">
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 space-y-12">
           
+          {/* 2 АКТУАЛЬНІ НОВОРІЧНІ БЛОКИ (НАЙБІЛЬШИЙ АКЦЕНТ) */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
+            {/* Новорічний блок 1 */}
+            <a
+              href="#direct-contact"
+              className="group relative grid grid-cols-1 sm:grid-cols-12 overflow-hidden rounded-sm border border-slate-200 bg-slate-50 hover:border-slate-950 hover:shadow-xl transition-all duration-300"
+            >
+              <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[240px] overflow-hidden bg-slate-100">
+                <Image
+                  src="/images/seasonal/new-year-promo-1.jpg"
+                  alt="Новорічні подарункові видання та комплекти"
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 40vw, 25vw"
+                  className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <div className="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-4">
+                <div className="space-y-2.5">
+                  <span className="font-sans text-[11px] font-bold tracking-[0.22em] text-edelvin-blue uppercase block">
+                    АКТУАЛЬНО ДО СВЯТ
+                  </span>
+                  <h2 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950 leading-snug group-hover:text-edelvin-blue transition-colors">
+                    Новорічні подарункові книги та набори
+                  </h2>
+                  <p className="font-sans text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
+                    Святкове оформлення корпоративних подарунків, дитячих книг і фірмової поліграфії з доставкою до свят.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-xs font-sans font-bold uppercase tracking-widest text-slate-950 group-hover:text-edelvin-blue transition-colors pt-2">
+                  <span>Замовити до Нового року</span>
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                </span>
+              </div>
+            </a>
+
+            {/* Новорічний блок 2 */}
+            <a
+              href="#direct-contact"
+              className="group relative grid grid-cols-1 sm:grid-cols-12 overflow-hidden rounded-sm border border-slate-200 bg-slate-50 hover:border-slate-950 hover:shadow-xl transition-all duration-300"
+            >
+              <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[240px] overflow-hidden bg-slate-100">
+                <Image
+                  src="/images/seasonal/new-year-promo-2.jpg"
+                  alt="Святкова поліграфія та корпоративні подарунки"
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 40vw, 25vw"
+                  className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <div className="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-4">
+                <div className="space-y-2.5">
+                  <span className="font-sans text-[11px] font-bold tracking-[0.22em] text-edelvin-blue uppercase block">
+                    СЕЗОННА ПРОПОЗИЦІЯ
+                  </span>
+                  <h2 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950 leading-snug group-hover:text-edelvin-blue transition-colors">
+                    Святкове пакування та поліграфія
+                  </h2>
+                  <p className="font-sans text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
+                    Брендовані календарі, листівки, пакети й подарункові бокси для партнерів і співробітників.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 text-xs font-sans font-bold uppercase tracking-widest text-slate-950 group-hover:text-edelvin-blue transition-colors pt-2">
+                  <span>Отримати прорахунок</span>
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                </span>
+              </div>
+            </a>
+          </div>
+
           {/* КАРУСЕЛЬ 1: НОВОРІЧНА ТА ПОДАРУНКОВА ПОЛІГРАФІЯ */}
           <PromCarousel
             title="Новорічна та подарункова поліграфія"
