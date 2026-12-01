@@ -2,9 +2,14 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
-import { CATALOG_CLUSTERS, ProductItem, CatalogCluster } from "@/data/catalog";
+import {
+  CATALOG_CLUSTERS,
+  ProductItem,
+  getCatalogProductBySlug,
+  getAllCatalogSlugs,
+} from "@/data/catalog";
 import ProductInquiryForm from "@/components/ProductInquiryForm";
-import { ChevronRight, ArrowRight, ShieldCheck, Check, Layers, Sliders, Truck } from "lucide-react";
+import { ChevronRight, ArrowRight, Check, Layers, Sliders, Truck } from "lucide-react";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -12,18 +17,11 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
-  let product: ProductItem | undefined;
-  for (const cluster of CATALOG_CLUSTERS) {
-    const found = cluster.items.find((i) => i.slug === slug);
-    if (found) {
-      product = found;
-      break;
-    }
-  }
+  const { product } = getCatalogProductBySlug(slug);
 
   const title = product ? `${product.name} – Друк та виготовлення у Вінниці` : "Поліграфічна продукція";
   const description = product
-    ? `${product.shortDesc} Мінімальний тираж від ${product.minQty} шт. Термін виконання: ${product.turnaround}. Виробничий комплекс ТОВ «Альфа і Омега» у Вінниці.`
+    ? `${product.shortDesc} Мінімальний тираж від ${product.minQty} шт. Виробничий комплекс ТОВ «Альфа і Омега» у Вінниці.`
     : "Поліграфічна продукція від виробника ТОВ «Альфа і Омега».";
 
   return {
@@ -41,29 +39,15 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 export async function generateStaticParams() {
-  const slugs: { slug: string }[] = [];
-  CATALOG_CLUSTERS.forEach((cluster) => {
-    cluster.items.forEach((item) => {
-      slugs.push({ slug: item.slug });
-    });
-  });
-  return slugs;
+  return getAllCatalogSlugs();
 }
 
 export default async function ProductDetailPage({ params }: PageProps) {
   const { slug } = await params;
 
-  let product: ProductItem | undefined;
-  let currentCluster: CatalogCluster | undefined;
-
-  for (const cluster of CATALOG_CLUSTERS) {
-    const found = cluster.items.find((i) => i.slug === slug);
-    if (found) {
-      product = found;
-      currentCluster = cluster;
-      break;
-    }
-  }
+  const resolved = getCatalogProductBySlug(slug);
+  let product: ProductItem | undefined = resolved.product;
+  let currentCluster = resolved.cluster;
 
   if (!product) {
     product = {
@@ -86,11 +70,11 @@ export default async function ProductDetailPage({ params }: PageProps) {
   const productImage = product.image || "/images/branding/alfa-omega-showcase.png";
 
   return (
-    <div className="bg-white min-h-screen py-16 sm:py-24 text-slate-900 selection:bg-edelvin-blue selection:text-white">
+    <div className="bg-white min-h-screen pt-10 pb-16 sm:pt-14 sm:pb-24 text-slate-900 selection:bg-edelvin-blue selection:text-white">
       <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
         
         {/* Хлібні крихти */}
-        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-sans text-slate-500 mb-10">
+        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-sans text-slate-500 mb-8 sm:mb-10">
           <Link href="/" className="hover:text-slate-950 transition-colors">Головна</Link>
           <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
           <Link href="/catalog" className="hover:text-slate-950 transition-colors">Каталог</Link>
@@ -98,7 +82,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
             <>
               <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
               <Link
-                href={`/catalog?category=${currentCluster.id}`}
+                href={`/catalog#${currentCluster.id}`}
                 className="hover:text-slate-950 transition-colors hidden sm:inline"
               >
                 {currentCluster.title}
@@ -110,28 +94,28 @@ export default async function ProductDetailPage({ params }: PageProps) {
         </nav>
 
         {/* 1. ГОЛОВНИЙ ПРЕЗЕНТАЦІЙНИЙ БЛОК ПРОДУКТУ */}
-        <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start pb-16 border-b border-slate-200">
+        <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start pb-16 border-b border-slate-200">
           
           {/* Фотографія виробу */}
-          <div className="lg:col-span-7 space-y-4">
-            <div className="relative aspect-[16/11] w-full bg-slate-50 overflow-hidden rounded-xs border border-slate-200 shadow-sm group">
+          <div className="lg:col-span-6 space-y-4">
+            <div className="relative aspect-square w-full max-w-[640px] bg-slate-50 overflow-hidden rounded-xs border border-slate-200 shadow-sm group">
               <Image
                 src={productImage}
                 alt={product.name}
                 fill
                 priority
-                sizes="(max-width: 1024px) 100vw, 58vw"
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover group-hover:scale-103 transition-transform duration-700 ease-out"
               />
             </div>
-            <div className="flex items-center justify-between text-xs font-sans text-slate-500 pt-1">
+            <div className="flex items-center justify-between text-xs font-sans text-slate-500 pt-1 max-w-[640px]">
               <span>ТОВ «Альфа і Омега» • Виробничий комплекс у Вінниці</span>
-              <span>Сертифікований друк ISO / FOGRA39</span>
+              <span>Сертифікований друк ISO</span>
             </div>
           </div>
 
           {/* Опис та технічні параметри виробу */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className="lg:col-span-6 space-y-6">
             <div>
               <span className="font-sans text-xs font-bold text-edelvin-blue uppercase tracking-[0.25em] block mb-2">
                 {currentCluster?.title || "ПОЛІГРАФІЯ ВІД ВИРОБНИКА"}
@@ -152,12 +136,8 @@ export default async function ProductDetailPage({ params }: PageProps) {
                 <span className="text-slate-950 font-bold">від {product.minQty} шт</span>
               </div>
               <div className="flex items-center justify-between py-2 border-b border-slate-100">
-                <span className="text-slate-500">Термін виготовлення:</span>
-                <span className="text-edelvin-blue font-bold">{product.turnaround}</span>
-              </div>
-              <div className="flex items-center justify-between py-2 border-b border-slate-100">
                 <span className="text-slate-500">Колірний стандарт:</span>
-                <span className="text-slate-950 font-bold">CMYK / FOGRA39 / ISO 12647</span>
+                <span className="text-slate-950 font-bold">CMYK</span>
               </div>
               <div className="flex items-center justify-between py-2">
                 <span className="text-slate-500">Форма оплати:</span>
@@ -187,7 +167,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
                 href="#inquiry"
                 className="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-slate-950 text-white font-sans text-xs font-bold uppercase tracking-widest hover:bg-edelvin-blue transition-colors rounded-xs shadow-xs"
               >
-                <span>Замовити консультацію технолога</span>
+                <span>Консультація менеджера</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </a>
             </div>
@@ -283,7 +263,10 @@ export default async function ProductDetailPage({ params }: PageProps) {
                 >
                   <div>
                     {relItem.image && (
-                      <div className="relative aspect-[16/10] w-full bg-slate-50 overflow-hidden mb-4 rounded-xs border border-slate-100">
+                      <Link
+                        href={`/catalog/${relItem.slug}`}
+                        className="block relative aspect-square w-full bg-slate-50 overflow-hidden mb-4 rounded-xs border border-slate-100"
+                      >
                         <Image
                           src={relItem.image}
                           alt={relItem.name}
@@ -291,7 +274,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
                           sizes="(max-width: 768px) 100vw, 33vw"
                           className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                         />
-                      </div>
+                      </Link>
                     )}
                     <h4 className="font-serif text-xl text-slate-950 font-normal group-hover:text-edelvin-blue transition-colors leading-snug">
                       {relItem.name}

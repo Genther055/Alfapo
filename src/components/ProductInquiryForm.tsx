@@ -1,17 +1,16 @@
 "use client";
 
 import React, { useState } from "react";
-import { CheckCircle2, Phone, Mail, Clock, Send, ShieldCheck } from "lucide-react";
+import { CheckCircle2, Phone, Mail, Send, ShieldCheck } from "lucide-react";
 
 interface ProductInquiryFormProps {
   productName: string;
-  turnaround: string;
+  turnaround?: string;
   minQty: number;
 }
 
 export default function ProductInquiryForm({
   productName,
-  turnaround,
   minQty,
 }: ProductInquiryFormProps) {
   const [name, setName] = useState("");
@@ -40,7 +39,7 @@ export default function ProductInquiryForm({
           Отримати консультацію або замовити тираж
         </h3>
         <p className="font-sans text-xs sm:text-sm text-slate-600 font-normal mt-2 leading-relaxed">
-          Наш технолог проконсультує щодо оптимального паперу, способу друку та оздоблення під ваші задачі.
+          Наш менеджер проконсультує щодо оптимального паперу, способу друку та оздоблення під ваші задачі.
         </p>
       </div>
 
@@ -94,28 +93,17 @@ export default function ProductInquiryForm({
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label className="block text-xs font-sans text-slate-600 font-bold uppercase tracking-wider mb-1.5">
-                Орієнтовний тираж (від {minQty} шт)
-              </label>
-              <input
-                type="text"
-                value={qty}
-                onChange={(e) => setQty(e.target.value)}
-                placeholder={`наприклад: ${minQty * 5} шт`}
-                className="w-full px-4 py-3 bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:border-slate-950 focus:bg-white focus:outline-none transition-colors rounded-xs"
-              />
-            </div>
-            <div>
-              <label className="block text-xs font-sans text-slate-600 font-bold uppercase tracking-wider mb-1.5">
-                Термін виконання
-              </label>
-              <div className="w-full px-4 py-3 bg-slate-100 border border-slate-200 text-slate-700 text-sm rounded-xs flex items-center gap-2">
-                <Clock className="w-4 h-4 text-slate-400 shrink-0" />
-                <span>Стандартно {turnaround}</span>
-              </div>
-            </div>
+          <div>
+            <label className="block text-xs font-sans text-slate-600 font-bold uppercase tracking-wider mb-1.5">
+              Орієнтовний тираж (від {minQty} шт)
+            </label>
+            <input
+              type="text"
+              value={qty}
+              onChange={(e) => setQty(e.target.value)}
+              placeholder={`наприклад: ${minQty * 5} шт`}
+              className="w-full px-4 py-3 bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:border-slate-950 focus:bg-white focus:outline-none transition-colors rounded-xs"
+            />
           </div>
 
           <div>
@@ -137,7 +125,7 @@ export default function ProductInquiryForm({
               disabled={isSubmitting}
               className="w-full sm:w-auto px-8 py-3.5 bg-slate-950 text-white font-sans text-xs font-bold uppercase tracking-widest hover:bg-edelvin-blue transition-colors rounded-xs flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
             >
-              <span>{isSubmitting ? "Надсилаємо..." : "Надіслати запит технологу"}</span>
+              <span>{isSubmitting ? "Надсилаємо..." : "Надіслати запит менеджеру"}</span>
               <Send className="w-3.5 h-3.5" />
             </button>
 

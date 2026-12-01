@@ -698,11 +698,20 @@ export default function AboutPage() {
                 "/images/catalog/corp-banking-blanks.jpg",
                 "/images/catalog/large-signage.jpg",
               ];
+              const productLinks = [
+                "/catalog/hardcover-books",
+                "/catalog/kids-print",
+                "/catalog/roll-labels",
+                "/catalog/flyers",
+                "/catalog/banking-blanks",
+                "/catalog/signage",
+              ];
               const imgSrc = productImages[idx % productImages.length];
+              const targetLink = productLinks[idx % productLinks.length];
               return (
                 <ScrollFadeIn key={idx} delay={idx * 60}>
                   <Link
-                    href={prod.link}
+                    href={targetLink}
                     className="p-6 bg-white border border-slate-200 hover:border-slate-950 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 rounded-xs flex flex-col justify-between group h-full block cursor-pointer"
                   >
                     <div>

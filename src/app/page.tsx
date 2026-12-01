@@ -3,77 +3,18 @@
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { CATALOG_CLUSTERS, NEW_YEAR_GIFT_ITEMS, WELLBEING_MENTAL_ITEMS } from "@/data/catalog";
+import {
+  CATALOG_CLUSTERS,
+  NEW_YEAR_GIFT_ITEMS,
+  WELLBEING_MENTAL_ITEMS,
+  HOME_CAROUSEL_ITEMS,
+} from "@/data/catalog";
 import { useLanguage } from "@/context/LanguageContext";
 import ScrollRevealText from "@/components/ScrollRevealText";
-import ProductCarousel, { CarouselItem } from "@/components/ProductCarousel";
+import ProductCarousel from "@/components/ProductCarousel";
 import FullWidthVideoSection from "@/components/FullWidthVideoSection";
 import PromCarousel from "@/components/PromCarousel";
 import DualVideoSection from "@/components/DualVideoSection";
-
-// Вибрані кейси для головної каруселі
-const HOME_CAROUSEL_ITEMS: CarouselItem[] = [
-  {
-    id: "home-ao-showcase",
-    title: "Комплексні брендовані рішення «Альфа і Омега»",
-    subtitle: "Крафтові пакети, шоубокси, фігурна етикетка та розгортки",
-    category: "Фірмова продукція",
-    image: "/images/branding/alfa-omega-showcase.png",
-    description: "Повний асортимент представницької поліграфії з фірмовою символікою: пакети з гарячим тисненням, жорсткі коробки, самоклейні етикетки та контурна висічка.",
-    badge: "Alfa & Omega Brand",
-    link: "/catalog",
-  },
-  {
-    id: "home-packaging-mockup",
-    title: "Пакування та коробки з індивідуальною висічкою",
-    subtitle: "Крафтові пакети, фармацевтичні пачки та преміум-косметика",
-    category: "Упаковка та розгортки",
-    image: "/images/capabilities/mockup-pharma-box.jpg",
-    description: "Індивідуальна конструкторська розробка розгорток коробок, вирубних штампів та паперових пакетів для ритейлу й фармації.",
-    badge: "Конструкторське бюро",
-    link: "/catalog/boxes",
-  },
-  {
-    id: "home-cosmetics-line",
-    title: "Етикетки для лінійки органічної косметики",
-    subtitle: "Флакони, баночки, туби та сироватки",
-    category: "Косметичний сектор",
-    image: "/images/capabilities/mockup-delivery-box.jpg",
-    description: "Вологостійкі та олієстійкі плівкові етикетки з шовковистим лаком для косметичних засобів та доглядових лінійок.",
-    badge: "Стійка плівка",
-    link: "/catalog/stickers",
-  },
-  {
-    id: "home-olive-line",
-    title: "Серійні етикетки для скляної тари різного об'єму",
-    subtitle: "Масштабування дизайну від мініатюр до пляшок 1 л",
-    category: "Олії та делікатеси",
-    image: "/images/capabilities/mockup-food-retail.jpg",
-    description: "Пропорційне масштабування етикеток під будь-який діаметр скляної пляшки з жиростійким покриттям.",
-    badge: "Серійний друк",
-    link: "/catalog/roll-labels",
-  },
-  {
-    id: "home-coffee-sku",
-    title: "Серійні етикетки для лінійки крафтової кави",
-    subtitle: "Єдина колірна дизайн-система для кавових дой-паків",
-    category: "Крафтові бренди",
-    image: "/images/products/stationery-mockup.jpg",
-    description: "Зручне масштабування для брендів з широким асортиментом: зміна назв, ваги, дат обсмаження та QR-кодів в одному замовленні.",
-    badge: "Серійний друк",
-    link: "/catalog/roll-labels",
-  },
-  {
-    id: "home-craft-bottles",
-    title: "Поліпропіленові серійні етикетки для ліній розливу",
-    subtitle: "Флакони, банки, побутова хімія та харчова продукція",
-    category: "Поліпропілен PP",
-    image: "/images/capabilities/mockup-craft-distillery.jpg",
-    description: "Промисловий рулонний друк на білих та прозорих поліпропіленових плівках і напівглянці для автоматичних ліній розливу та аплікаторів.",
-    badge: "AccurioLabel 400",
-    link: "/catalog/roll-labels",
-  },
-];
 import {
   ArrowRight,
   ShieldCheck,

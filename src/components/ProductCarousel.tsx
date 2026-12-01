@@ -164,15 +164,30 @@ export default function ProductCarousel({
             className="w-[85vw] sm:w-[360px] md:w-[400px] shrink-0 snap-start flex flex-col justify-between bg-white border border-slate-200/90 hover:border-slate-950 hover:shadow-xl transition-all duration-300 rounded-xs group overflow-hidden"
           >
             {/* Зображення */}
-            <div className={`relative ${getAspectClass()} w-full bg-slate-50 overflow-hidden`}>
-              <Image
-                src={item.image}
-                alt={item.title}
-                fill
-                sizes="(max-width: 768px) 85vw, 400px"
-                className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-              />
-            </div>
+            {item.link ? (
+              <Link
+                href={item.link}
+                className={`block relative ${getAspectClass()} w-full bg-slate-50 overflow-hidden`}
+              >
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  fill
+                  sizes="(max-width: 768px) 85vw, 400px"
+                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                />
+              </Link>
+            ) : (
+              <div className={`relative ${getAspectClass()} w-full bg-slate-50 overflow-hidden`}>
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  fill
+                  sizes="(max-width: 768px) 85vw, 400px"
+                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                />
+              </div>
+            )}
 
             {/* Текстовий контент картки */}
             <div className="p-5 sm:p-6 flex flex-col flex-1 justify-between">

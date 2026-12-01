@@ -3,158 +3,16 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { CATALOG_CLUSTERS, NEW_YEAR_GIFT_ITEMS, WELLBEING_MENTAL_ITEMS } from "@/data/catalog";
-import { Search, ArrowRight, Sparkles, Filter, CheckCircle2, ArrowUpRight } from "lucide-react";
-import ProductCarousel, { CarouselItem } from "@/components/ProductCarousel";
+import {
+  CATALOG_CLUSTERS,
+  NEW_YEAR_GIFT_ITEMS,
+  WELLBEING_MENTAL_ITEMS,
+  LABEL_SHOWCASE_ITEMS,
+  PACKAGING_SHOWCASE_ITEMS,
+} from "@/data/catalog";
+import { Search, ArrowRight } from "lucide-react";
+import ProductCarousel from "@/components/ProductCarousel";
 import PromCarousel from "@/components/PromCarousel";
-
-// Вибрані серійні етикетки для інтерактивної каруселі
-const LABEL_SHOWCASE_ITEMS: CarouselItem[] = [
-  {
-    id: "label-kvass",
-    title: "Етикетка для традиційних напоїв та бродіння",
-    subtitle: "Фігурна висічна етикетка для скляної тари",
-    category: "Напої та бродіння",
-    image: "/images/catalog/showcase-beverage.jpg",
-    description: "Преміальна фігурна самоклейна етикетка для скляних пляшок. Стійка до вологи, конденсату та охолодження в холодильних камерах.",
-    badge: "Рулонна лінія",
-    link: "/catalog/roll-labels",
-  },
-  {
-    id: "label-mors",
-    title: "Серійні етикетки для лінійки напоїв та соків",
-    subtitle: "Серійний випуск для скляних пляшок 0,75 л та 0,33 л",
-    category: "Безалкогольні напої",
-    image: "/images/catalog/showcase-juice.jpg",
-    description: "Друк серії смаків в одному тиражі на Konica Minolta AccurioLabel 400. Точна передача пастельних відтінків та гравюрних ілюстрацій.",
-    badge: "AccurioLabel 400",
-    link: "/catalog/roll-labels",
-  },
-  {
-    id: "coffee-sku",
-    title: "Серійні етикетки для крафтової кави та чаю",
-    subtitle: "Єдина колірна дизайн-система для кавових дой-паків",
-    category: "Крафтова кава",
-    image: "/images/catalog/showcase-coffee.jpg",
-    description: "Єдина колірна дизайн-система для кавових дой-паків. Легка заміна сортів, ваги, дат обсмаження та QR-кодів без зупинки виробництва.",
-    badge: "Серійний друк",
-    link: "/catalog/roll-labels",
-  },
-  {
-    id: "food-delicco",
-    title: "Етикетки для скляної тари, соусів та консервації",
-    subtitle: "Промислове маркування харчової продукції",
-    category: "Харчовий сектор",
-    image: "/images/catalog/showcase-food.jpg",
-    description: "Промислове тиражування самоклейної етикетки для скляних банок та пластикових відер. Стійкість до жирів, олій та перепадів температур.",
-    badge: "Харчова тара",
-    link: "/catalog/stickers",
-  },
-  {
-    id: "polypropylene-roll",
-    title: "Поліпропіленові рулонні етикетки",
-    subtitle: "Білі та прозорі плівки PP для автоматичних аплікаторів",
-    category: "Побутова хімія, косметика та HoReCa",
-    image: "/images/catalog/showcase-polypropylene.jpg",
-    description: "Вологостійкі та зносостійкі поліпропіленові етикетки для флаконів, дозаторів та каністр. Стійкість до води, олій та хімічних речовин.",
-    badge: "Поліпропілен PP",
-    link: "/catalog/roll-labels",
-  },
-  {
-    id: "olive-oil",
-    title: "Серійні етикетки для лінійки олій",
-    subtitle: "Масштабування від мініатюр до пляшок 1 л",
-    category: "Олії та делікатеси",
-    image: "/images/catalog/showcase-oil.jpg",
-    description: "Пропорційне масштабування етикетки під будь-який діаметр пляшки з олієстійким ламінуванням.",
-    badge: "Масштабування лінійки",
-    link: "/catalog/roll-labels",
-  },
-  {
-    id: "cosmetics-natural",
-    title: "Етикетки для косметики та фармакології",
-    subtitle: "Вологостійкі плівки для флаконів, баночок та туб",
-    category: "Косметика та фарма",
-    image: "/images/catalog/showcase-cosmetics.jpg",
-    description: "Білі та прозорі вологостійкі поліпропіленові плівки із захисним лаком від стирання та хімічного впливу.",
-    badge: "Стійка плівка",
-    link: "/catalog/stickers",
-  },
-  {
-    id: "organic-milk",
-    title: "Етикетки для молочної та фермерської продукції",
-    subtitle: "Стійкість до вологи, конденсату та низьких температур",
-    category: "Молочна продукція",
-    image: "/images/catalog/showcase-dairy.jpg",
-    description: "Друк на водостійкому поліпропілені з сертифікованими фарбами для прямого контакту з харчовою тарою.",
-    badge: "Харчовий допуск",
-    link: "/catalog/roll-labels",
-  },
-];
-
-// Вибрані пакувальні та преміум-рішення
-const PACKAGING_SHOWCASE_ITEMS: CarouselItem[] = [
-  {
-    id: "case-ao-showcase",
-    title: "Фірмові комплекти пакування «Альфа і Омега»",
-    subtitle: "Крафтові пакети, подарункові бокси та серійні етикетки",
-    category: "Фірмове пакування",
-    image: "/images/catalog/showcase-box-sets.jpg",
-    description: "Комплексне виробництво брендованої упаковки: жорсткі коробки, крафтові пакети з золотим тисненням та контурна висічка.",
-    badge: "Alfa & Omega Brand",
-    link: "/catalog",
-  },
-  {
-    id: "case-packaging-line",
-    title: "Пакування та коробки з індивідуальною висічкою",
-    subtitle: "Крафтові пакети, фармацевтичні пачки та преміум-косметика",
-    category: "Конструкторське бюро",
-    image: "/images/catalog/showcase-boxes-custom.jpg",
-    description: "Конструкторська розробка розгорток коробок, вирубних штампів та паперових пакетів для ритейлу й фармації.",
-    badge: "Конструкторське бюро",
-    link: "/catalog/boxes",
-  },
-  {
-    id: "case-cosmetics",
-    title: "Етикетки для лінійки органічної косметики",
-    subtitle: "Флакони, баночки, туби та дозатори",
-    category: "Косметичний сектор",
-    image: "/images/catalog/showcase-organic-cosmetics.jpg",
-    description: "Вологостійкі та олієстійкі плівкові етикетки з захисним лаком для флаконів, банок та косметичних туб.",
-    badge: "Стійка плівка",
-    link: "/catalog/stickers",
-  },
-  {
-    id: "case-olive",
-    title: "Серійні етикетки для скляної тари різного об'єму",
-    subtitle: "Масштабування дизайну від мініатюр до пляшок 1 л",
-    category: "Олії та делікатеси",
-    image: "/images/catalog/showcase-glass-bottles.jpg",
-    description: "Пропорційне масштабування етикеток під будь-який діаметр скляної пляшки з жиростійким покриттям.",
-    badge: "Серійний друк",
-    link: "/catalog/roll-labels",
-  },
-  {
-    id: "case-coffee",
-    title: "Серійні етикетки для лінійки крафтової кави",
-    subtitle: "Єдина колірна дизайн-система для кавових дой-паків",
-    category: "Крафтові бренди",
-    image: "/images/catalog/showcase-coffee-bags.jpg",
-    description: "Зручне масштабування для брендів з широким асортиментом: зміна назв, ваги, дат обсмаження та QR-кодів в одному замовленні.",
-    badge: "Серійний друк",
-    link: "/catalog/roll-labels",
-  },
-  {
-    id: "case-kids",
-    title: "Дитячі книги, настільні ігри та картки",
-    subtitle: "Тверда палітурка 7БЦ, ігрові поля, стікерпаки та фігурки",
-    category: "Книги та ігри",
-    image: "/images/catalog/showcase-kids-books.jpg",
-    description: "Комплексний випуск дитячих розвиваючих наборів: настільні ігри з кубиками, картки з кругленими кутами, альбоми наліпок.",
-    badge: "7БЦ Horizon",
-    link: "/catalog/kids-print",
-  },
-];
 
 export default function CatalogPage() {
   const [selectedCluster, setSelectedCluster] = useState<string>("all");
@@ -325,7 +183,10 @@ export default function CatalogPage() {
                     <div>
                       {/* Зображення виробу */}
                       {item.image && (
-                        <div className="relative aspect-square w-full bg-slate-50 overflow-hidden mb-4.5 rounded-xs border border-slate-100">
+                        <Link
+                          href={`/catalog/${item.slug}`}
+                          className="block relative aspect-square w-full bg-slate-50 overflow-hidden mb-4.5 rounded-xs border border-slate-100"
+                        >
                           <Image
                             src={item.image}
                             alt={item.name}
@@ -333,12 +194,14 @@ export default function CatalogPage() {
                             sizes="(max-width: 768px) 100vw, 33vw"
                             className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                           />
-                        </div>
+                        </Link>
                       )}
 
-                      <h3 className="font-serif text-xl sm:text-2xl font-normal text-slate-950 mt-1.5 group-hover:text-edelvin-blue transition-colors leading-snug">
-                        {item.name}
-                      </h3>
+                      <Link href={`/catalog/${item.slug}`} className="block">
+                        <h3 className="font-serif text-xl sm:text-2xl font-normal text-slate-950 mt-1.5 group-hover:text-edelvin-blue transition-colors leading-snug">
+                          {item.name}
+                        </h3>
+                      </Link>
 
                       <p className="text-xs sm:text-sm text-slate-700 font-normal mt-2 leading-relaxed">
                         {item.shortDesc}
