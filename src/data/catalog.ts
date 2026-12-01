@@ -80,7 +80,7 @@ export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
   {
     id: "ny-pens",
     title: "Фірмові ручки з нанесенням",
-    image: "/images/products/square/luxury-boutique-souvenirs.jpg",
+    image: "/images/catalog/corp-banking-blanks.jpg",
     link: "/products#corporate-souvenirs",
   },
   {

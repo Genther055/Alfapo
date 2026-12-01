@@ -113,13 +113,22 @@ function ScrollParallaxImage({
 
   return (
     <div className="relative aspect-[16/10] w-full overflow-hidden shadow-md bg-slate-100 rounded-sm border border-slate-200 group">
-      <Image
-        src={slides[activeIdx] || ""}
-        alt={alt}
-        fill
-        sizes="(max-width: 768px) 100vw, 50vw"
-        className="object-cover object-center transition-all duration-500"
-      />
+      <div
+        className="flex h-full w-full transition-transform duration-500 ease-out will-change-transform"
+        style={{ transform: `translateX(-${activeIdx * 100}%)` }}
+      >
+        {slides.map((slideSrc, idx) => (
+          <div key={idx} className="relative h-full w-full shrink-0">
+            <Image
+              src={slideSrc}
+              alt={alt}
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="object-cover object-center"
+            />
+          </div>
+        ))}
+      </div>
 
       {slides.length > 1 && (
         <>
@@ -383,11 +392,7 @@ export default function AboutPage() {
 
                 <div className="lg:col-span-6">
                   <ScrollParallaxImage
-                    images={[
-                      "/images/production/plant-facade.png",
-                      "/images/catalog/labels-roll-labels.jpg",
-                      "/images/catalog/labels-kashering.jpg",
-                    ]}
+                    src="/images/production/plant-facade.png"
                     alt="Виробничий комплекс ТОВ «Альфа і Омега» у Вінниці"
                   />
                 </div>

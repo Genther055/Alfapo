@@ -821,11 +821,6 @@ export default function ProductsPage() {
 
         <div className="relative z-10 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           <div className="max-w-4xl space-y-6">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 border border-white/15 rounded-full text-[11px] font-sans font-bold uppercase tracking-widest text-gold-300">
-              <span className="w-1.5 h-1.5 rounded-full bg-gold-400"></span>
-              Виробничий комплекс ТОВ «Альфа і Омега»
-            </div>
-
             <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl font-normal text-white tracking-tight leading-[1.08]">
               Поліграфічна продукція <br />
               <span className="italic font-light text-blue-400">
@@ -849,7 +844,7 @@ export default function ProductsPage() {
               </div>
               <div>
                 <span className="text-slate-400 block mb-1">Тиражі:</span>
-                <span className="text-white font-bold text-sm sm:text-base">від 1 шт. до серій</span>
+                <span className="text-white font-bold text-sm sm:text-base">від малих тиражів до серійного друку</span>
               </div>
               <div>
                 <span className="text-slate-400 block mb-1">Доставка:</span>
@@ -867,7 +862,7 @@ export default function ProductsPage() {
             <button
               type="button"
               onClick={() => setIsDrawerOpen(true)}
-              className="inline-flex items-center gap-2.5 px-4 py-2.5 bg-slate-950 text-white hover:bg-edelvin-blue rounded-full text-xs font-sans font-bold uppercase tracking-wider transition-all cursor-pointer shadow-xs group"
+              className="inline-flex items-center gap-2.5 px-5 py-2.5 bg-slate-950 text-white hover:bg-edelvin-blue rounded-xs text-xs font-sans font-bold uppercase tracking-wider transition-all cursor-pointer shadow-xs group"
             >
               <Menu className="w-4 h-4 text-gold-300 group-hover:rotate-90 transition-transform duration-300" />
               <span>Каталог колекцій (9 напрямів)</span>
@@ -1103,12 +1098,12 @@ export default function ProductsPage() {
         ))}
       </div>
 
-      {/* 4. ВІДЕО-БЛОК ВИРОБНИЦТВА НА ВСЮ ШИРИНУ */}
+      {/* 4. ВІДЕО-БЛОК ВИРОБНИЦТВА (ТЕМНО-СИНІЙ АКЦЕНТ) */}
       <FullWidthVideoSection
-        videoSrc="/videos/roll-label-vorey.mp4"
-        posterSrc="/videos/roll-label-vorey-poster.jpg"
+        videoSrc="/videos/production/roll-label-scorpio-vorey.mp4"
+        posterSrc="/videos/production/posters/roll-label-scorpio-vorey-poster.jpg"
         title="Промислове виробництво та обробка у Вінниці"
-        description="Комплекс промислових машин Konica Minolta AccurioPress, AccurioLabel 400, фінішні плотери Scorpio Vorey, ниткошвейні комплекси Horizon та потужна гільйотинна порізка."
+        description="Комплекс промислового обладнання для цифрового й офсетного друку, фінішні плотери, ниткошвейні комплекси та потужна гільйотинна порізка."
       />
 
       {/* 5. ФОРМА ПРЯМОГО ЗАПИТУ НА ПРОРАХУНОК ТИРАЖУ */}
@@ -1271,7 +1266,7 @@ export default function ProductsPage() {
                       <ArrowRight className="w-4 h-4" />
                     </button>
                     <span className="block text-[11px] text-slate-400 mt-2">
-                      Відповідаємо протягом 30 хвилин у робочий час (Пн–Пт: 09:00–18:00)
+                      Відповідаємо у робочий час (Пн–Пт: 09:00–18:00)
                     </span>
                   </div>
                 </form>
