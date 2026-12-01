@@ -878,7 +878,7 @@ export default function ProductsPage() {
           </div>
 
           <div className="flex items-center gap-3 text-xs font-sans">
-            <span className="text-slate-500 hidden sm:inline">Консультація технолога:</span>
+            <span className="text-slate-500 hidden sm:inline">Консультація менеджера:</span>
             <a
               href="tel:+380689860016"
               className="font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-1.5"
@@ -953,7 +953,7 @@ export default function ProductsPage() {
             {/* Низ бічного меню: контакти та швидкий прорахунок */}
             <div className="p-6 sm:p-8 bg-slate-50 border-t border-slate-200 space-y-4">
               <div className="flex items-center justify-between text-xs font-sans">
-                <span className="text-slate-500">Прямий номер інженера:</span>
+                <span className="text-slate-500">Прямий номер менеджера:</span>
                 <a
                   href="tel:+380689860016"
                   className="font-bold text-slate-950 hover:text-edelvin-blue transition-colors"
@@ -1124,7 +1124,7 @@ export default function ProductsPage() {
                 </h2>
                 
                 <p className="text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
-                  Надішліть параметри проєкту або файл макета. Інженер-технолог надішле точну специфікацію з калькуляцією вартості.
+                  Надішліть параметри проєкту або файл макета. Менеджер надішле точну специфікацію з калькуляцією вартості.
                 </p>
               </div>
 
@@ -1186,7 +1186,7 @@ export default function ProductsPage() {
                     Запит на прорахунок надіслано!
                   </h3>
                   <p className="text-slate-600 text-sm max-w-md mx-auto">
-                    Інженер-технолог вже отримав ваше технічне завдання і зв&apos;яжеться з вами протягом 30 хвилин для уточнення деталей тиражу.
+                    Наш менеджер уже отримав ваше технічне завдання і зв&apos;яжеться з вами найближчим часом для уточнення деталей тиражу.
                   </p>
                   <button
                     type="button"

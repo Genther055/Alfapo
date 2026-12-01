@@ -246,7 +246,7 @@ export default function HomePage() {
                   href="#direct-contact"
                   className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-slate-300 hover:text-white pb-1.5 transition-all cursor-pointer"
                 >
-                  <span>Консультація технолога</span>
+                  <span>Консультація менеджера</span>
                   <ArrowRight className="w-3.5 h-3.5 text-slate-400" />
                 </a>
               </div>
