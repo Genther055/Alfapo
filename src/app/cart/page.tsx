@@ -133,13 +133,13 @@ export default function CartPage() {
               <div className="space-y-10">
                 {/* Студійне фото продукції для живого, дизайнерського акценту */}
                 <div className="space-y-3">
-                  <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xs border border-slate-200 bg-white">
+                  <div className="relative aspect-[5/4] w-full overflow-hidden rounded-xs border border-slate-200 bg-white">
                     <Image
-                      src="/images/products/stationery-mockup.jpg"
-                      alt="Поліграфічна продукція Альфа і Омега"
+                      src="/images/cart-editorial.jpg"
+                      alt="Подарункові оксамитові блокноти з золотим тисненням Альфа і Омега"
                       fill
                       sizes="(max-width: 1024px) 100vw, 40vw"
-                      className="object-cover"
+                      className="object-cover object-center"
                     />
                   </div>
                   <div className="flex items-center justify-between text-[11px] font-sans text-slate-400">
