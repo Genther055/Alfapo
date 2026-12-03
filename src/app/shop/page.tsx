@@ -67,7 +67,7 @@ const SHOP_ITEMS: ShopItem[] = [
     bulkPrice: "від 20 шт: 135 ₴",
     inStock: true,
     desc: "Офіційний державний зразок, затверджений Міністерством освіти і науки України для початкової школи. Зручна розмітка за програмою НУШ.",
-    image: "/images/cases/kids-books-games.png",
+    image: "/images/cases/kids-books-games.jpg",
     badge: "Держстандарт МОН",
   },
   {
@@ -115,7 +115,7 @@ const SHOP_ITEMS: ShopItem[] = [
     bulkPrice: "від 50 шт: 20 ₴",
     inStock: true,
     desc: "Цупка презентаційна папка з картону 300 г/м² для договорів, комерційних пропозицій та виставок. Оснащена прорізом для візитки.",
-    image: "/images/branding/alfa-omega-showcase.png",
+    image: "/images/branding/alfa-omega-showcase.jpg",
     badge: "Картон 300 г/м²",
   },
   {
@@ -151,7 +151,7 @@ const SHOP_ITEMS: ShopItem[] = [
     bulkPrice: "безкоштовно при замовленні тиражу",
     inStock: true,
     desc: "Тактильний каталог матеріалів: зразки щільності від 80 до 350 г/м², Soft-Touch ламінація, фольга Kurz та вибірковий УФ-лак.",
-    image: "/images/cases/gift-box-cards.png",
+    image: "/images/cases/gift-box-cards.jpg",
     badge: "Для дизайнерів та B2B",
   },
 ];

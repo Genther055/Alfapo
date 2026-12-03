@@ -58,7 +58,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
       shortDesc: "Професійне виготовлення поліграфічної продукції у друкарні «Альфа і Омега».",
       turnaround: "1–2 робочих дні",
       minQty: 100,
-      image: "/images/branding/alfa-omega-showcase.png",
+      image: "/images/branding/alfa-omega-showcase.jpg",
     };
     currentCluster = CATALOG_CLUSTERS[0];
   }
@@ -67,7 +67,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
     .filter((item) => item.slug !== product?.slug)
     .slice(0, 3) || [];
 
-  const productImage = product.image || "/images/branding/alfa-omega-showcase.png";
+  const productImage = product.image || "/images/branding/alfa-omega-showcase.jpg";
 
   return (
     <div className="bg-white min-h-screen pt-10 pb-16 sm:pt-14 sm:pb-24 text-slate-900 selection:bg-edelvin-blue selection:text-white">

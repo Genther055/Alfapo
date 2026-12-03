@@ -87,7 +87,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Папір", val: "Офсетний 80–120 г/м², льон, верже" },
           { label: "Друк", val: "Повноколірний 4+0 або 4+4" },
         ],
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/branding/alfa-omega-showcase.jpg",
       },
       {
         id: "flyers-leaflets",
@@ -111,7 +111,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення", val: "Матова ламінація, скоба або пружина" },
           { label: "Наклад", val: "Від 10 примірників" },
         ],
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/branding/alfa-omega-showcase.jpg",
       },
       {
         id: "banking-operations-blanks",
@@ -147,7 +147,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     subtitle: "Представницькі матеріали, що підкреслюють статус компанії",
     leadText:
       "Фірмові папки для документів, презентаційні каталоги продукції, корпоративні блокноти та настільні планінги. Створюємо набори для виставок, семінарів та партнерів.",
-    bannerImage: "/images/branding/alfa-omega-showcase.png",
+    bannerImage: "/images/branding/alfa-omega-showcase.jpg",
     videoSrc: "/videos/production/offset-production-line.mp4",
     posterSrc: "/videos/production/posters/offset-production-line-poster.jpg",
     badge: "Іміджевий стандарт",
@@ -163,7 +163,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення", val: "Soft-Touch ламінація, золота фольга Kurz" },
           { label: "Товщина корінця", val: "0 мм (тонкі) або 5–10 мм (ємні)" },
         ],
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/branding/alfa-omega-showcase.jpg",
         badge: "Обов'язково для переговорів",
       },
       {
@@ -176,7 +176,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Скріплення", val: "Пружина біла, чорна, срібло або золото" },
           { label: "Додатково", val: "Перфорація сторінок для легкого відриву" },
         ],
-        image: "/images/cases/gift-box-cards.png",
+        image: "/images/cases/gift-box-cards.jpg",
       },
       {
         id: "catalogs-brochures",
@@ -212,7 +212,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Матеріал", val: "Крейдований картон 350 г/м², Soft-Touch" },
           { label: "Оздоблення", val: "Контурне вирубування, тиснення фольгою" },
         ],
-        image: "/images/labels/label-kvass.png",
+        image: "/images/labels/label-kvass.jpg",
         badge: "Вирубні хенгери",
       },
       {
@@ -225,7 +225,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Кріплення", val: "Двосторонній посилений скотч 3M" },
           { label: "Форма", val: "Кругла, овальна або довільна за штампом" },
         ],
-        image: "/images/branding/packaging-mockup-line.png",
+        image: "/images/branding/packaging-mockup-line.jpg",
       },
     ],
   },
@@ -287,7 +287,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Товщина корінця", val: "40 мм, 60 мм або 80 мм" },
           { label: "Обтяжка", val: "Ламінований повноколірний лайнер або бумвініл" },
         ],
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/branding/alfa-omega-showcase.jpg",
       },
       {
         id: "badges-lanyards-corp",
@@ -299,7 +299,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Матеріали", val: "Акрил, дерево, метал або прозорий м'який пластик" },
           { label: "Термін виготовлення", val: "2–4 робочих дні" },
         ],
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/branding/alfa-omega-showcase.jpg",
       },
       {
         id: "stamps-trodat-colop",
@@ -362,7 +362,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Обкладинка", val: "Картон 250–350 г/м² з бігуванням під відкривання" },
           { label: "Ламінація", val: "Матова, глянцева або оксамитова Soft-Touch" },
         ],
-        image: "/images/cases/kids-books-games.png",
+        image: "/images/cases/kids-books-games.jpg",
       },
       {
         id: "wire-o-binding",
@@ -411,7 +411,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Обсяг", val: "Від 8 до 64 сторінок" },
           { label: "Сумісність", val: "Будь-які папки з 2 або 4 кільцями" },
         ],
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/branding/alfa-omega-showcase.jpg",
       },
     ],
   },
@@ -462,7 +462,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Блок", val: "192 або 240 сторінок із нумерацією та змістом" },
           { label: "Опції", val: "Внутрішня кишенька на задньому форзаці під наліпки" },
         ],
-        image: "/images/cases/gift-box-cards.png",
+        image: "/images/cases/gift-box-cards.jpg",
       },
       {
         id: "resilience-leaflets",
@@ -499,7 +499,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення", val: "Тиснення кольоровою фольгою, Soft-Touch" },
           { label: "Упаковка", val: "Крафтові конверти або фірмовий бокс" },
         ],
-        image: "/images/cases/gift-box-cards.png",
+        image: "/images/cases/gift-box-cards.jpg",
       },
       {
         id: "bookmarks-quotes",
@@ -562,7 +562,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Папір", val: "Крейдований шовковистий 200–250 г/м²" },
           { label: "Оздоблення", val: "Гібридний Twin-Spot лак, тиснення на обкладинці" },
         ],
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/branding/alfa-omega-showcase.jpg",
       },
       {
         id: "pocket-calendars",
@@ -637,7 +637,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Ручки", val: "Шнур поліпропіленовий 5 мм, атласна стрічка, репсова тасьма" },
           { label: "Міцність", val: "Витримує вантаж до 5–7 кг" },
         ],
-        image: "/images/branding/alfa-omega-showcase.png",
+        image: "/images/branding/alfa-omega-showcase.jpg",
       },
       {
         id: "shubers-packaging",
@@ -649,7 +649,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення", val: "Soft-Touch ламінація, тиснення фольгою Kurz, вибірковий УФ-лак" },
           { label: "Застосування", val: "Подарункові бокси, текстиль, сувеніри, посуд" },
         ],
-        image: "/images/branding/packaging-mockup-line.png",
+        image: "/images/branding/packaging-mockup-line.jpg",
         badge: "Преміум пакування",
       },
       {
@@ -725,7 +725,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Опції", val: "Одночасне бігування та перфорація ліній відриву" },
           { label: "Швидкість", val: "Цифрова порізка одиничних зразків без виготовлення штампу" },
         ],
-        image: "/images/branding/carton-dieline-packaging.png",
+        image: "/images/branding/carton-dieline-packaging.jpg",
       },
     ],
   },

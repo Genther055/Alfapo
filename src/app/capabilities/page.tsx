@@ -404,7 +404,7 @@ export default function CapabilitiesPage() {
               <ScrollFadeIn delay={150}>
                 <div className="relative aspect-[4/3] bg-white overflow-hidden border border-slate-200 shadow-xl group">
                   <Image
-                    src="/images/capabilities/facility-building.png"
+                    src="/images/capabilities/facility-building.jpg"
                     alt="Виробничий комплекс ТОВ «Альфа і Омега», м. Вінниця"
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -673,7 +673,7 @@ export default function CapabilitiesPage() {
                 sub="Прецизійна передача півтонів для напоїв"
               />
               <ScrollParallaxCard
-                src="/images/branding/alfa-omega-showcase.png"
+                src="/images/branding/alfa-omega-showcase.jpg"
                 alt="Етикетка для натуральних напоїв"
                 title="Етикетка для натуральних напоїв"
                 sub="Крафтова основа • Пастельна гама"
@@ -880,7 +880,7 @@ export default function CapabilitiesPage() {
             {/* Зразки продукції */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <ScrollParallaxCard
-                src="/images/branding/alfa-omega-showcase.png"
+                src="/images/branding/alfa-omega-showcase.jpg"
                 alt="Брендований крафтовий пакет"
                 title="Брендований крафтовий пакет"
                 sub="Цупкий крафт-папір • Кручені ручки"

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description:
       "Сертифікований офісний папір А4 та А3, нотаріальні книги, бланки та шкільна документація у Вінниці.",
     url: "https://edelvin.com.ua/shop",
-    images: ["/images/cases/retail-srp-display.png"],
+    images: ["/images/cases/retail-srp-display.jpg"],
   },
 };
 

@@ -329,7 +329,7 @@ export const HOME_CAROUSEL_ITEMS: CarouselItem[] = [
     title: "Комплексні брендовані рішення «Альфа і Омега»",
     subtitle: "Крафтові пакети, шоубокси, фігурна етикетка та розгортки",
     category: "Фірмова продукція",
-    image: "/images/branding/alfa-omega-showcase.png",
+    image: "/images/branding/alfa-omega-showcase.jpg",
     description: "Повний асортимент представницької поліграфії з фірмовою символікою: пакети з гарячим тисненням, жорсткі коробки, самоклейні етикетки та контурна висічка.",
     badge: "Alfa & Omega Brand",
     link: "/catalog/home-ao-showcase",

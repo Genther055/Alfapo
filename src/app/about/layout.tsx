@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     description:
       "Історія виробничого комплексу 2 500 м² та команди з 46 професіоналів друкарської справи у Вінниці.",
     url: "https://edelvin.com.ua/about",
-    images: ["/images/production/plant-facade.png"],
+    images: ["/images/production/plant-facade.jpg"],
   },
 };
 

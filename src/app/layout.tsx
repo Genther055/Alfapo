@@ -58,7 +58,7 @@ export const metadata: Metadata = {
       "Виробничий комплекс цифрової поліграфії площею 2 500 м² у Вінниці. Промислова Konica Minolta AccurioPress C7090, ниткошвейний комплекс 7БЦ, рулонна етикетка, склад паперу. Безготівка з ПДВ.",
     images: [
       {
-        url: "/images/production/plant-facade.png",
+        url: "/images/production/plant-facade.jpg",
         width: 1200,
         height: 630,
         alt: "Виробничий комплекс ТОВ «Альфа і Омега» у Вінниці",
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     title: "Друкарня Вінниця – ТОВ «Альфа і Омега»",
     description:
       "Виробнича друкарня 2 500 м² у Вінниці. Офсетний та цифровий друк, книги 7БЦ, етикетка.",
-    images: ["/images/production/plant-facade.png"],
+    images: ["/images/production/plant-facade.jpg"],
   },
   robots: {
     index: true,

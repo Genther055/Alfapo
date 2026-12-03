@@ -559,7 +559,7 @@ export default function HomePage() {
               <div className="lg:col-span-7">
                 <div className="relative aspect-[16/10] w-full rounded-xs overflow-hidden border border-slate-200 shadow-xl group">
                   <Image
-                    src="/images/production/plant-facade.png"
+                    src="/images/production/plant-facade.jpg"
                     alt="Виробничий комплекс ТОВ «ТД «Альфа і Омега» у Вінниці"
                     fill
                     sizes="(max-width: 1024px) 100vw, 60vw"

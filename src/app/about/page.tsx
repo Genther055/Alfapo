@@ -394,7 +394,7 @@ export default function AboutPage() {
 
                 <div className="lg:col-span-6">
                   <ScrollParallaxImage
-                    src="/images/production/plant-facade.png"
+                    src="/images/production/plant-facade.jpg"
                     alt="Виробничий комплекс ТОВ «Альфа і Омега» у Вінниці"
                   />
                 </div>

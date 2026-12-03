@@ -18,8 +18,8 @@ export default function JsonLd() {
         "url": "https://edelvin.com.ua",
         "logo": "https://edelvin.com.ua/images/ao-logo.png",
         "image": [
-          "https://edelvin.com.ua/images/production/plant-facade.png",
-          "https://edelvin.com.ua/images/production/roll-label-machine.png",
+          "https://edelvin.com.ua/images/production/plant-facade.jpg",
+          "https://edelvin.com.ua/images/production/roll-label-machine.jpg",
           "https://edelvin.com.ua/images/team/team-office.jpg"
         ],
         "telephone": "+380689860016",

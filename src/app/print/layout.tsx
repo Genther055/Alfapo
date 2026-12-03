@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description:
       "Промислова цифра Konica Minolta AccurioPress C7090, автоконтроль IQ-501, книги 7БЦ, тиснення фольгою. Пряме виробництво 2 500 м² у Вінниці.",
     url: "https://edelvin.com.ua/print",
-    images: ["/images/production/roll-label-machine.png"],
+    images: ["/images/production/roll-label-machine.jpg"],
   },
 };
 

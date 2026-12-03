@@ -24,7 +24,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     department: "leadership",
     experience: "25+ років у поліграфії",
     bio: "Очільниця ТОВ «Торговий Дім \"Альфа і Омега\"». Понад 25 років веде підприємство від перших кроків до статусу лідера поліграфічного ринку з інноваційними цифровими комплексами Konica Minolta, масштабним книжковим виробництвом та експортом до США і країн Європи.",
-    image: "/images/production/plant-facade.png",
+    image: "/images/production/plant-facade.jpg",
   },
   {
     id: "chief-technologist",
@@ -91,7 +91,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     department: "bindery",
     experience: "12 років досвіду",
     bio: "Відповідає за виготовлення каталогів, звітів та книг у м'якій обкладинці з поліуретановим клеєм, який гарантує вільне розгортання видання на 180° без випадання сторінок.",
-    image: "/images/cases/kids-books-games.png",
+    image: "/images/cases/kids-books-games.jpg",
   },
 
   // 4. Клієнтський менеджмент та логістика (Sales)
@@ -111,7 +111,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     department: "service",
     experience: "15 років у компанії",
     bio: "Координує прямі відвантаження офісного паперу зі складу та адресну доставку готової поліграфічної продукції власним автопарком підприємства по Вінниці та Україні.",
-    image: "/images/production/plant-facade.png",
+    image: "/images/production/plant-facade.jpg",
   },
 ];
 
