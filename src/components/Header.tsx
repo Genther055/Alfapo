@@ -427,16 +427,13 @@ export default function Header() {
                 <User className="w-3.5 h-3.5" />
               </Link>
 
-              {/* Кошик */}
+              {/* Запит на прорахунок */}
               <Link
                 href="/cart"
                 className="relative text-slate-800 hover:text-slate-950 transition-all p-1 hover:scale-105"
-                title={t.header.cart}
+                title="Оформити запит на прорахунок"
               >
                 <ShoppingBag className="w-3.5 h-3.5" />
-                <span className="absolute -top-0.5 -right-0.5 w-3 h-3 rounded-full bg-slate-950 text-white flex items-center justify-center text-[7px] font-bold">
-                  0
-                </span>
               </Link>
             </div>
 

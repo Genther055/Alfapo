@@ -2,162 +2,267 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { Trash2, ArrowRight, CheckCircle2, ShieldCheck, Truck, Building2 } from "lucide-react";
+import {
+  ArrowRight,
+  CheckCircle2,
+  Truck,
+  Building2,
+  Phone,
+  Mail,
+  MapPin,
+  Paperclip,
+  FileText,
+  Check,
+  X,
+} from "lucide-react";
 import { submitLeadToTelegram } from "@/lib/telegram";
 
+const ORDER_CATEGORIES = [
+  "Рулонні та самоклейні етикетки",
+  "Книги у твердій палітурці 7БЦ",
+  "Коробки, шоубокси та пакування",
+  "Візитівки, флаєри, буклети",
+  "Корпоративна поліграфія та бланки",
+  "Новорічні та подарункові набори",
+  "Wellbeing, воркбуки та МАК-карти",
+  "Календарі та сувенірна продукція",
+  "Широкоформатний друк і стенди",
+  "Індивідуальне замовлення",
+];
+
 export default function CartPage() {
+  const [selectedProducts, setSelectedProducts] = useState<string[]>([]);
   const [deliveryType, setDeliveryType] = useState<"pickup" | "novaposhta">("pickup");
-  const [paymentType, setPaymentType] = useState<"mono" | "vat">("mono");
+  const [paymentType, setPaymentType] = useState<"vat" | "transfer">("vat");
+  const [attachment, setAttachment] = useState<File | null>(null);
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [orderSent, setOrderSent] = useState(false);
 
-  // Спільний кошик клієнта
-  const [items, setItems] = useState<Array<{
-    id: string;
-    title: string;
-    specs: string;
-    type: string;
-    qty: number;
-    price: number;
-  }>>([]);
-
-  const subtotal = items.reduce((acc, curr) => acc + curr.price, 0);
-
-  const removeItem = (id: string) => {
-    setItems(items.filter((i) => i.id !== id));
+  const toggleProduct = (name: string) => {
+    setSelectedProducts((prev) =>
+      prev.includes(name) ? prev.filter((item) => item !== name) : [...prev, name]
+    );
   };
 
   const handleCheckout = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    setIsSubmitting(true);
     const fd = new FormData(e.currentTarget);
-    const itemsSummary =
-      items.length > 0
-        ? items.map((i) => `• ${i.title} (${i.specs}) × ${i.qty} – ${i.price.toFixed(2)} ₴`).join("\n")
-        : "Кошик порожній / індивідуальне замовлення";
-    await submitLeadToTelegram({
-      source: "Кошик – Оформлення замовлення",
-      name: String(fd.get("customer") || ""),
-      phone: String(fd.get("phone") || ""),
-      delivery: deliveryType === "pickup" ? "Самовивіз (вул. 600-річчя, 17)" : "Нова Пошта",
-      payment: paymentType === "vat" ? "Безготівковий з ПДВ" : "Оплата карткою / Monobank",
-      total: `${subtotal.toFixed(2)} ₴`,
-      items: itemsSummary,
-    });
+
+    await submitLeadToTelegram(
+      {
+        source: "Сторінка замовлення та прорахунку",
+        name: String(fd.get("customer") || ""),
+        phone: String(fd.get("phone") || ""),
+        email: String(fd.get("email") || ""),
+        quantity: String(fd.get("quantity") || ""),
+        delivery:
+          deliveryType === "pickup"
+            ? "Самовивіз (м. Вінниця, вул. 600-річчя, 17)"
+            : "Нова Пошта (по всій Україні)",
+        payment:
+          paymentType === "vat"
+            ? "Безготівковий з ПДВ / Казначейство"
+            : "Оплата за реквізитами (ФОП / переказ)",
+        items:
+          selectedProducts.length > 0
+            ? selectedProducts.map((p) => `• ${p}`).join("\n")
+            : "Не обрано (див. коментар)",
+        message: String(fd.get("notes") || ""),
+      },
+      attachment
+    );
+
+    setIsSubmitting(false);
     setOrderSent(true);
   };
 
   return (
-    <div className="bg-white min-h-screen py-16 sm:py-24 text-slate-900 selection:bg-edelvin-blue selection:text-white">
+    <div className="bg-white min-h-screen py-14 sm:py-20 text-slate-900 selection:bg-edelvin-blue selection:text-white">
       <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
-        
         {/* Заголовок */}
-        <div className="pb-12 border-b border-slate-200 mb-12">
+        <div className="pb-10 border-b border-slate-200 mb-12">
           <span className="font-sans text-xs font-bold tracking-[0.25em] text-edelvin-blue uppercase block mb-3">
-            ОФОРМЛЕННЯ ЗАМОВЛЕННЯ
+            ІНДИВІДУАЛЬНИЙ ПРОРАХУНОК ТА ЗАМОВЛЕННЯ
           </span>
-          <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal tracking-tight text-slate-950">
-            Єдиний кошик замовлення
+          <h1 className="font-serif text-4xl sm:text-6xl font-normal tracking-tight text-slate-950">
+            Оформлення запиту на друк
           </h1>
-          <p className="text-base sm:text-lg text-slate-700 font-normal mt-4 max-w-2xl leading-relaxed">
-            Поліграфічна продукція на друк та готові складські канцтовари оформлюються разом в одну спільну накладну.
+          <p className="text-base sm:text-lg text-slate-600 font-normal mt-4 max-w-3xl leading-relaxed">
+            Онлайн-оплата на сайті наразі на етапі впровадження. Оберіть потрібні позиції нижче та залиште контакти – наш менеджер підготує точний прорахунок вартості та узгодить параметри тиражу.
           </p>
         </div>
 
         {orderSent ? (
-          <div className="max-w-2xl mx-auto bg-white border border-slate-300 p-12 sm:p-16 text-center space-y-6 shadow-sm rounded-sm">
-            <CheckCircle2 className="w-16 h-16 text-edelvin-blue mx-auto" />
+          <div className="max-w-2xl mx-auto bg-white border border-slate-200 p-10 sm:p-14 text-center space-y-6 shadow-sm rounded-xs">
+            <CheckCircle2 className="w-14 h-14 text-edelvin-blue mx-auto" />
             <span className="font-sans text-xs font-bold uppercase tracking-widest text-slate-500 block">
-              Замовлення №ED-2026-8491 успішно прийнято
+              Запит успішно передано менеджеру
             </span>
-            <h2 className="font-serif text-4xl font-normal text-slate-950">
-              Дякуємо за ваше замовлення
+            <h2 className="font-serif text-3xl sm:text-4xl font-normal text-slate-950">
+              Дякуємо за звернення
             </h2>
-            <p className="text-sm sm:text-base text-slate-700 font-normal leading-relaxed max-w-lg mx-auto">
-              Дані успішно передано у внутрішню чергу виробництва. Наш провідний менеджер перевірить параметри макета і зв'яжеться з вами протягом 15 хвилин.
+            <p className="text-sm sm:text-base text-slate-600 font-normal leading-relaxed max-w-lg mx-auto">
+              Менеджер «Альфа і Омега» вже отримав ваш запит, перевірить деталі та зв&apos;яжеться з вами найближчим часом.
             </p>
-            <div className="pt-6">
-              <Link
-                href="/"
-                className="inline-block bg-slate-950 text-white px-8 py-4 font-sans text-xs uppercase tracking-[0.2em] font-bold hover:bg-edelvin-blue transition-colors cursor-pointer"
+            <div className="pt-4 flex flex-wrap items-center justify-center gap-4">
+              <button
+                type="button"
+                onClick={() => {
+                  setOrderSent(false);
+                  setSelectedProducts([]);
+                  setAttachment(null);
+                }}
+                className="bg-white border border-slate-950 text-slate-950 px-7 py-3.5 font-sans text-xs uppercase tracking-widest font-bold hover:bg-slate-950 hover:text-white transition-colors cursor-pointer rounded-xs"
               >
-                Повернутися на головну →
+                Надіслати ще один запит
+              </button>
+              <Link
+                href="/catalog"
+                className="inline-flex items-center gap-2 bg-slate-950 text-white px-7 py-3.5 font-sans text-xs uppercase tracking-widest font-bold hover:bg-edelvin-blue transition-colors rounded-xs"
+              >
+                <span>Повернутися до каталогу</span>
+                <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
           </div>
         ) : (
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-            
-            {/* ЛІВА ЧАСТИНА: СПИСОК ТОВАРІВ */}
-            <div className="lg:col-span-7 space-y-6">
-              <div className="bg-white border border-slate-200 divide-y divide-slate-200 shadow-xs">
-                {items.length === 0 ? (
-                  <div className="p-16 text-center font-sans text-xs text-slate-500 space-y-4">
-                    <p>Ваш кошик зараз порожній.</p>
-                    <Link
-                      href="/catalog"
-                      className="inline-block text-xs uppercase font-bold text-slate-950 underline hover:text-edelvin-blue"
-                    >
-                      Перейти до каталогу продукції →
-                    </Link>
-                  </div>
-                ) : (
-                  items.map((item) => (
-                    <div key={item.id} className="p-6 sm:p-8 flex flex-col sm:flex-row justify-between items-start gap-6">
-                      <div className="space-y-2">
-                        <span className="font-sans text-[10px] font-bold uppercase tracking-widest text-edelvin-blue bg-blue-50 border border-blue-200 px-2.5 py-0.5 rounded-xs">
-                          {item.type}
-                        </span>
-                        <h3 className="font-serif text-2xl font-normal text-slate-950 mt-1 leading-snug">
-                          {item.title}
-                        </h3>
-                        <p className="font-sans text-xs text-slate-600">
-                          {item.specs}
-                        </p>
-                        <span className="font-sans text-xs font-bold text-slate-800 block pt-1">
-                          Кількість: {item.qty} шт
-                        </span>
-                      </div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+            {/* ЛІВА ЧАСТИНА: ВИБІР ПРОДУКЦІЇ, ЕТАПИ ТА КОНТАКТИ */}
+            <div className="lg:col-span-6 space-y-8">
+              {/* Вибір напрямів продукції */}
+              <div className="bg-white border border-slate-200 p-6 sm:p-8 rounded-xs space-y-5">
+                <div>
+                  <span className="font-sans text-[11px] font-bold uppercase tracking-widest text-edelvin-blue block mb-1.5">
+                    Крок 1 (за бажанням)
+                  </span>
+                  <h2 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950">
+                    Що саме плануєте друкувати?
+                  </h2>
+                  <p className="font-sans text-xs sm:text-sm text-slate-600 mt-1">
+                    Можна обрати один або кілька напрямів – вони автоматично додадуться до вашого запиту.
+                  </p>
+                </div>
 
-                      <div className="flex sm:flex-col items-end justify-between w-full sm:w-auto gap-4 shrink-0">
-                        <span className="font-sans text-2xl font-bold text-slate-950">
-                          {item.price.toFixed(2)} ₴
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() => removeItem(item.id)}
-                          className="font-sans text-xs text-slate-400 hover:text-red-600 uppercase flex items-center gap-1 cursor-pointer transition-colors"
-                        >
-                          <Trash2 className="w-3.5 h-3.5" />
-                          <span>Видалити</span>
-                        </button>
-                      </div>
-                    </div>
-                  ))
-                )}
+                <div className="flex flex-wrap gap-2.5">
+                  {ORDER_CATEGORIES.map((item) => {
+                    const isSelected = selectedProducts.includes(item);
+                    return (
+                      <button
+                        key={item}
+                        type="button"
+                        onClick={() => toggleProduct(item)}
+                        className={`inline-flex items-center gap-2 px-3.5 py-2.5 text-xs font-sans border rounded-xs transition-all cursor-pointer ${
+                          isSelected
+                            ? "bg-slate-950 text-white border-slate-950 font-semibold shadow-xs"
+                            : "bg-slate-50 text-slate-800 border-slate-200 hover:border-slate-950 hover:bg-white"
+                        }`}
+                      >
+                        {isSelected && <Check className="w-3.5 h-3.5 text-blue-400 shrink-0" />}
+                        <span>{item}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+
+                <div className="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3 text-xs font-sans">
+                  <span className="text-slate-500">
+                    Обрано позицій: <strong className="text-slate-950">{selectedProducts.length}</strong>
+                  </span>
+                  <Link
+                    href="/catalog"
+                    className="font-bold text-slate-950 hover:text-edelvin-blue transition-colors inline-flex items-center gap-1"
+                  >
+                    <span>Переглянути весь каталог</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
               </div>
 
-              <div className="flex flex-wrap justify-between items-center text-xs font-sans font-bold gap-4 pt-2">
-                <Link href="/catalog" className="hover:text-edelvin-blue transition-colors text-slate-700">
-                  ← Продовжити вибір у каталозі
-                </Link>
-                <Link href="/shop" className="hover:text-edelvin-blue transition-colors text-slate-700">
-                  + Додати канцтовари зі складу
-                </Link>
+              {/* Як відбувається оформлення */}
+              <div className="bg-slate-50 border border-slate-200 p-6 sm:p-8 rounded-xs space-y-4">
+                <span className="font-sans text-[11px] font-bold uppercase tracking-widest text-slate-500 block">
+                  Як відбувається замовлення
+                </span>
+                <div className="space-y-3.5 font-sans text-xs sm:text-sm text-slate-700">
+                  <div className="flex items-start gap-3">
+                    <span className="font-bold text-edelvin-blue shrink-0">01</span>
+                    <span>Ви залишаєте заявку з коротким описом виробу, тиражем або готовим макетом.</span>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <span className="font-bold text-edelvin-blue shrink-0">02</span>
+                    <span>Менеджер підбирає оптимальні матеріали, перевіряє макет і надсилає точну вартість.</span>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <span className="font-bold text-edelvin-blue shrink-0">03</span>
+                    <span>Після погодження запускаємо друк у Вінниці та відправляємо замовлення по всій Україні.</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Актуальні контакти напряму */}
+              <div className="border border-slate-200 bg-white p-6 sm:p-8 rounded-xs space-y-5">
+                <span className="font-sans text-[11px] font-bold uppercase tracking-widest text-slate-400 block">
+                  Або зв&apos;яжіться з нами напряму
+                </span>
+
+                <div className="flex flex-col gap-2 font-sans">
+                  <a
+                    href="tel:+380689860016"
+                    className="text-base sm:text-lg font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
+                  >
+                    <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
+                    <span>+380 (68) 986-00-16</span>
+                  </a>
+                  <a
+                    href="tel:+380961793454"
+                    className="text-base sm:text-lg font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
+                  >
+                    <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
+                    <span>+380 (96) 179-34-54</span>
+                  </a>
+                  <a
+                    href="tel:+380987669737"
+                    className="text-base sm:text-lg font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
+                  >
+                    <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
+                    <span>+380 (98) 766-97-37</span>
+                  </a>
+                </div>
+
+                <div className="pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-sans text-slate-700">
+                  <div className="space-y-1">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
+                      <Mail className="w-3.5 h-3.5 text-edelvin-blue" />
+                      <span>Електронна пошта</span>
+                    </span>
+                    <a href="mailto:print@edelvin.com.ua" className="block hover:text-edelvin-blue transition-colors">
+                      print@edelvin.com.ua
+                    </a>
+                    <a href="mailto:etiqueta.es@gmail.com" className="block hover:text-edelvin-blue transition-colors">
+                      etiqueta.es@gmail.com
+                    </a>
+                  </div>
+                  <div className="space-y-1">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
+                      <MapPin className="w-3.5 h-3.5 text-edelvin-blue" />
+                      <span>Наша локація</span>
+                    </span>
+                    <p className="text-slate-700">м. Вінниця, вул. 600-річчя, 17</p>
+                  </div>
+                </div>
               </div>
             </div>
 
-            {/* ПРАВА ЧАСТИНА: ДЕТАЛІ ОФОРМЛЕННЯ ТА ЧЕКАУТ */}
-            <div className="lg:col-span-5 bg-white border border-slate-300 p-8 sm:p-10 space-y-6 shadow-sm rounded-sm">
-              
+            {/* ПРАВА ЧАСТИНА: АКТИВНА ФОРМА ЗАПИТУ */}
+            <div className="lg:col-span-6 bg-white border border-slate-300 p-7 sm:p-10 space-y-6 shadow-sm rounded-xs">
               <div className="border-b border-slate-200 pb-4">
-                <span className="font-sans text-xs font-bold tracking-wider text-slate-500 uppercase block mb-1">
-                  ПІДСУМОК ЗАМОВЛЕННЯ
+                <span className="font-sans text-[11px] font-bold tracking-widest text-edelvin-blue uppercase block mb-1">
+                  Крок 2 • Заявка на прорахунок
                 </span>
-                <div className="flex justify-between items-baseline mt-2">
-                  <span className="font-serif text-xl text-slate-700">Разом до сплати:</span>
-                  <span className="font-sans text-3xl font-bold text-slate-950">
-                    {subtotal.toFixed(2)} ₴
-                  </span>
-                </div>
+                <h2 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950">
+                  Дані для розрахунку вартості
+                </h2>
               </div>
 
               <form onSubmit={handleCheckout} className="space-y-5 text-xs font-sans">
@@ -169,26 +274,51 @@ export default function CartPage() {
                     name="customer"
                     type="text"
                     required
-                    className="w-full bg-white border border-slate-300 p-3.5 text-slate-950 text-sm focus:outline-none focus:border-slate-950 transition-colors"
-                    placeholder="ТОВ / ПІБ замовника"
+                    className="w-full bg-white border border-slate-300 p-3.5 text-slate-950 text-sm focus:outline-none focus:border-slate-950 transition-colors rounded-xs"
+                    placeholder="Ім'я або назва компанії"
                   />
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-wider mb-1.5">
+                      Контактний номер телефону *
+                    </label>
+                    <input
+                      name="phone"
+                      type="tel"
+                      required
+                      className="w-full bg-white border border-slate-300 p-3.5 text-slate-950 text-sm focus:outline-none focus:border-slate-950 transition-colors rounded-xs"
+                      placeholder="+380 (__) ___-__-__"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-wider mb-1.5">
+                      Email (за бажанням)
+                    </label>
+                    <input
+                      name="email"
+                      type="email"
+                      className="w-full bg-white border border-slate-300 p-3.5 text-slate-950 text-sm focus:outline-none focus:border-slate-950 transition-colors rounded-xs"
+                      placeholder="name@company.ua"
+                    />
+                  </div>
                 </div>
 
                 <div>
                   <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-wider mb-1.5">
-                    Контактний номер телефону *
+                    Орієнтовний тираж та формат
                   </label>
                   <input
-                    name="phone"
-                    type="tel"
-                    required
-                    className="w-full bg-white border border-slate-300 p-3.5 text-slate-950 text-sm focus:outline-none focus:border-slate-950 transition-colors"
-                    placeholder="+38 (0__) ___-__-__"
+                    name="quantity"
+                    type="text"
+                    className="w-full bg-white border border-slate-300 p-3.5 text-slate-950 text-sm focus:outline-none focus:border-slate-950 transition-colors rounded-xs"
+                    placeholder="Наприклад: 500 шт, формат А5 або рулонна етикетка 50×80 мм"
                   />
                 </div>
 
                 {/* Спосіб отримання */}
-                <div className="space-y-2 pt-2">
+                <div className="space-y-2 pt-1">
                   <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-wider mb-1">
                     Спосіб отримання
                   </label>
@@ -196,7 +326,7 @@ export default function CartPage() {
                     <button
                       type="button"
                       onClick={() => setDeliveryType("pickup")}
-                      className={`p-3 text-left border transition-all cursor-pointer ${
+                      className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer ${
                         deliveryType === "pickup"
                           ? "border-slate-950 bg-slate-50 text-slate-950 font-bold"
                           : "border-slate-300 text-slate-600 hover:border-slate-400"
@@ -204,13 +334,13 @@ export default function CartPage() {
                     >
                       <Building2 className="w-4 h-4 mb-1 text-edelvin-blue" />
                       <span className="block text-xs">Самовивіз</span>
-                      <span className="text-[10px] font-normal text-slate-500">вул. 600-річчя, 17</span>
+                      <span className="text-[10px] font-normal text-slate-500">м. Вінниця, вул. 600-річчя, 17</span>
                     </button>
 
                     <button
                       type="button"
                       onClick={() => setDeliveryType("novaposhta")}
-                      className={`p-3 text-left border transition-all cursor-pointer ${
+                      className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer ${
                         deliveryType === "novaposhta"
                           ? "border-slate-950 bg-slate-50 text-slate-950 font-bold"
                           : "border-slate-300 text-slate-600 hover:border-slate-400"
@@ -218,35 +348,21 @@ export default function CartPage() {
                     >
                       <Truck className="w-4 h-4 mb-1 text-edelvin-blue" />
                       <span className="block text-xs">Нова Пошта</span>
-                      <span className="text-[10px] font-normal text-slate-500">По всій Україні</span>
+                      <span className="text-[10px] font-normal text-slate-500">Доставка по всій Україні</span>
                     </button>
                   </div>
                 </div>
 
-                {/* Форма оплати */}
-                <div className="space-y-2 pt-2">
+                {/* Форма розрахунку */}
+                <div className="space-y-2 pt-1">
                   <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-wider mb-1">
-                    Форма розрахунку
+                    Зручна форма оплати
                   </label>
                   <div className="grid grid-cols-2 gap-3">
                     <button
                       type="button"
-                      onClick={() => setPaymentType("mono")}
-                      className={`p-3 text-left border transition-all cursor-pointer ${
-                        paymentType === "mono"
-                          ? "border-slate-950 bg-slate-50 text-slate-950 font-bold"
-                          : "border-slate-300 text-slate-600 hover:border-slate-400"
-                      }`}
-                    >
-                      <ShieldCheck className="w-4 h-4 mb-1 text-edelvin-blue" />
-                      <span className="block text-xs">Карткою / LiqPay</span>
-                      <span className="text-[10px] font-normal text-slate-500">Без комісії</span>
-                    </button>
-
-                    <button
-                      type="button"
                       onClick={() => setPaymentType("vat")}
-                      className={`p-3 text-left border transition-all cursor-pointer ${
+                      className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer ${
                         paymentType === "vat"
                           ? "border-slate-950 bg-slate-50 text-slate-950 font-bold"
                           : "border-slate-300 text-slate-600 hover:border-slate-400"
@@ -254,25 +370,85 @@ export default function CartPage() {
                     >
                       <Building2 className="w-4 h-4 mb-1 text-edelvin-blue" />
                       <span className="block text-xs">Безготівка з ПДВ</span>
-                      <span className="text-[10px] font-normal text-slate-500">Рахунок-фактура</span>
+                      <span className="text-[10px] font-normal text-slate-500">Рахунок / Казначейство</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => setPaymentType("transfer")}
+                      className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer ${
+                        paymentType === "transfer"
+                          ? "border-slate-950 bg-slate-50 text-slate-950 font-bold"
+                          : "border-slate-300 text-slate-600 hover:border-slate-400"
+                      }`}
+                    >
+                      <FileText className="w-4 h-4 mb-1 text-edelvin-blue" />
+                      <span className="block text-xs">Оплата за реквізитами</span>
+                      <span className="text-[10px] font-normal text-slate-500">Рахунок для ФОП / переказ</span>
                     </button>
                   </div>
                 </div>
 
+                <div>
+                  <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-wider mb-1.5">
+                    Коментар або технічне завдання
+                  </label>
+                  <textarea
+                    name="notes"
+                    rows={3}
+                    className="w-full bg-white border border-slate-300 p-3.5 text-slate-950 text-sm focus:outline-none focus:border-slate-950 transition-colors rounded-xs resize-none"
+                    placeholder="Опишіть бажані матеріали, оздоблення (фольга, ламінація, висічка) або інші побажання..."
+                  />
+                </div>
+
+                {/* Прикріплення макета */}
+                <div>
+                  <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-wider mb-1.5">
+                    Прикріпити макет або файл ТЗ (за наявності)
+                  </label>
+                  {attachment ? (
+                    <div className="flex items-center justify-between px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xs text-xs text-slate-800">
+                      <span className="truncate max-w-[260px] flex items-center gap-2">
+                        <Paperclip className="w-3.5 h-3.5 text-edelvin-blue shrink-0" />
+                        <span className="truncate">{attachment.name}</span>
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => setAttachment(null)}
+                        className="text-slate-400 hover:text-red-600 p-1 cursor-pointer"
+                        aria-label="Видалити файл"
+                      >
+                        <X className="w-4 h-4" />
+                      </button>
+                    </div>
+                  ) : (
+                    <label className="flex items-center justify-center gap-2 w-full px-4 py-3 border border-dashed border-slate-300 hover:border-slate-950 bg-slate-50/70 hover:bg-white text-slate-600 hover:text-slate-950 rounded-xs cursor-pointer transition-colors text-xs">
+                      <Paperclip className="w-4 h-4 text-edelvin-blue" />
+                      <span>Обрати файл (PDF, AI, CDR, PNG, JPG, ZIP)</span>
+                      <input
+                        type="file"
+                        className="hidden"
+                        onChange={(e) => {
+                          const file = e.target.files?.[0] || null;
+                          setAttachment(file);
+                        }}
+                      />
+                    </label>
+                  )}
+                </div>
+
                 <button
                   type="submit"
-                  disabled={items.length === 0}
-                  className="w-full mt-4 bg-slate-950 text-white p-4 uppercase tracking-[0.2em] text-xs font-bold hover:bg-edelvin-blue transition-colors cursor-pointer text-center disabled:opacity-50"
+                  disabled={isSubmitting}
+                  className="w-full mt-2 bg-slate-950 text-white py-4 px-6 uppercase tracking-[0.18em] text-xs font-bold hover:bg-edelvin-blue transition-colors cursor-pointer rounded-xs flex items-center justify-center gap-2 disabled:opacity-60"
                 >
-                  Підтвердити замовлення →
+                  <span>{isSubmitting ? "Надсилаємо запит..." : "Надіслати запит менеджеру"}</span>
+                  <ArrowRight className="w-4 h-4" />
                 </button>
               </form>
-
             </div>
-
           </div>
         )}
-
       </div>
     </div>
   );
