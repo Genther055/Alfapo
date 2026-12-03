@@ -6,13 +6,10 @@ import Image from "next/image";
 import {
   ArrowRight,
   CheckCircle2,
-  Truck,
-  Building2,
   Phone,
   Mail,
   MapPin,
   Paperclip,
-  FileText,
   Check,
   X,
 } from "lucide-react";
@@ -146,7 +143,7 @@ export default function CartPage() {
                     />
                   </div>
                   <div className="flex items-center justify-between text-[11px] font-sans text-slate-400">
-                    <span>Власне виробництво у Вінниці • З 1998 року</span>
+                    <span>Власне виробництво у Вінниці • З 2018 року</span>
                     <Link
                       href="/catalog"
                       className="text-slate-900 font-semibold hover:text-edelvin-blue transition-colors inline-flex items-center gap-1"
@@ -178,7 +175,7 @@ export default function CartPage() {
                     <div className="py-4 flex items-baseline gap-5">
                       <span className="font-serif text-xl text-edelvin-blue shrink-0">03</span>
                       <p className="font-sans text-sm text-slate-700 leading-relaxed">
-                        Запускаємо друк на власних машинах у Вінниці та доставляємо по всій Україні.
+                        Запускаємо друк у Вінниці та доставляємо по всій Україні.
                       </p>
                     </div>
                   </div>
@@ -337,74 +334,142 @@ export default function CartPage() {
                       </div>
                     </div>
 
-                    {/* Спосіб отримання та форма оплати в одну чисту 2-колонкову композицію */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-1">
-                      <div className="space-y-2">
-                        <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-widest">
+                    {/* Спосіб отримання та форма оплати – чистий типографічний дизайнерський блок без іконок */}
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
+                      <div className="space-y-2.5">
+                        <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-[0.2em]">
                           Спосіб отримання
                         </label>
-                        <div className="grid grid-cols-2 gap-2.5">
+                        <div className="grid grid-cols-2 border border-slate-200 rounded-xs divide-x divide-slate-200 bg-white overflow-hidden">
                           <button
                             type="button"
                             onClick={() => setDeliveryType("pickup")}
-                            className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer bg-white ${
+                            className={`relative px-4 py-3.5 text-left transition-all cursor-pointer ${
                               deliveryType === "pickup"
-                                ? "border-edelvin-blue text-slate-950 font-semibold shadow-xs"
-                                : "border-slate-200 text-slate-500 hover:border-slate-400 hover:text-slate-900"
+                                ? "bg-white text-slate-950"
+                                : "bg-white text-slate-400 hover:text-slate-800"
                             }`}
                           >
-                            <Building2 className={`w-4 h-4 mb-1.5 ${deliveryType === "pickup" ? "text-edelvin-blue" : "text-slate-400"}`} />
-                            <span className="block text-xs">Самовивіз</span>
-                            <span className="text-[10px] font-normal text-slate-400">Вінниця</span>
+                            <span
+                              className={`absolute top-0 left-0 right-0 h-[2px] transition-colors ${
+                                deliveryType === "pickup" ? "bg-edelvin-blue" : "bg-transparent"
+                              }`}
+                            />
+                            <div className="flex items-center justify-between gap-2 mb-1">
+                              <span className={`font-serif text-base leading-none ${deliveryType === "pickup" ? "text-slate-950" : "text-slate-500"}`}>
+                                Самовивіз
+                              </span>
+                              <span
+                                className={`w-2.5 h-2.5 rounded-full border transition-all shrink-0 ${
+                                  deliveryType === "pickup"
+                                    ? "border-edelvin-blue bg-edelvin-blue"
+                                    : "border-slate-300 bg-white"
+                                }`}
+                              />
+                            </div>
+                            <span className="block text-[10px] font-sans tracking-wide text-slate-400">
+                              м. Вінниця
+                            </span>
                           </button>
 
                           <button
                             type="button"
                             onClick={() => setDeliveryType("novaposhta")}
-                            className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer bg-white ${
+                            className={`relative px-4 py-3.5 text-left transition-all cursor-pointer ${
                               deliveryType === "novaposhta"
-                                ? "border-edelvin-blue text-slate-950 font-semibold shadow-xs"
-                                : "border-slate-200 text-slate-500 hover:border-slate-400 hover:text-slate-900"
+                                ? "bg-white text-slate-950"
+                                : "bg-white text-slate-400 hover:text-slate-800"
                             }`}
                           >
-                            <Truck className={`w-4 h-4 mb-1.5 ${deliveryType === "novaposhta" ? "text-edelvin-blue" : "text-slate-400"}`} />
-                            <span className="block text-xs">Нова Пошта</span>
-                            <span className="text-[10px] font-normal text-slate-400">По Україні</span>
+                            <span
+                              className={`absolute top-0 left-0 right-0 h-[2px] transition-colors ${
+                                deliveryType === "novaposhta" ? "bg-edelvin-blue" : "bg-transparent"
+                              }`}
+                            />
+                            <div className="flex items-center justify-between gap-2 mb-1">
+                              <span className={`font-serif text-base leading-none ${deliveryType === "novaposhta" ? "text-slate-950" : "text-slate-500"}`}>
+                                Нова Пошта
+                              </span>
+                              <span
+                                className={`w-2.5 h-2.5 rounded-full border transition-all shrink-0 ${
+                                  deliveryType === "novaposhta"
+                                    ? "border-edelvin-blue bg-edelvin-blue"
+                                    : "border-slate-300 bg-white"
+                                }`}
+                              />
+                            </div>
+                            <span className="block text-[10px] font-sans tracking-wide text-slate-400">
+                              По всій Україні
+                            </span>
                           </button>
                         </div>
                       </div>
 
-                      <div className="space-y-2">
-                        <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-widest">
+                      <div className="space-y-2.5">
+                        <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-[0.2em]">
                           Зручна форма оплати
                         </label>
-                        <div className="grid grid-cols-2 gap-2.5">
+                        <div className="grid grid-cols-2 border border-slate-200 rounded-xs divide-x divide-slate-200 bg-white overflow-hidden">
                           <button
                             type="button"
                             onClick={() => setPaymentType("vat")}
-                            className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer bg-white ${
+                            className={`relative px-4 py-3.5 text-left transition-all cursor-pointer ${
                               paymentType === "vat"
-                                ? "border-edelvin-blue text-slate-950 font-semibold shadow-xs"
-                                : "border-slate-200 text-slate-500 hover:border-slate-400 hover:text-slate-900"
+                                ? "bg-white text-slate-950"
+                                : "bg-white text-slate-400 hover:text-slate-800"
                             }`}
                           >
-                            <Building2 className={`w-4 h-4 mb-1.5 ${paymentType === "vat" ? "text-edelvin-blue" : "text-slate-400"}`} />
-                            <span className="block text-xs">З ПДВ</span>
-                            <span className="text-[10px] font-normal text-slate-400">Рахунок / Казна</span>
+                            <span
+                              className={`absolute top-0 left-0 right-0 h-[2px] transition-colors ${
+                                paymentType === "vat" ? "bg-edelvin-blue" : "bg-transparent"
+                              }`}
+                            />
+                            <div className="flex items-center justify-between gap-2 mb-1">
+                              <span className={`font-serif text-base leading-none ${paymentType === "vat" ? "text-slate-950" : "text-slate-500"}`}>
+                                З ПДВ
+                              </span>
+                              <span
+                                className={`w-2.5 h-2.5 rounded-full border transition-all shrink-0 ${
+                                  paymentType === "vat"
+                                    ? "border-edelvin-blue bg-edelvin-blue"
+                                    : "border-slate-300 bg-white"
+                                }`}
+                              />
+                            </div>
+                            <span className="block text-[10px] font-sans tracking-wide text-slate-400">
+                              Рахунок • Казна
+                            </span>
                           </button>
 
                           <button
                             type="button"
                             onClick={() => setPaymentType("transfer")}
-                            className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer bg-white ${
+                            className={`relative px-4 py-3.5 text-left transition-all cursor-pointer ${
                               paymentType === "transfer"
-                                ? "border-edelvin-blue text-slate-950 font-semibold shadow-xs"
-                                : "border-slate-200 text-slate-500 hover:border-slate-400 hover:text-slate-900"
+                                ? "bg-white text-slate-950"
+                                : "bg-white text-slate-400 hover:text-slate-800"
                             }`}
                           >
-                            <FileText className={`w-4 h-4 mb-1.5 ${paymentType === "transfer" ? "text-edelvin-blue" : "text-slate-400"}`} />
-                            <span className="block text-xs">Реквізити</span>
-                            <span className="text-[10px] font-normal text-slate-400">ФОП / переказ</span>
+                            <span
+                              className={`absolute top-0 left-0 right-0 h-[2px] transition-colors ${
+                                paymentType === "transfer" ? "bg-edelvin-blue" : "bg-transparent"
+                              }`}
+                            />
+                            <div className="flex items-center justify-between gap-2 mb-1">
+                              <span className={`font-serif text-base leading-none ${paymentType === "transfer" ? "text-slate-950" : "text-slate-500"}`}>
+                                За реквізитами
+                              </span>
+                              <span
+                                className={`w-2.5 h-2.5 rounded-full border transition-all shrink-0 ${
+                                  paymentType === "transfer"
+                                    ? "border-edelvin-blue bg-edelvin-blue"
+                                    : "border-slate-300 bg-white"
+                                }`}
+                              />
+                            </div>
+                            <span className="block text-[10px] font-sans tracking-wide text-slate-400">
+                              ФОП • переказ
+                            </span>
                           </button>
                         </div>
                       </div>
