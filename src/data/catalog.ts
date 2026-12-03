@@ -51,8 +51,8 @@ export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
   },
   {
     id: "ny-desk-cal",
-    title: "Настільні календарі-«будиночки»",
-    image: "/images/calendars/calendar-7.jpg",
+    title: "Перекидні календарі 2027",
+    image: "/images/calendars/calendar-9-flip.jpg",
     link: "/catalog/ny-desk-cal",
   },
   {
@@ -105,8 +105,8 @@ export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
   },
   {
     id: "ny-wall-cal",
-    title: "Настінні перекидні календарі А3/А2",
-    image: "/images/calendars/calendar-9-flip.jpg",
+    title: "Настінні календарі 2027",
+    image: "/images/calendars/calendar-7.jpg",
     link: "/catalog/ny-wall-cal",
   },
 ];
@@ -957,7 +957,7 @@ const PROM_ITEM_DETAILS: Record<string, { desc: string; minQty: number; clusterI
     clusterId: "special",
   },
   "ny-desk-cal": {
-    desc: "Настільні перекидні та класичні календарі-«будиночки» на цупкому крейдованому картоні 300–350 г/м² з логотипом компанії.",
+    desc: "Перекидні календарі 2027 у фірмовому виконанні з патріотичним дизайном, яскравим друком та якісним кріпленням на кожен день року.",
     minQty: 20,
     clusterId: "special",
   },
