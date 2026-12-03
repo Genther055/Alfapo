@@ -27,7 +27,7 @@ import {
 import FullWidthVideoSection from "@/components/FullWidthVideoSection";
 import ProductionVideoPlayer from "@/components/ProductionVideoPlayer";
 import ProductImageGallery from "@/components/ProductImageGallery";
-import { CALENDAR_GALLERY_IMAGES } from "@/data/catalog";
+import { CALENDAR_GALLERY_IMAGES, QUARTERLY_CALENDAR_IMAGES } from "@/data/catalog";
 import { submitLeadToTelegram } from "@/lib/telegram";
 
 interface ProductCardData {
@@ -541,7 +541,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення шапки", val: "Глянцева ламінація, золоте тиснення або вибірковий УФ-лак" },
         ],
         image: "/images/calendars/calendar-2.jpg",
-        images: CALENDAR_GALLERY_IMAGES,
+        images: QUARTERLY_CALENDAR_IMAGES,
         badge: "Топ продажів",
       },
       {

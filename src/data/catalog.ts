@@ -15,8 +15,7 @@ export interface ProductItem {
   badge?: string;
 }
 
-export const CALENDAR_GALLERY_IMAGES: string[] = [
-  "/images/calendars/calendar-9-flip.jpg",
+export const QUARTERLY_CALENDAR_IMAGES: string[] = [
   "/images/calendars/calendar-2.jpg",
   "/images/calendars/calendar-1.jpg",
   "/images/calendars/calendar-7.jpg",
@@ -25,6 +24,11 @@ export const CALENDAR_GALLERY_IMAGES: string[] = [
   "/images/calendars/calendar-4.jpg",
   "/images/calendars/calendar-6.jpg",
   "/images/calendars/calendar-8.jpg",
+];
+
+export const CALENDAR_GALLERY_IMAGES: string[] = [
+  "/images/calendars/calendar-9-flip.jpg",
+  ...QUARTERLY_CALENDAR_IMAGES,
 ];
 
 export interface CatalogCluster {
@@ -1120,9 +1124,9 @@ export function getCatalogProductBySlug(slug: string): {
       clusterId: "special",
     };
     const cluster = CATALOG_CLUSTERS.find((c) => c.id === details.clusterId) || CATALOG_CLUSTERS[0];
-    const isCalendar = ["ny-quarter-cal", "ny-desk-cal", "ny-wall-cal"].includes(promItem.id);
-    const orderedCalendarImages = isCalendar
-      ? [promItem.image, ...CALENDAR_GALLERY_IMAGES.filter((img) => img !== promItem.image)]
+    const isQuarterlyCalendar = ["ny-quarter-cal", "ny-wall-cal"].includes(promItem.id);
+    const orderedCalendarImages = isQuarterlyCalendar
+      ? [promItem.image, ...QUARTERLY_CALENDAR_IMAGES.filter((img) => img !== promItem.image)]
       : undefined;
     return {
       product: {
