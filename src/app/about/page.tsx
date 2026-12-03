@@ -409,7 +409,7 @@ export default function AboutPage() {
                     images={[
                       "/images/products/hardcover-books-mockup.jpg",
                       "/images/catalog/pub-catalogs.jpg",
-                      "/images/catalog/spec-calendars.jpg",
+                      "/images/calendars/calendar-9-flip.jpg",
                     ]}
                     alt="Зразки твердої палітурки 7БЦ та фірмових видань"
                   />

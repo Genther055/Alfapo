@@ -799,7 +799,7 @@ export default function CapabilitiesPage() {
                 sub="Посилена адгезія до боксів та контейнерів"
               />
               <ScrollParallaxCard
-                src="/images/products/calendars-planner-mockup.jpg"
+                src="/images/calendars/calendar-9-flip.jpg"
                 alt="Спеціалізована маркувальна смуга"
                 title="Спеціалізована маркувальна смуга"
                 sub="Для флаконів, тубусів та косметичних засобів"

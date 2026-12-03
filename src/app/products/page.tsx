@@ -377,7 +377,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Крок пружини", val: "3:1 (для тонких блоків) або 2:1 (для товстих до 28 мм)" },
           { label: "Захист", val: "Пластикова обкладинка 150–300 мкм + цупка підкладка" },
         ],
-        image: "/images/products/calendars-planner-mockup.jpg",
+        image: "/images/calendars/calendar-9-flip.jpg",
       },
       {
         id: "thesis-hardcover",
@@ -524,7 +524,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     subtitle: "Щорічний рекламний контакт із клієнтом на 365 днів",
     leadText:
       "Квартальні календарі з курсором для бухгалтерів та офісів, елегантні настільні перекидні будиночки, настінні художні календарі великих форматів А3/А2 та кишенькові ламіновані візитки-календарі.",
-    bannerImage: "/images/products/calendars-planner-mockup.jpg",
+    bannerImage: "/images/calendars/calendar-9-flip.jpg",
     videoSrc: "/videos/production/luxury-notebooks-planners.mp4",
     posterSrc: "/videos/production/posters/luxury-notebooks-planners-poster.jpg",
     badge: "365 днів реклами",
@@ -576,17 +576,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Папір", val: "Крейдований шовковистий 200–250 г/м²" },
           { label: "Оздоблення", val: "Гібридний Twin-Spot лак, тиснення на обкладинці" },
         ],
-        image: "/images/calendars/calendar-1.jpg",
-        images: [
-          "/images/calendars/calendar-1.jpg",
-          "/images/calendars/calendar-5.jpg",
-          "/images/calendars/calendar-2.jpg",
-          "/images/calendars/calendar-7.jpg",
-          "/images/calendars/calendar-3.jpg",
-          "/images/calendars/calendar-4.jpg",
-          "/images/calendars/calendar-6.jpg",
-          "/images/calendars/calendar-8.jpg",
-        ],
+        image: "/images/calendars/calendar-9-flip.jpg",
+        images: CALENDAR_GALLERY_IMAGES,
       },
       {
         id: "pocket-calendars",

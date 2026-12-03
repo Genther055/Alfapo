@@ -16,6 +16,7 @@ export interface ProductItem {
 }
 
 export const CALENDAR_GALLERY_IMAGES: string[] = [
+  "/images/calendars/calendar-9-flip.jpg",
   "/images/calendars/calendar-2.jpg",
   "/images/calendars/calendar-1.jpg",
   "/images/calendars/calendar-7.jpg",
@@ -105,7 +106,7 @@ export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
   {
     id: "ny-wall-cal",
     title: "Настінні перекидні календарі А3/А2",
-    image: "/images/calendars/calendar-1.jpg",
+    image: "/images/calendars/calendar-9-flip.jpg",
     link: "/catalog/ny-wall-cal",
   },
 ];
