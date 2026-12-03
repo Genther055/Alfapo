@@ -127,13 +127,13 @@ export default function CartPage() {
             </div>
           </div>
         ) : (
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             {/* ЛІВА КОЛОНКА: ЧИСТА ЕДИТОРІАЛ-ПОДАЧА БЕЗ СІРИХ І ТЕМНИХ ПЛАШОК */}
-            <div className="lg:col-span-5 flex flex-col justify-between gap-10 lg:border-r lg:border-slate-200 lg:pr-14">
-              <div className="space-y-10">
-                {/* Студійне фото продукції для живого, дизайнерського акценту */}
-                <div className="space-y-3">
-                  <div className="relative aspect-[5/4] w-full overflow-hidden rounded-xs border border-slate-200 bg-white">
+            <div className="lg:col-span-5 flex flex-col gap-8 lg:border-r lg:border-slate-200 lg:pr-14">
+              <div className="space-y-8">
+                {/* Студійне фото продукції */}
+                <div className="space-y-2.5">
+                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xs border border-slate-200 bg-white">
                     <Image
                       src="/images/cart-editorial.jpg"
                       alt="Подарункові оксамитові блокноти з золотим тисненням Альфа і Омега"
@@ -155,24 +155,24 @@ export default function CartPage() {
                 </div>
 
                 {/* 3 легкі кроки на чистому білому фоні з тонкими лініями */}
-                <div className="space-y-5">
+                <div className="space-y-4">
                   <span className="font-sans text-[11px] font-bold uppercase tracking-[0.22em] text-slate-400 block">
                     Як відбувається замовлення
                   </span>
                   <div className="divide-y divide-slate-200 border-t border-b border-slate-200">
-                    <div className="py-4 flex items-baseline gap-5">
+                    <div className="py-3.5 flex items-baseline gap-5">
                       <span className="font-serif text-xl text-edelvin-blue shrink-0">01</span>
                       <p className="font-sans text-sm text-slate-700 leading-relaxed">
                         Обираєте напрями продукції, вказуєте орієнтовний тираж або прикріплюєте макет.
                       </p>
                     </div>
-                    <div className="py-4 flex items-baseline gap-5">
+                    <div className="py-3.5 flex items-baseline gap-5">
                       <span className="font-serif text-xl text-edelvin-blue shrink-0">02</span>
                       <p className="font-sans text-sm text-slate-700 leading-relaxed">
                         Менеджер підбирає оптимальні матеріали, перевіряє файл і надсилає точний розрахунок.
                       </p>
                     </div>
-                    <div className="py-4 flex items-baseline gap-5">
+                    <div className="py-3.5 flex items-baseline gap-5">
                       <span className="font-serif text-xl text-edelvin-blue shrink-0">03</span>
                       <p className="font-sans text-sm text-slate-700 leading-relaxed">
                         Запускаємо друк у Вінниці та доставляємо по всій Україні.
@@ -183,36 +183,36 @@ export default function CartPage() {
               </div>
 
               {/* Прямі контакти на чистому білому фоні */}
-              <div className="pt-8 border-t border-slate-200 space-y-6">
+              <div className="pt-6 border-t border-slate-200 space-y-5">
                 <span className="font-sans text-[11px] font-bold uppercase tracking-[0.22em] text-edelvin-blue block">
                   Прямий зв&apos;язок із менеджером
                 </span>
 
-                <div className="space-y-2.5 font-sans">
+                <div className="space-y-2 font-sans">
                   <a
                     href="tel:+380689860016"
-                    className="text-lg sm:text-xl font-semibold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-3 w-fit"
+                    className="text-lg font-semibold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-3 w-fit"
                   >
                     <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
                     <span>+380 (68) 986-00-16</span>
                   </a>
                   <a
                     href="tel:+380961793454"
-                    className="text-lg sm:text-xl font-semibold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-3 w-fit"
+                    className="text-lg font-semibold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-3 w-fit"
                   >
                     <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
                     <span>+380 (96) 179-34-54</span>
                   </a>
                   <a
                     href="tel:+380987669737"
-                    className="text-lg sm:text-xl font-semibold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-3 w-fit"
+                    className="text-lg font-semibold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-3 w-fit"
                   >
                     <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
                     <span>+380 (98) 766-97-37</span>
                   </a>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t border-slate-100 text-xs font-sans text-slate-600">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-4 border-t border-slate-100 text-xs font-sans text-slate-600">
                   <div className="space-y-1">
                     <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 flex items-center gap-1.5 mb-1">
                       <Mail className="w-3.5 h-3.5 text-edelvin-blue" />
@@ -236,9 +236,9 @@ export default function CartPage() {
               </div>
             </div>
 
-            {/* ПРАВА КОЛОНКА: ЧИСТА БІЛА ФОРМА БЕЗ СІРОГО ФОНУ */}
-            <div className="lg:col-span-7 flex flex-col justify-between bg-white">
-              <form onSubmit={handleCheckout} className="space-y-8 text-xs font-sans flex-1 flex flex-col justify-between">
+            {/* ПРАВА КОЛОНКА: ЧИСТА БІЛА ФОРМА БЕЗ ПОРОЖНІХ ПРОМІЖКІВ */}
+            <div className="lg:col-span-7 bg-white space-y-8">
+              <form onSubmit={handleCheckout} className="space-y-7 text-xs font-sans">
                 <div className="space-y-8">
                   {/* Вибір напрямів продукції */}
                   <div className="space-y-4">
@@ -525,7 +525,7 @@ export default function CartPage() {
                   </div>
                 </div>
 
-                <div className="pt-2">
+                <div className="pt-1">
                   <button
                     type="submit"
                     disabled={isSubmitting}
@@ -536,6 +536,28 @@ export default function CartPage() {
                   </button>
                 </div>
               </form>
+
+              {/* Нижня лінія гарантій виробництва на чистому білому фоні – заповнює праву колонку гармонійно */}
+              <div className="pt-6 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-3 gap-6 font-sans">
+                <div className="space-y-1">
+                  <span className="font-serif text-base text-slate-950 block">Перевірка макета</span>
+                  <p className="text-xs text-slate-500 leading-relaxed">
+                    Безкоштовна додрукарська перевірка файлів перед запуском у тираж.
+                  </p>
+                </div>
+                <div className="space-y-1">
+                  <span className="font-serif text-base text-slate-950 block">Сигнальний зразок</span>
+                  <p className="text-xs text-slate-500 leading-relaxed">
+                    Можливість виготовлення тестового зразка для узгодження кольору й матеріалів.
+                  </p>
+                </div>
+                <div className="space-y-1">
+                  <span className="font-serif text-base text-slate-950 block">Повний цикл</span>
+                  <p className="text-xs text-slate-500 leading-relaxed">
+                    Виробництво без посередників у Вінниці та дбайлива доставка по Україні.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         )}
