@@ -50,13 +50,13 @@ export default function CatalogPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-slate-950/85 to-slate-950 pointer-events-none" />
 
         <div className="relative z-10 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
-          <span className="font-sans text-xs font-bold tracking-[0.28em] text-[#C8A962] uppercase inline-block mb-3">
+          <span className="font-sans text-[11px] font-semibold tracking-[0.32em] text-[#C8A962] uppercase inline-block mb-3 animate-fade-in">
             ВИРОБНИЧА НОМЕНКЛАТУРА • ПОВНИЙ ЦИКЛ ПОЛІГРАФІЇ «АЛЬФА І ОМЕГА»
           </span>
-          <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal tracking-tight text-white leading-tight">
+          <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-light tracking-tight text-white leading-tight animate-slide-up">
             Каталог продукції та пакувальних рішень
           </h1>
-          <p className="text-base sm:text-lg text-slate-300 font-light mt-4 max-w-3xl leading-relaxed">
+          <p className="text-base sm:text-lg text-slate-300/90 font-light mt-4 max-w-3xl leading-relaxed animate-fade-in">
             Серійні етикетки для брендів, книги у твердій палітурці 7БЦ, роздрібне пакування та представницька поліграфія на власних індустріальних комплексах у Вінниці.
           </p>
         </div>

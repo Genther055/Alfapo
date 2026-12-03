@@ -300,19 +300,21 @@ export default function AboutPage() {
         <div className="relative z-10 w-full max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
           <div className="max-w-5xl mx-auto text-center mb-8 sm:mb-12">
-            <span className="font-sans text-xs font-bold tracking-[0.28em] text-[#C8A962] uppercase inline-block mb-4">
+            <span className="font-sans text-[11px] font-semibold tracking-[0.34em] text-[#C8A962] uppercase inline-block mb-4 animate-fade-in">
               ПРО ВИРОБНИЧИЙ КОМПЛЕКС • ТОВ «АЛЬФА І ОМЕГА»
             </span>
-            <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-normal tracking-tight text-white leading-[1.05]">
+            <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-[92px] font-light tracking-tight text-white leading-[1.04] animate-slide-up">
               {t.aboutPage.heroTitle1} <br />
-              <span className="italic font-light text-[#C8A962]">{t.aboutPage.heroTitle2}</span>
+              <span className="italic font-light text-[#D4B87A]">{t.aboutPage.heroTitle2}</span>
             </h1>
           </div>
 
           <div className="max-w-4xl mx-auto text-center py-2">
-            <p className="text-lg sm:text-xl md:text-2xl text-slate-300 leading-relaxed font-light">
-              {t.aboutPage.manifesto}
-            </p>
+            <ScrollRevealText
+              theme="dark"
+              text={t.aboutPage.manifesto}
+              className="text-lg sm:text-xl md:text-2xl leading-relaxed"
+            />
           </div>
 
           {/* Action Links */}
@@ -628,7 +630,7 @@ export default function AboutPage() {
           })()}
 
           {/* Інші напрямки виробництва: інтерактивні чисті картки */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-10 border-t border-slate-200">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-10 border-t border-[#E8E2D7]">
             {productionLines
               .map((line, idx) => ({ line, idx }))
               .filter(({ idx }) => idx !== activeProductionTab)
@@ -636,7 +638,7 @@ export default function AboutPage() {
                 <ScrollFadeIn key={line.id} delay={cardIdx * 70}>
                   <div
                     onClick={() => setActiveProductionTab(idx)}
-                    className="cursor-pointer group p-7 bg-white border border-slate-200 shadow-xs hover:border-slate-950 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 rounded-xs h-full flex flex-col justify-between"
+                    className="cursor-pointer group p-7 bg-white border border-[#E8E2D7] hover:border-[#9F7E42] hover:shadow-[0_18px_36px_-14px_rgba(18,19,22,0.12)] hover:-translate-y-1 transition-all duration-500 rounded-xs h-full flex flex-col justify-between"
                   >
                     <div>
                       <span className="text-[11px] font-sans font-bold text-edelvin-blue uppercase tracking-widest block mb-2">

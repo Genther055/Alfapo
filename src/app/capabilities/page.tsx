@@ -225,21 +225,23 @@ export default function CapabilitiesPage() {
         <div className="relative z-10 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
           <div className="max-w-5xl mx-auto text-center space-y-7">
-            <span className="font-sans text-xs font-bold tracking-[0.28em] text-[#C8A962] uppercase inline-block">
+            <span className="font-sans text-[11px] font-semibold tracking-[0.34em] text-[#C8A962] uppercase inline-block animate-fade-in">
               ПОВНИЙ ЦИКЛ ПОЛІГРАФІЇ ТА РУЛОННОЇ ЕТИКЕТКИ • ТОВ «АЛЬФА І ОМЕГА»
             </span>
 
-            <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-normal tracking-tight text-white leading-[1.02]">
+            <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-[92px] font-light tracking-tight text-white leading-[1.03] animate-slide-up">
               Одна виробнича база. <br />
-              <span className="italic font-light text-[#C8A962]">
+              <span className="italic font-light text-[#D4B87A]">
                 Рішення для різних ринків.
               </span>
             </h1>
 
             <div className="max-w-3xl mx-auto pt-2">
-              <p className="text-lg sm:text-xl md:text-2xl text-slate-300 leading-relaxed font-light">
-                Від інженерного макета до багатотисячної серійної лінійки без посередників.
-              </p>
+              <ScrollRevealText
+                theme="dark"
+                text="Від інженерного макета до багатотисячної серійної лінійки без посередників."
+                className="text-lg sm:text-xl md:text-2xl leading-relaxed"
+              />
             </div>
 
             <div className="pt-6 flex flex-wrap items-center justify-center gap-6 sm:gap-10">

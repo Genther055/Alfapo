@@ -147,20 +147,24 @@ export default function HomePage() {
         <div className="relative z-10 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
           <div className="max-w-5xl mx-auto text-center space-y-7">
-              <span className="font-sans text-[11px] font-semibold tracking-[0.34em] text-[#C8A962] uppercase inline-block">
+              <span className="font-sans text-[11px] font-semibold tracking-[0.34em] text-[#C8A962] uppercase inline-block animate-fade-in">
                 ТОРГОВИЙ ДІМ «АЛЬФА І ОМЕГА»
               </span>
 
-              <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-[96px] font-light tracking-tight text-white leading-[1.03]">
+              <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-[96px] font-light tracking-tight text-white leading-[1.03] animate-slide-up">
                 Якість друку. <br />
                 <span className="italic font-light text-[#D4B87A]">
                   Традиції та інновації.
                 </span>
               </h1>
 
-              <p className="font-sans text-sm sm:text-base md:text-lg text-slate-300/90 max-w-2xl mx-auto font-light leading-relaxed">
-                Одна виробнича база. Рішення для різних ринків: від макета до серійної лінійки.
-              </p>
+              <div className="max-w-2xl mx-auto">
+                <ScrollRevealText
+                  theme="dark"
+                  text="Одна виробнича база. Рішення для різних ринків: від макета до серійної лінійки."
+                  className="font-sans text-sm sm:text-base md:text-lg leading-relaxed"
+                />
+              </div>
 
               {/* Action Links */}
               <div className="pt-8 flex flex-wrap items-center justify-center gap-6 sm:gap-10">
