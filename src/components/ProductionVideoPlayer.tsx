@@ -79,9 +79,21 @@ export default function ProductionVideoPlayer({
   return (
     <div
       onClick={() => togglePlay()}
-      className={`relative aspect-[16/10] w-full rounded-sm overflow-hidden bg-slate-950 border border-slate-200 shadow-lg group cursor-pointer select-none ${className}`}
+      className={`relative aspect-[16/10] w-full rounded-sm overflow-hidden bg-[#0B0C0E] border border-white/15 shadow-xl group cursor-pointer select-none ${className}`}
     >
-      {/* 1. Початковий постер-заглушка з плавною появою відео */}
+      {/* 0. М'який темний фоновий бекдроп для вертикальних відео (щоб відео не обрізалося і не приближалося) */}
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <Image
+          src={posterSrc}
+          alt=""
+          fill
+          sizes="(max-width: 1024px) 100vw, 50vw"
+          className="object-cover scale-110 blur-2xl opacity-25 brightness-75"
+          aria-hidden="true"
+        />
+      </div>
+
+      {/* 1. Початковий постер-заглушка (повний кадр без приближення) */}
       <div
         className={`absolute inset-0 transition-opacity duration-700 ${
           isLoaded ? "opacity-0 pointer-events-none" : "opacity-100"
@@ -92,12 +104,12 @@ export default function ProductionVideoPlayer({
           alt={title}
           fill
           sizes="(max-width: 1024px) 100vw, 50vw"
-          className="object-cover"
+          className="object-contain"
           priority
         />
       </div>
 
-      {/* 2. Відеопотік HTML5 з універсальним H.264 MP4 */}
+      {/* 2. Відеопотік HTML5: повний чіткий кадр без зуму й обрізання */}
       <video
         ref={videoRef}
         src={videoSrc}
@@ -108,11 +120,11 @@ export default function ProductionVideoPlayer({
         playsInline
         preload="auto"
         onLoadedData={() => setIsLoaded(true)}
-        className="w-full h-full object-cover filter brightness-95 contrast-105 transition-transform duration-700 group-hover:scale-[1.01]"
+        className="relative z-[1] w-full h-full object-contain"
       />
 
-      {/* 3. Градієнтні затемнення для читабельності інтерфейсу */}
-      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-slate-950/40 pointer-events-none" />
+      {/* 3. Легке нижнє затемнення для читабельності підпису */}
+      <div className="absolute inset-0 z-[2] bg-gradient-to-t from-[#0B0C0E]/80 via-transparent to-[#0B0C0E]/25 pointer-events-none" />
 
       {/* 4. Верхня панель: лише мінімалістичні кнопки керування звуком та повним екраном */}
       <div className="absolute top-3 sm:top-4 right-3 sm:right-4 flex items-center justify-end pointer-events-none z-10">
