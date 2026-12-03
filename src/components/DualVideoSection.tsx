@@ -104,14 +104,14 @@ function VideoPlayerCard({
             {isMuted ? (
               <VolumeX className="w-3.5 h-3.5 text-slate-300" />
             ) : (
-              <Volume2 className="w-3.5 h-3.5 text-blue-400" />
+              <Volume2 className="w-3.5 h-3.5 text-[#C8A962]" />
             )}
           </button>
         </div>
       </div>
 
       {/* Текстовий блок під відео */}
-      <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between bg-slate-950 text-white">
+      <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between bg-[#101215] text-white">
         <div>
           <h3 className="font-serif text-lg sm:text-xl font-normal text-white leading-snug">
             {title}

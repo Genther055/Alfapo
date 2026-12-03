@@ -129,9 +129,9 @@ export default function HomePage() {
       />
 
             {/* Hero Section with Ambient Factory Video */}
-            <section className="relative pt-20 pb-20 md:pt-28 md:pb-28 border-b border-slate-200 overflow-hidden bg-slate-950 text-white">
+            <section className="relative pt-24 pb-24 md:pt-36 md:pb-36 border-b border-[#E8E2D7] overflow-hidden bg-[#101215] text-white">
         {/* Subtle Ambient Video Background */}
-        <div className="absolute inset-0 pointer-events-none opacity-25 mix-blend-screen filter contrast-125 brightness-95">
+        <div className="absolute inset-0 pointer-events-none opacity-30 mix-blend-screen filter contrast-115 brightness-90">
           <video
             src="/videos/plant-hero.mp4"
             poster="/videos/plant-hero-poster.jpg"
@@ -142,23 +142,23 @@ export default function HomePage() {
             className="w-full h-full object-cover scale-105"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-slate-950/85 to-slate-950 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#101215]/75 via-[#101215]/80 to-[#101215] pointer-events-none" />
 
         <div className="relative z-10 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
-          <div className="max-w-5xl mx-auto text-center space-y-6">
-              <span className="font-sans text-xs font-bold tracking-[0.28em] text-blue-400 uppercase inline-block">
+          <div className="max-w-5xl mx-auto text-center space-y-7">
+              <span className="font-sans text-[11px] font-semibold tracking-[0.34em] text-[#C8A962] uppercase inline-block">
                 ТОРГОВИЙ ДІМ «АЛЬФА І ОМЕГА»
               </span>
 
-              <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-normal tracking-tight text-white leading-[1.05]">
+              <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-[96px] font-light tracking-tight text-white leading-[1.03]">
                 Якість друку. <br />
-                <span className="italic font-light text-blue-400">
+                <span className="italic font-light text-[#D4B87A]">
                   Традиції та інновації.
                 </span>
               </h1>
 
-              <p className="font-sans text-sm sm:text-base md:text-lg text-slate-300 max-w-2xl mx-auto font-light leading-relaxed">
+              <p className="font-sans text-sm sm:text-base md:text-lg text-slate-300/90 max-w-2xl mx-auto font-light leading-relaxed">
                 Одна виробнича база. Рішення для різних ринків: від макета до серійної лінійки.
               </p>
 
@@ -170,26 +170,18 @@ export default function HomePage() {
                     window.scrollTo({ top: 0, behavior: "smooth" });
                     setIsCatalogOpen(true);
                   }}
-                  className="inline-flex items-center gap-3 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-slate-950 bg-white hover:bg-blue-400 hover:text-slate-950 px-8 py-4 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-2xl hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-3 text-xs font-semibold tracking-[0.24em] uppercase text-[#101215] bg-[#FAF8F4] hover:bg-[#C8A962] hover:text-[#101215] px-9 py-4 transition-all duration-500 cursor-pointer shadow-lg hover:shadow-2xl rounded-xs"
                 >
                   <span>Каталог продукції</span>
-                  <ArrowRight className="w-4 h-4 text-slate-950" />
+                  <ArrowRight className="w-4 h-4" />
                 </button>
-
-                <Link
-                  href="/capabilities"
-                  className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-white hover:text-blue-400 border-b-2 border-white/40 hover:border-blue-400 pb-1.5 transition-all cursor-pointer"
-                >
-                  <span>Виробничі можливості</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-blue-400" />
-                </Link>
 
                 <a
                   href="#direct-contact"
-                  className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-slate-300 hover:text-white pb-1.5 transition-all cursor-pointer"
+                  className="luxury-link text-xs font-semibold tracking-[0.24em] uppercase text-[#FAF8F4] hover:text-[#C8A962] pb-1.5 transition-colors duration-500 cursor-pointer"
                 >
                   <span>Консультація менеджера</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-slate-400" />
+                  <ArrowRight className="w-3.5 h-3.5 text-[#C8A962]" />
                 </a>
               </div>
             </div>
@@ -197,41 +189,41 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* АКТУАЛЬНА ПРОПОЗИЦІЯ: 2 НОВОРІЧНІ АКЦЕНТНІ БЛОКИ + КАРУСЕЛІ */}
-      <section className="py-12 sm:py-16 bg-white border-b border-slate-200">
-        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 space-y-12">
+      {/* АКТУАЛЬНА ПРОПОЗИЦІЯ: 2 АКЦЕНТНІ БЛОКИ + КАРУСЕЛІ НА ТЕПЛОМУ ПАПЕРОВОМУ ФОНІ */}
+      <section className="py-16 sm:py-20 bg-[#FAF8F4] border-b border-[#E8E2D7]">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 space-y-14">
           
           {/* 2 АКТУАЛЬНІ АКЦЕНТНІ БЛОКИ: НОВИЙ РІК ТА МЕНТАЛЬНЕ ЗДОРОВ'Я */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 items-stretch">
             {/* Акцентний блок 1: Новорічні подарункові книги */}
             <a
               href="#direct-contact"
-              className="group relative grid grid-cols-1 sm:grid-cols-12 overflow-hidden rounded-xs border border-slate-200 bg-white hover:border-slate-950 hover:shadow-xl transition-all duration-300 h-full"
+              className="group relative grid grid-cols-1 sm:grid-cols-12 overflow-hidden rounded-xs border border-[#E8E2D7] bg-white hover:border-[#9F7E42] hover:shadow-[0_20px_40px_-16px_rgba(18,19,22,0.12)] transition-all duration-500 h-full"
             >
-              <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[280px] overflow-hidden bg-slate-100">
+              <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[280px] overflow-hidden bg-[#F4F0E8]">
                 <Image
                   src="/images/seasonal/new-year-promo-2.jpg"
                   alt="Новорічні подарункові книги зі стрічками"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 40vw, 25vw"
-                  className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  className="object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                 />
               </div>
               <div className="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-5">
                 <div className="space-y-3">
-                  <span className="font-sans text-[11px] font-bold tracking-[0.22em] text-edelvin-blue uppercase block">
+                  <span className="font-sans text-[11px] font-semibold tracking-[0.24em] text-edelvin-blue uppercase block">
                     Зимова колекція
                   </span>
-                  <h2 className="font-serif text-2xl sm:text-[28px] font-normal text-slate-950 leading-snug group-hover:text-edelvin-blue transition-colors">
+                  <h2 className="font-serif text-2xl sm:text-[30px] font-normal text-slate-950 leading-snug group-hover:text-edelvin-blue transition-colors duration-300">
                     Подаруйте історію, що зігріває взимку
                   </h2>
                   <p className="font-sans text-sm sm:text-[15px] text-slate-600 font-normal leading-relaxed">
                     Найкращі подарунки – це ті, в яких живуть дивовижні історії. Цієї зими подаруйте не просто книгу, а маленький світ, сповнений добра, магії та чарівних пригод.
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-2 text-xs font-sans font-bold uppercase tracking-widest text-slate-950 group-hover:text-edelvin-blue transition-colors pt-4 border-t border-slate-100">
+                <span className="inline-flex items-center gap-2 text-xs font-sans font-semibold uppercase tracking-[0.18em] text-slate-950 group-hover:text-edelvin-blue transition-colors pt-4 border-t border-[#E8E2D7]">
                   <span>Замовити до Нового року</span>
-                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-300" />
                 </span>
               </div>
             </a>
@@ -239,30 +231,30 @@ export default function HomePage() {
             {/* Акцентний блок 2: Турбота про команду та ментальне здоров'я */}
             <a
               href="#direct-contact"
-              className="group relative grid grid-cols-1 sm:grid-cols-12 overflow-hidden rounded-xs border border-slate-200 bg-white hover:border-slate-950 hover:shadow-xl transition-all duration-300 h-full"
+              className="group relative grid grid-cols-1 sm:grid-cols-12 overflow-hidden rounded-xs border border-[#E8E2D7] bg-white hover:border-[#9F7E42] hover:shadow-[0_20px_40px_-16px_rgba(18,19,22,0.12)] transition-all duration-500 h-full"
             >
-              <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[280px] overflow-hidden bg-slate-100">
+              <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[280px] overflow-hidden bg-[#F4F0E8]">
                 <Image
                   src="/images/seasonal/wellbeing-spotlight.jpg"
                   alt="Набір карток вдячності «Дякую» для команди та Wellbeing"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 40vw, 25vw"
-                  className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  className="object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                 />
               </div>
               <div className="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-5">
                 <div className="space-y-3">
-                  <span className="font-sans text-[11px] font-bold tracking-[0.22em] text-edelvin-blue uppercase block">
+                  <span className="font-sans text-[11px] font-semibold tracking-[0.24em] text-edelvin-blue uppercase block">
                     Турбота про команду • Wellbeing
                   </span>
-                  <h2 className="font-serif text-2xl sm:text-[28px] font-normal text-slate-950 leading-snug group-hover:text-edelvin-blue transition-colors">
+                  <h2 className="font-serif text-2xl sm:text-[30px] font-normal text-slate-950 leading-snug group-hover:text-edelvin-blue transition-colors duration-300">
                     Підтримка, яку відчувають щодня
                   </h2>
                   <p className="font-sans text-sm sm:text-[15px] text-slate-600 font-normal leading-relaxed">
                     Воркбуки, щоденники вдячності та колоди МАК – теплий спосіб підтримати команду, зняти напругу й нагадати про турботу без зайвих слів.
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-2 text-xs font-sans font-bold uppercase tracking-widest text-slate-950 group-hover:text-edelvin-blue transition-colors pt-4 border-t border-slate-100">
+                <span className="inline-flex items-center gap-2 text-xs font-sans font-semibold uppercase tracking-[0.18em] text-slate-950 group-hover:text-edelvin-blue transition-colors pt-4 border-t border-[#E8E2D7]">
                   <span>Підібрати набір для команди</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </span>
@@ -455,8 +447,87 @@ export default function HomePage() {
         </div>
       </section>
 
+            {/* 3.5 МАТЕРІАЛИ ТА ТАКТИЛЬНІСТЬ (МАКРО-ДЕТАЛІ ПРЕМІАЛЬНОГО ДРУКУ) */}
+            <section className="py-20 lg:py-28 border-b border-[#E8E2D7] bg-[#FAF8F4]">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
+          <ScrollFadeIn>
+            <div className="flex flex-col md:flex-row justify-between items-baseline mb-12 pb-6 border-b border-[#E8E2D7] gap-4">
+              <div>
+                <span className="font-sans text-[11px] font-semibold tracking-[0.26em] text-edelvin-blue uppercase block mb-2">
+                  Ательє матеріалів та оздоблення
+                </span>
+                <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 tracking-tight">
+                  Матеріали та тактильність
+                </h2>
+              </div>
+              <span className="text-sm sm:text-base text-slate-600 font-normal max-w-md">
+                Відчуття дотику до паперу, оксамиту та фольги формує перше враження про ваш бренд.
+              </span>
+            </div>
+          </ScrollFadeIn>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+            {[
+              {
+                tag: "Фольга Kurz",
+                title: "Гаряче тиснення фольгою",
+                desc: "Золото, срібло та матові металізовані акценти на оксамиті, картоні й дизайнерському папері.",
+                image: "/images/cart-editorial.jpg",
+                href: "/catalog/vip-notebooks",
+              },
+              {
+                tag: "Soft-Touch & Оксамит",
+                title: "Тактильні покриття",
+                desc: "Оксамитова ламінація, глибокі матові поверхні та преміальні кашировані бокси.",
+                image: "/images/products/square/alfa-omega-rigid-box.jpg",
+                href: "/catalog/kashering",
+              },
+              {
+                tag: "Палітурка 7БЦ",
+                title: "Книжкова мануфактура",
+                desc: "Ниткошвейне скріплення, рівне розкриття на 180°, лясе, каптал та архівна довговічність.",
+                image: "/images/catalog/pub-hardcover-books.jpg",
+                href: "/catalog/hardcover-books",
+              },
+              {
+                tag: "Поліпропілен PP",
+                title: "Стійкі плівки та висічка",
+                desc: "Вологостійкі та олієстійкі рулонні етикетки з прецизійним контуром для автоматичних ліній.",
+                image: "/images/catalog/labels-roll-labels.jpg",
+                href: "/catalog/roll-labels",
+              },
+            ].map((mat, idx) => (
+              <ScrollFadeIn key={mat.title} delay={idx * 70}>
+                <Link href={mat.href} className="group block space-y-4">
+                  <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xs border border-[#E8E2D7] bg-white">
+                    <Image
+                      src={mat.image}
+                      alt={mat.title}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                      className="object-cover group-hover:scale-[1.04] transition-transform duration-700 ease-out"
+                    />
+                  </div>
+                  <div className="space-y-1.5 pt-1">
+                    <span className="font-sans text-[10px] font-semibold tracking-[0.24em] text-edelvin-blue uppercase block">
+                      {mat.tag}
+                    </span>
+                    <h3 className="font-serif text-2xl font-normal text-slate-950 group-hover:text-edelvin-blue transition-colors duration-300">
+                      {mat.title}
+                    </h3>
+                    <p className="font-sans text-xs sm:text-sm text-slate-600 font-normal leading-relaxed">
+                      {mat.desc}
+                    </p>
+                  </div>
+                </Link>
+              </ScrollFadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
             {/* 4.5 ПІДГОТУЄМО РІШЕННЯ ПІД ВАШ ПРОДУКТ */}
-            <section className="py-20 lg:py-28 border-b border-slate-200 bg-white">
+            <section className="py-20 lg:py-28 border-b border-[#E8E2D7] bg-white">
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           <ScrollFadeIn>
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">

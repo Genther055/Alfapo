@@ -10,7 +10,7 @@ export default function Footer() {
   const brandName = lang === "UA" ? "АЛЬФА І ОМЕГА" : "ALFA & OMEGA";
 
   return (
-    <footer className="bg-[#0c0e10] text-slate-400 text-xs py-20 border-t border-white/10">
+    <footer className="bg-[#101113] text-slate-400 text-xs py-20 border-t border-white/10">
       <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-16 pb-16 border-b border-white/10">
           
@@ -22,21 +22,21 @@ export default function Footer() {
                   src="/images/ao-logo.png"
                   alt={brandName}
                   fill
-                  className="object-contain transition-transform duration-200 group-hover:scale-105"
+                  className="object-contain transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
               <div>
-                <span className="font-serif text-2xl sm:text-3xl font-normal tracking-[0.16em] text-white uppercase group-hover:text-edelvin-blue transition-colors block">
+                <span className="font-serif text-2xl sm:text-3xl font-normal tracking-[0.16em] text-white uppercase group-hover:text-[#C8A962] transition-colors duration-300 block">
                   {brandName}
                 </span>
-                <span className="font-sans text-xs text-slate-400 uppercase tracking-[0.14em] block mt-0.5 font-medium">
-                  Поліграфічний комплекс • Вінниця • З 1998 року
+                <span className="font-sans text-[11px] text-[#C8A962]/80 uppercase tracking-[0.18em] block mt-0.5 font-medium">
+                  Поліграфічний комплекс • Вінниця • З 2018 року
                 </span>
               </div>
             </Link>
 
             <p className="text-slate-400 font-normal text-xs sm:text-sm leading-relaxed max-w-sm">
-              Виробничий комплекс повного циклу. Понад 1 000 000 одиниць поліграфічної продукції щомісяця: книги у твердій палітурці 7БЦ, серійні етикетки для бізнесу, упаковка та складське постачання паперу.
+              Виробничий комплекс повного циклу. Понад 1 000 000 одиниць поліграфічної продукції щомісяця: книги у твердій палітурці 7БЦ, серійні етикетки для бізнесу, упаковка та представницька поліграфія.
             </p>
 
             <div className="font-sans text-xs text-slate-400 pt-2 space-y-1">
@@ -47,36 +47,36 @@ export default function Footer() {
 
           {/* Колонка 2: Виробничі напрями */}
           <div className="md:col-span-3 space-y-3">
-            <span className="font-sans text-xs uppercase font-bold tracking-[0.16em] text-white block mb-4">
+            <span className="font-sans text-[11px] uppercase font-semibold tracking-[0.22em] text-[#C8A962] block mb-4">
               ВИРОБНИЦТВО
             </span>
-            <ul className="space-y-2 text-slate-400 font-normal text-xs sm:text-sm">
-              <li><Link href="/capabilities" className="text-white hover:text-edelvin-blue font-medium transition-colors">Виробничі можливості B2B</Link></li>
-              <li><Link href="/catalog" className="hover:text-white transition-colors">Книги у твердій палітурці 7БЦ</Link></li>
-              <li><Link href="/catalog" className="hover:text-white transition-colors">Презентаційні каталоги та журнали</Link></li>
-              <li><Link href="/catalog" className="hover:text-white transition-colors">Самоклейні етикетки та стікери</Link></li>
-              <li><Link href="/catalog" className="hover:text-white transition-colors">Цифровий друк Konica Minolta</Link></li>
-              <li><Link href="/catalog" className="hover:text-white transition-colors">Широкоформатний друк та контурна висічка</Link></li>
+            <ul className="space-y-2.5 text-slate-400 font-normal text-xs sm:text-sm">
+              <li><Link href="/capabilities" className="text-white hover:text-[#C8A962] font-medium transition-colors duration-300">Виробничі можливості B2B</Link></li>
+              <li><Link href="/catalog/hardcover-books" className="hover:text-white transition-colors duration-300">Книги у твердій палітурці 7БЦ</Link></li>
+              <li><Link href="/catalog/catalogs" className="hover:text-white transition-colors duration-300">Презентаційні каталоги та журнали</Link></li>
+              <li><Link href="/catalog/roll-labels" className="hover:text-white transition-colors duration-300">Самоклейні етикетки та стікери</Link></li>
+              <li><Link href="/catalog/boxes" className="hover:text-white transition-colors duration-300">Преміальне пакування та коробки</Link></li>
+              <li><Link href="/catalog" className="hover:text-white transition-colors duration-300">Увесь каталог продукції</Link></li>
             </ul>
           </div>
 
           {/* Колонка 3: Склад і сервіс */}
           <div className="md:col-span-2 space-y-3">
-            <span className="font-sans text-xs uppercase font-bold tracking-[0.16em] text-white block mb-4">
-              МАГАЗИН ТА B2B
+            <span className="font-sans text-[11px] uppercase font-semibold tracking-[0.22em] text-[#C8A962] block mb-4">
+              НАВІГАЦІЯ
             </span>
-            <ul className="space-y-2 text-slate-400 font-normal text-xs sm:text-sm">
-              <li><Link href="/shop" className="hover:text-white transition-colors">Офісний папір А4 та А3</Link></li>
-              <li><Link href="/shop" className="hover:text-white transition-colors">Шкільні журнали та бланки</Link></li>
-              <li><Link href="/shop" className="hover:text-white transition-colors">Папки та архівні системи</Link></li>
-              <li><Link href="/b2b" className="hover:text-white transition-colors">Договір B2B для компаній</Link></li>
-              <li><Link href="/about" className="hover:text-white transition-colors">Про мануфактуру</Link></li>
+            <ul className="space-y-2.5 text-slate-400 font-normal text-xs sm:text-sm">
+              <li><Link href="/products" className="hover:text-white transition-colors duration-300">Продукція</Link></li>
+              <li><Link href="/capabilities" className="hover:text-white transition-colors duration-300">Можливості</Link></li>
+              <li><Link href="/b2b" className="hover:text-white transition-colors duration-300">Договір B2B для компаній</Link></li>
+              <li><Link href="/about" className="hover:text-white transition-colors duration-300">Про нас</Link></li>
+              <li><Link href="/cart" className="hover:text-white transition-colors duration-300">Запит на прорахунок</Link></li>
             </ul>
           </div>
 
           {/* Колонка 4: Прямі контакти */}
           <div className="md:col-span-3 space-y-4 font-sans text-xs">
-            <span className="font-sans text-xs uppercase font-bold tracking-[0.16em] text-white block mb-4">
+            <span className="font-sans text-[11px] uppercase font-semibold tracking-[0.22em] text-[#C8A962] block mb-4">
               ПРЯМІ КОНТАКТИ
             </span>
             

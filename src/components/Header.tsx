@@ -297,7 +297,7 @@ export default function Header() {
         )}
 
         {/* Головна висока панель хедера */}
-        <header className="bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-[0_4px_30px_rgba(0,0,0,0.02)] transition-all">
+        <header className="bg-white/95 backdrop-blur-md border-b border-[#E8E2D7]/90 shadow-[0_6px_30px_rgba(18,19,22,0.03)] transition-all">
           <div className="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 h-20 sm:h-24 flex items-center justify-between gap-4">
             
             {/* ЛІВА ЧАСТИНА: ЛОГОТИП ПО ВСІЙ ВИСОТІ + МЕНЮ */}

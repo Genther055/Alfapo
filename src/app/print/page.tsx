@@ -345,7 +345,7 @@ export default function PrintPage() {
       />
 
             {/* 1. HERO SECTION WITH AMBIENT VIDEO                           */}
-            <section className="relative pt-20 pb-20 md:pt-28 md:pb-28 border-b border-slate-200 overflow-hidden bg-slate-950 text-white">
+            <section className="relative pt-20 pb-20 md:pt-28 md:pb-28 border-b border-slate-200 overflow-hidden bg-[#101215] text-white">
         <div className="absolute inset-0 pointer-events-none opacity-25 mix-blend-screen filter contrast-125 brightness-95">
           <video
             src="/videos/production/konica-press-printing.mp4"
@@ -362,12 +362,12 @@ export default function PrintPage() {
         <div className="relative z-10 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
           <div className="max-w-5xl mx-auto text-center space-y-6">
-            <span className="font-sans text-xs font-bold tracking-[0.28em] text-blue-400 uppercase inline-block">
+            <span className="font-sans text-xs font-bold tracking-[0.28em] text-[#C8A962] uppercase inline-block">
               ПОЛІГРАФІЧНИЙ ПАРК • ВЛАСНЕ ВИРОБНИЦТВО У ВІННИЦІ
             </span>
             <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-normal tracking-tight text-white leading-[1.02]">
               Поліграфічний комплекс <br />
-              <span className="italic font-light text-blue-400">
+              <span className="italic font-light text-[#C8A962]">
                 повного виробничого циклу.
               </span>
             </h1>
@@ -381,7 +381,7 @@ export default function PrintPage() {
             <div className="pt-6 flex flex-wrap items-center justify-center gap-6 sm:gap-10">
               <Link
                 href="/capabilities#order-form"
-                className="inline-flex items-center gap-3 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-slate-950 bg-white hover:bg-blue-400 hover:text-slate-950 px-8 py-4 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-2xl hover:-translate-y-0.5 group"
+                className="inline-flex items-center gap-3 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-slate-950 bg-white hover:bg-[#C8A962] hover:text-slate-950 px-8 py-4 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-2xl hover:-translate-y-0.5 group"
               >
                 <span>Замовити консультацію накладу</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -389,10 +389,10 @@ export default function PrintPage() {
 
               <Link
                 href="/catalog"
-                className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-white hover:text-blue-400 border-b-2 border-white/40 hover:border-blue-400 pb-1.5 transition-all cursor-pointer"
+                className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-white hover:text-[#C8A962] border-b-2 border-white/40 hover:border-[#C8A962] pb-1.5 transition-all cursor-pointer"
               >
                 <span>Каталог готової продукції</span>
-                <ArrowRight className="w-3.5 h-3.5 text-blue-400" />
+                <ArrowRight className="w-3.5 h-3.5 text-[#C8A962]" />
               </Link>
             </div>
           </div>
@@ -768,7 +768,7 @@ export default function PrintPage() {
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
           <ScrollFadeIn>
-            <div className="bg-slate-950 text-white p-8 sm:p-14 lg:p-16 rounded-xs relative overflow-hidden shadow-2xl">
+            <div className="bg-[#101215] text-white p-8 sm:p-14 lg:p-16 rounded-xs relative overflow-hidden shadow-2xl">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
                 
                 <div className="lg:col-span-8 space-y-6">

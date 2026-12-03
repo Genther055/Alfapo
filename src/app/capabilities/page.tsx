@@ -207,7 +207,7 @@ export default function CapabilitiesPage() {
       />
 
             {/* Hero Section with Ambient Factory Video */}
-            <section className="relative pt-24 pb-20 md:pt-32 md:pb-28 border-b border-slate-200 overflow-hidden bg-slate-950 text-white">
+            <section className="relative pt-24 pb-20 md:pt-32 md:pb-28 border-b border-slate-200 overflow-hidden bg-[#101215] text-white">
         {/* Subtle Ambient Video Background */}
         <div className="absolute inset-0 pointer-events-none opacity-30 mix-blend-screen filter contrast-125 brightness-90">
           <video
@@ -225,13 +225,13 @@ export default function CapabilitiesPage() {
         <div className="relative z-10 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
           <div className="max-w-5xl mx-auto text-center space-y-7">
-            <span className="font-sans text-xs font-bold tracking-[0.28em] text-blue-400 uppercase inline-block">
+            <span className="font-sans text-xs font-bold tracking-[0.28em] text-[#C8A962] uppercase inline-block">
               ПОВНИЙ ЦИКЛ ПОЛІГРАФІЇ ТА РУЛОННОЇ ЕТИКЕТКИ • ТОВ «АЛЬФА І ОМЕГА»
             </span>
 
             <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-normal tracking-tight text-white leading-[1.02]">
               Одна виробнича база. <br />
-              <span className="italic font-light text-blue-400">
+              <span className="italic font-light text-[#C8A962]">
                 Рішення для різних ринків.
               </span>
             </h1>
@@ -245,7 +245,7 @@ export default function CapabilitiesPage() {
             <div className="pt-6 flex flex-wrap items-center justify-center gap-6 sm:gap-10">
               <a
                 href="#order-form"
-                className="inline-flex items-center gap-3 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-slate-950 bg-white hover:bg-blue-400 hover:text-slate-950 px-8 py-4 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-2xl hover:-translate-y-0.5 group"
+                className="inline-flex items-center gap-3 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-slate-950 bg-white hover:bg-[#C8A962] hover:text-slate-950 px-8 py-4 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-2xl hover:-translate-y-0.5 group"
               >
                 <span>Підібрати рішення під продукт</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -253,7 +253,7 @@ export default function CapabilitiesPage() {
 
               <a
                 href="#solutions"
-                className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-white hover:text-blue-400 border-b-2 border-white/40 hover:border-blue-400 pb-1 transition-all cursor-pointer"
+                className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-white hover:text-[#C8A962] border-b-2 border-white/40 hover:border-[#C8A962] pb-1 transition-all cursor-pointer"
               >
                 <span>Каталог зразків за категоріями</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -274,9 +274,9 @@ export default function CapabilitiesPage() {
               <ScrollFadeIn key={market.title} delay={idx * 60}>
                 <a
                   href={market.anchor}
-                  className="p-6 bg-slate-900/80 backdrop-blur-xs border border-white/10 hover:border-blue-400 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 rounded-xs flex flex-col justify-between group text-left cursor-pointer h-full"
+                  className="p-6 bg-slate-900/80 backdrop-blur-xs border border-white/10 hover:border-[#C8A962] hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 rounded-xs flex flex-col justify-between group text-left cursor-pointer h-full"
                 >
-                  <span className="font-serif text-lg sm:text-xl text-white group-hover:text-blue-400 transition-colors">
+                  <span className="font-serif text-lg sm:text-xl text-white group-hover:text-[#C8A962] transition-colors">
                     {market.title}
                   </span>
                   <span className="font-sans text-[11px] text-slate-400 uppercase tracking-wider mt-4 flex items-center gap-1 group-hover:text-white transition-colors">
@@ -349,7 +349,7 @@ export default function CapabilitiesPage() {
                   <span className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 block group-hover:text-edelvin-blue transition-colors">
                     ISO
                   </span>
-                  <span className="text-[10px] sm:text-xs font-sans font-bold px-2 py-0.5 bg-slate-950 text-white rounded-xs">
+                  <span className="text-[10px] sm:text-xs font-sans font-bold px-2 py-0.5 bg-[#101215] text-white rounded-xs">
                     CERTIFIED
                   </span>
                 </div>
@@ -528,7 +528,7 @@ export default function CapabilitiesPage() {
 
             {/* Акцентний чорно-білий блок з м'якою тінню */}
             <ScrollFadeIn delay={80}>
-              <div className="mb-14 p-8 sm:p-12 bg-slate-950 text-white rounded-xs flex flex-col sm:flex-row sm:items-center justify-between gap-6 shadow-xl">
+              <div className="mb-14 p-8 sm:p-12 bg-[#101215] text-white rounded-xs flex flex-col sm:flex-row sm:items-center justify-between gap-6 shadow-xl">
                 <div>
                   <span className="font-serif text-4xl sm:text-6xl font-normal text-white block">
                     100+ варіантів в одній лінійці
@@ -979,7 +979,7 @@ export default function CapabilitiesPage() {
                   onClick={() => setActiveStep(idx)}
                   className={`p-8 border transition-all duration-300 rounded-xs cursor-pointer flex flex-col justify-between h-full ${
                     activeStep === idx
-                      ? "border-slate-950 bg-slate-950 text-white shadow-2xl -translate-y-1.5"
+                      ? "border-slate-950 bg-[#101215] text-white shadow-2xl -translate-y-1.5"
                       : "border-slate-200 bg-white text-slate-950 hover:border-slate-950 hover:shadow-lg hover:-translate-y-1"
                   }`}
                 >
@@ -1040,7 +1040,7 @@ export default function CapabilitiesPage() {
                   <div className="p-6 bg-white border border-slate-200 hover:border-slate-950 transition-colors">
                     <div className="flex items-center justify-between mb-2">
                       <span className="font-serif text-2xl text-slate-950">Якість</span>
-                      <span className="font-sans text-xs font-bold px-2 py-0.5 bg-slate-950 text-white">ISO 9001</span>
+                      <span className="font-sans text-xs font-bold px-2 py-0.5 bg-[#101215] text-white">ISO 9001</span>
                     </div>
                     <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
                       впроваджена система управління якістю ДСТУ ISO 9001
@@ -1052,7 +1052,7 @@ export default function CapabilitiesPage() {
                   <div className="p-6 bg-white border border-slate-200 hover:border-slate-950 transition-colors">
                     <div className="flex items-center justify-between mb-2">
                       <span className="font-serif text-2xl text-slate-950">Екологічне управління</span>
-                      <span className="font-sans text-xs font-bold px-2 py-0.5 bg-slate-950 text-white">ISO 14001</span>
+                      <span className="font-sans text-xs font-bold px-2 py-0.5 bg-[#101215] text-white">ISO 14001</span>
                     </div>
                     <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
                       впроваджена система ДСТУ ISO 14001
@@ -1127,7 +1127,7 @@ export default function CapabilitiesPage() {
       </section>
 
             {/* Request Solution & Contact Form */}
-            <section id="order-form" className="py-24 lg:py-32 bg-slate-950 text-white scroll-mt-20">
+            <section id="order-form" className="py-24 lg:py-32 bg-[#101215] text-white scroll-mt-20">
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-stretch">
@@ -1206,7 +1206,7 @@ export default function CapabilitiesPage() {
             <div className="lg:col-span-7 bg-white text-slate-900 p-8 sm:p-14 rounded-xs shadow-2xl flex flex-col justify-between">
               {formSubmitted ? (
                 <div className="py-16 text-center space-y-5">
-                  <div className="w-16 h-16 bg-slate-950 text-white rounded-full flex items-center justify-center mx-auto">
+                  <div className="w-16 h-16 bg-[#101215] text-white rounded-full flex items-center justify-center mx-auto">
                     <Check className="w-8 h-8 text-edelvin-blue" />
                   </div>
                   <h3 className="font-serif text-4xl text-slate-950 font-normal">
@@ -1254,7 +1254,7 @@ export default function CapabilitiesPage() {
                           onClick={() => setFormData({ ...formData, category: cat })}
                           className={`text-xs font-sans py-2.5 px-3 rounded-xs border text-center transition-all cursor-pointer ${
                             formData.category === cat
-                              ? "bg-slate-950 text-white border-slate-950 font-bold"
+                              ? "bg-[#101215] text-white border-slate-950 font-bold"
                               : "bg-white text-slate-700 border-slate-300 hover:border-slate-950"
                           }`}
                         >
@@ -1277,7 +1277,7 @@ export default function CapabilitiesPage() {
                           onClick={() => setFormData({ ...formData, formatType: fmt })}
                           className={`text-xs font-sans py-2.5 px-3 rounded-xs border text-center transition-all cursor-pointer ${
                             formData.formatType === fmt
-                              ? "bg-slate-950 text-white border-slate-950 font-bold"
+                              ? "bg-[#101215] text-white border-slate-950 font-bold"
                               : "bg-white text-slate-700 border-slate-300 hover:border-slate-950"
                           }`}
                         >

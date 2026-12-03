@@ -35,7 +35,7 @@ export default function CatalogPage() {
     <div className="bg-white min-h-screen text-slate-900 selection:bg-edelvin-blue selection:text-white">
       
       {/* Преміальне відео-шапка для каталогу продукції */}
-      <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 border-b border-slate-200 overflow-hidden bg-slate-950 text-white">
+      <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 border-b border-slate-200 overflow-hidden bg-[#101215] text-white">
         <div className="absolute inset-0 pointer-events-none opacity-25 mix-blend-screen filter contrast-125 brightness-95">
           <video
             src="/videos/hero-ambient.mp4"
@@ -50,7 +50,7 @@ export default function CatalogPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-slate-950/85 to-slate-950 pointer-events-none" />
 
         <div className="relative z-10 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
-          <span className="font-sans text-xs font-bold tracking-[0.28em] text-blue-400 uppercase inline-block mb-3">
+          <span className="font-sans text-xs font-bold tracking-[0.28em] text-[#C8A962] uppercase inline-block mb-3">
             ВИРОБНИЧА НОМЕНКЛАТУРА • ПОВНИЙ ЦИКЛ ПОЛІГРАФІЇ «АЛЬФА І ОМЕГА»
           </span>
           <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal tracking-tight text-white leading-tight">
@@ -118,7 +118,7 @@ export default function CatalogPage() {
               onClick={() => setSelectedCluster("all")}
               className={`px-4 py-2.5 transition-all cursor-pointer rounded-xs uppercase tracking-wider ${
                 selectedCluster === "all"
-                  ? "bg-slate-950 text-white shadow-xs"
+                  ? "bg-[#101215] text-white shadow-xs"
                   : "bg-white border border-slate-300 text-slate-700 hover:border-slate-950 hover:text-slate-950"
               }`}
             >
@@ -131,7 +131,7 @@ export default function CatalogPage() {
                 onClick={() => setSelectedCluster(c.id)}
                 className={`px-4 py-2.5 transition-all cursor-pointer rounded-xs uppercase tracking-wider ${
                   selectedCluster === c.id
-                    ? "bg-slate-950 text-white shadow-xs"
+                    ? "bg-[#101215] text-white shadow-xs"
                     : "bg-white border border-slate-300 text-slate-700 hover:border-slate-950 hover:text-slate-950"
                 }`}
               >
@@ -239,7 +239,7 @@ export default function CatalogPage() {
           </div>
           <Link
             href="/#direct-contact"
-            className="px-7 py-4 bg-slate-950 text-white font-sans text-xs font-bold uppercase tracking-wider rounded-xs hover:bg-edelvin-blue transition-colors shrink-0 flex items-center gap-2 shadow-sm hover:shadow-lg"
+            className="px-7 py-4 bg-[#101215] text-white font-sans text-xs font-bold uppercase tracking-wider rounded-xs hover:bg-edelvin-blue transition-colors shrink-0 flex items-center gap-2 shadow-sm hover:shadow-lg"
           >
             <span>Зв'язатися з менеджером</span>
             <ArrowRight className="w-3.5 h-3.5" />

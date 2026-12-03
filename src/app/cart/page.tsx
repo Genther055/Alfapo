@@ -119,7 +119,7 @@ export default function CartPage() {
               </button>
               <Link
                 href="/catalog"
-                className="inline-flex items-center gap-2 bg-slate-950 text-white px-7 py-3.5 font-sans text-xs uppercase tracking-widest font-bold hover:bg-edelvin-blue transition-colors rounded-xs"
+                className="inline-flex items-center gap-2 bg-[#101215] text-white px-7 py-3.5 font-sans text-xs uppercase tracking-widest font-bold hover:bg-edelvin-blue transition-colors rounded-xs"
               >
                 <span>Повернутися до каталогу</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -268,7 +268,7 @@ export default function CartPage() {
                             onClick={() => toggleProduct(item)}
                             className={`inline-flex items-center gap-2 px-4 py-2 text-xs font-sans rounded-full border transition-all cursor-pointer ${
                               isSelected
-                                ? "border-edelvin-blue bg-blue-50/70 text-edelvin-blue font-semibold"
+                                ? "border-edelvin-blue bg-[#FAF7EE] text-edelvin-blue font-semibold"
                                 : "border-slate-200 bg-white text-slate-700 hover:border-slate-950 hover:text-slate-950"
                             }`}
                           >
@@ -529,7 +529,7 @@ export default function CartPage() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-slate-950 text-white py-4 px-6 uppercase tracking-[0.2em] text-xs font-bold hover:bg-edelvin-blue transition-colors cursor-pointer rounded-xs flex items-center justify-center gap-2.5 disabled:opacity-60"
+                    className="w-full bg-[#101215] text-white py-4 px-6 uppercase tracking-[0.2em] text-xs font-bold hover:bg-edelvin-blue transition-colors cursor-pointer rounded-xs flex items-center justify-center gap-2.5 disabled:opacity-60"
                   >
                     <span>{isSubmitting ? "Надсилаємо запит..." : "Надіслати запит менеджеру"}</span>
                     <ArrowRight className="w-4 h-4" />

@@ -229,7 +229,7 @@ export default function ShopPage() {
                 onClick={() => setActiveCategory(c.id)}
                 className={`px-4 py-2.5 rounded-full transition-all cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-2 ${
                   isActive
-                    ? "bg-slate-950 text-white shadow-xs"
+                    ? "bg-[#101215] text-white shadow-xs"
                     : "bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-950"
                 }`}
               >
@@ -305,7 +305,7 @@ export default function ShopPage() {
                   className={`font-sans text-xs font-bold uppercase tracking-wider px-5 py-3 rounded-xs transition-all cursor-pointer shrink-0 shadow-xs ${
                     addedItem === item.name
                       ? "bg-emerald-700 text-white"
-                      : "bg-slate-950 text-white hover:bg-edelvin-blue"
+                      : "bg-[#101215] text-white hover:bg-edelvin-blue"
                   }`}
                 >
                   {addedItem === item.name ? "✓ Додано" : "До кошика"}
@@ -316,9 +316,9 @@ export default function ShopPage() {
         </div>
 
         {/* B2B Спеціальне забезпечення для організацій */}
-        <div className="mt-16 p-8 sm:p-12 border border-slate-950 bg-slate-950 text-white flex flex-col md:flex-row justify-between items-start md:items-center gap-8 rounded-sm shadow-xl">
+        <div className="mt-16 p-8 sm:p-12 border border-slate-950 bg-[#101215] text-white flex flex-col md:flex-row justify-between items-start md:items-center gap-8 rounded-sm shadow-xl">
           <div className="space-y-2 max-w-2xl">
-            <span className="font-sans text-xs font-bold text-blue-400 uppercase tracking-widest block">
+            <span className="font-sans text-xs font-bold text-[#C8A962] uppercase tracking-widest block">
               КОРПОРАТИВНІ ДОГОВОРИ ТА БЮДЖЕТНІ ОРГАНІЗАЦІЇ
             </span>
             <h3 className="font-serif text-3xl sm:text-4xl font-normal leading-tight">

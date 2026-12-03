@@ -283,7 +283,7 @@ export default function AboutPage() {
       />
 
             {/* Hero Section with Ambient Video */}
-            <section className="relative pt-20 pb-20 md:pt-28 md:pb-28 border-b border-slate-200 overflow-hidden bg-slate-950 text-white">
+            <section className="relative pt-20 pb-20 md:pt-28 md:pb-28 border-b border-slate-200 overflow-hidden bg-[#101215] text-white">
         <div className="absolute inset-0 pointer-events-none opacity-25 mix-blend-screen filter contrast-125 brightness-95">
           <video
             src="/videos/plant-hero.mp4"
@@ -300,12 +300,12 @@ export default function AboutPage() {
         <div className="relative z-10 w-full max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
           <div className="max-w-5xl mx-auto text-center mb-8 sm:mb-12">
-            <span className="font-sans text-xs font-bold tracking-[0.28em] text-blue-400 uppercase inline-block mb-4">
+            <span className="font-sans text-xs font-bold tracking-[0.28em] text-[#C8A962] uppercase inline-block mb-4">
               ПРО ВИРОБНИЧИЙ КОМПЛЕКС • ТОВ «АЛЬФА І ОМЕГА»
             </span>
             <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-normal tracking-tight text-white leading-[1.05]">
               {t.aboutPage.heroTitle1} <br />
-              <span className="italic font-light text-blue-400">{t.aboutPage.heroTitle2}</span>
+              <span className="italic font-light text-[#C8A962]">{t.aboutPage.heroTitle2}</span>
             </h1>
           </div>
 
@@ -323,7 +323,7 @@ export default function AboutPage() {
                 window.scrollTo({ top: 0, behavior: "smooth" });
                 setIsCatalogOpen(true);
               }}
-              className="inline-flex items-center gap-3 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-slate-950 bg-white hover:bg-blue-400 hover:text-slate-950 px-8 py-4 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-2xl hover:-translate-y-0.5"
+              className="inline-flex items-center gap-3 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-slate-950 bg-white hover:bg-[#C8A962] hover:text-slate-950 px-8 py-4 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-2xl hover:-translate-y-0.5"
             >
               <span>{t.aboutPage.catalogBtn}</span>
               <ArrowRight className="w-4 h-4 text-slate-950" />
@@ -331,10 +331,10 @@ export default function AboutPage() {
 
             <Link
               href="/capabilities"
-              className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-white hover:text-blue-400 border-b-2 border-white/40 hover:border-blue-400 pb-1.5 transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-white hover:text-[#C8A962] border-b-2 border-white/40 hover:border-[#C8A962] pb-1.5 transition-all cursor-pointer"
             >
               <span>{t.header.capabilities}</span>
-              <ArrowRight className="w-3.5 h-3.5 text-blue-400" />
+              <ArrowRight className="w-3.5 h-3.5 text-[#C8A962]" />
             </Link>
           </div>
 

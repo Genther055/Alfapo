@@ -180,24 +180,30 @@ export default function PromCarousel({
           <button
             key={`${item.id}-${idx}`}
             type="button"
-            onClick={(e) => handleItemClick(e, item.title)}
+            onClick={(e) => {
+              if (item.link) {
+                window.location.href = item.link;
+              } else {
+                handleItemClick(e, item.title);
+              }
+            }}
             className="block shrink-0 text-left bg-transparent border-none p-0 cursor-pointer"
           >
-            <div className="w-[146px] sm:w-[164px] md:w-[180px] shrink-0 bg-white border border-slate-200 hover:border-slate-950 hover:shadow-[0_16px_32px_-10px_rgba(15,23,42,0.22)] hover:-translate-y-2 hover:scale-[1.03] transition-all duration-300 ease-out rounded-sm p-2 sm:p-2.5 flex flex-col items-center justify-between text-center group cursor-pointer h-full">
+            <div className="w-[152px] sm:w-[172px] md:w-[188px] shrink-0 bg-white border border-[#E8E2D7] hover:border-[#9F7E42] hover:shadow-[0_18px_36px_-14px_rgba(18,19,22,0.16)] hover:-translate-y-1.5 transition-all duration-500 ease-out rounded-xs p-2.5 flex flex-col items-center justify-between text-center group cursor-pointer h-full">
               {/* Фото товару */}
-              <div className="w-full aspect-square relative mb-2.5 rounded-xs overflow-hidden bg-slate-100">
+              <div className="w-full aspect-square relative mb-3 rounded-xs overflow-hidden bg-[#FAF8F4]">
                 <Image
                   src={item.image}
                   alt={item.title}
                   fill
-                  sizes="(max-width: 640px) 146px, (max-width: 768px) 164px, 180px"
-                  className="object-cover group-hover:scale-108 transition-transform duration-500 ease-out"
+                  sizes="(max-width: 640px) 152px, (max-width: 768px) 172px, 188px"
+                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
               </div>
 
               {/* Повна назва без обрізання */}
               <div className="w-full min-h-[3rem] flex items-center justify-center px-1">
-                <h3 className="text-[11px] sm:text-xs font-sans font-medium text-slate-900 group-hover:text-edelvin-blue transition-colors duration-200 leading-tight text-center">
+                <h3 className="text-[11px] sm:text-xs font-sans font-normal text-slate-800 group-hover:text-edelvin-blue transition-colors duration-300 leading-snug text-center">
                   {item.title}
                 </h3>
               </div>

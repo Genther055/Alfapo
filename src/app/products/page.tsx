@@ -815,7 +815,7 @@ export default function ProductsPage() {
   return (
     <div className="bg-white min-h-screen text-slate-900 selection:bg-edelvin-blue selection:text-white relative">
       {/* 1. HERO СЕКЦІЯ: ЕЛЕГАНТНИЙ ФОРМАТ БЕЗ КАЛЬКУЛЯТОРНИХ ПАНЕЛЕЙ */}
-      <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 bg-slate-950 text-white border-b border-slate-200 overflow-hidden">
+      <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 bg-[#101215] text-white border-b border-slate-200 overflow-hidden">
         {/* Subtle Ambient Video Background */}
         <div className="absolute inset-0 pointer-events-none opacity-20 mix-blend-screen filter contrast-125 brightness-95">
           <video
@@ -834,7 +834,7 @@ export default function ProductsPage() {
           <div className="max-w-4xl space-y-6">
             <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl font-normal text-white tracking-tight leading-[1.08]">
               Поліграфічна продукція <br />
-              <span className="italic font-light text-blue-400">
+              <span className="italic font-light text-[#C8A962]">
                 та виробничі колекції
               </span>
             </h1>
@@ -873,7 +873,7 @@ export default function ProductsPage() {
             <button
               type="button"
               onClick={() => setIsDrawerOpen(true)}
-              className="inline-flex items-center gap-2.5 px-5 py-2.5 bg-slate-950 text-white hover:bg-edelvin-blue rounded-xs text-xs font-sans font-bold uppercase tracking-wider transition-all cursor-pointer shadow-xs group"
+              className="inline-flex items-center gap-2.5 px-5 py-2.5 bg-[#101215] text-white hover:bg-edelvin-blue rounded-xs text-xs font-sans font-bold uppercase tracking-wider transition-all cursor-pointer shadow-xs group"
             >
               <Menu className="w-4 h-4 text-gold-300 group-hover:rotate-90 transition-transform duration-300" />
               <span>Каталог колекцій (9 напрямів)</span>
@@ -1009,7 +1009,7 @@ export default function ProductsPage() {
                   <button
                     type="button"
                     onClick={() => handleOpenInquiry(`Колекція: ${cat.title}`)}
-                    className="inline-flex items-center gap-2.5 px-7 py-4 bg-slate-950 text-white hover:bg-edelvin-blue transition-all rounded-xs text-xs font-sans font-bold uppercase tracking-widest cursor-pointer shadow-md group"
+                    className="inline-flex items-center gap-2.5 px-7 py-4 bg-[#101215] text-white hover:bg-edelvin-blue transition-all rounded-xs text-xs font-sans font-bold uppercase tracking-widest cursor-pointer shadow-md group"
                   >
                     <span>Замовити прорахунок накладу</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
@@ -1204,7 +1204,7 @@ export default function ProductsPage() {
                   <button
                     type="button"
                     onClick={() => setFormSubmitted(false)}
-                    className="mt-4 px-6 py-2.5 bg-slate-950 text-white rounded-xs text-xs font-bold uppercase tracking-wider hover:bg-edelvin-blue transition-colors"
+                    className="mt-4 px-6 py-2.5 bg-[#101215] text-white rounded-xs text-xs font-bold uppercase tracking-wider hover:bg-edelvin-blue transition-colors"
                   >
                     Надіслати ще один запит
                   </button>
@@ -1321,7 +1321,7 @@ export default function ProductsPage() {
                 <button
                   type="button"
                   onClick={() => setIsModalOpen(false)}
-                  className="mt-4 px-6 py-2 bg-slate-950 text-white rounded-xs text-xs font-bold uppercase tracking-wider"
+                  className="mt-4 px-6 py-2 bg-[#101215] text-white rounded-xs text-xs font-bold uppercase tracking-wider"
                 >
                   Закрити
                 </button>
