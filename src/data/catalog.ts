@@ -11,8 +11,20 @@ export interface ProductItem {
   minQty: number;
   featured?: boolean;
   image?: string;
+  images?: string[];
   badge?: string;
 }
+
+export const CALENDAR_GALLERY_IMAGES: string[] = [
+  "/images/calendars/calendar-2.jpg",
+  "/images/calendars/calendar-1.jpg",
+  "/images/calendars/calendar-7.jpg",
+  "/images/calendars/calendar-5.jpg",
+  "/images/calendars/calendar-3.jpg",
+  "/images/calendars/calendar-4.jpg",
+  "/images/calendars/calendar-6.jpg",
+  "/images/calendars/calendar-8.jpg",
+];
 
 export interface CatalogCluster {
   id: string;
@@ -33,13 +45,13 @@ export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
   {
     id: "ny-quarter-cal",
     title: "Квартальні календарі (1 або 3 пружини)",
-    image: "/images/products/square/calendars-planner-mockup.jpg",
+    image: "/images/calendars/calendar-2.jpg",
     link: "/catalog/ny-quarter-cal",
   },
   {
     id: "ny-desk-cal",
     title: "Настільні календарі-«будиночки»",
-    image: "/images/products/square/calendars-planner-mockup.jpg",
+    image: "/images/calendars/calendar-7.jpg",
     link: "/catalog/ny-desk-cal",
   },
   {
@@ -93,7 +105,7 @@ export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
   {
     id: "ny-wall-cal",
     title: "Настінні перекидні календарі А3/А2",
-    image: "/images/products/square/calendars-planner-mockup.jpg",
+    image: "/images/calendars/calendar-1.jpg",
     link: "/catalog/ny-wall-cal",
   },
 ];
@@ -864,7 +876,8 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–5 робочих днів",
         minQty: 20,
         featured: true,
-        image: "/images/catalog/spec-calendars.jpg",
+        image: "/images/calendars/calendar-2.jpg",
+        images: CALENDAR_GALLERY_IMAGES,
         badge: "Новорічна лінійка",
       },
       {
@@ -1106,6 +1119,10 @@ export function getCatalogProductBySlug(slug: string): {
       clusterId: "special",
     };
     const cluster = CATALOG_CLUSTERS.find((c) => c.id === details.clusterId) || CATALOG_CLUSTERS[0];
+    const isCalendar = ["ny-quarter-cal", "ny-desk-cal", "ny-wall-cal"].includes(promItem.id);
+    const orderedCalendarImages = isCalendar
+      ? [promItem.image, ...CALENDAR_GALLERY_IMAGES.filter((img) => img !== promItem.image)]
+      : undefined;
     return {
       product: {
         id: promItem.id,
@@ -1116,6 +1133,7 @@ export function getCatalogProductBySlug(slug: string): {
         turnaround: "3–5 робочих днів",
         minQty: details.minQty,
         image: promItem.image,
+        images: orderedCalendarImages,
       },
       cluster,
     };

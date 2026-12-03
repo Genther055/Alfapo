@@ -26,6 +26,8 @@ import {
 } from "lucide-react";
 import FullWidthVideoSection from "@/components/FullWidthVideoSection";
 import ProductionVideoPlayer from "@/components/ProductionVideoPlayer";
+import ProductImageGallery from "@/components/ProductImageGallery";
+import { CALENDAR_GALLERY_IMAGES } from "@/data/catalog";
 import { submitLeadToTelegram } from "@/lib/telegram";
 
 interface ProductCardData {
@@ -35,6 +37,7 @@ interface ProductCardData {
   tags: string[];
   specs: { label: string; val: string }[];
   image?: string;
+  images?: string[];
   badge?: string;
 }
 
@@ -537,7 +540,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Сітка", val: "Офсетний або крейдований папір, двоколірний друк" },
           { label: "Оздоблення шапки", val: "Глянцева ламінація, золоте тиснення або вибірковий УФ-лак" },
         ],
-        image: "/images/products/calendars-planner-mockup.jpg",
+        image: "/images/calendars/calendar-2.jpg",
+        images: CALENDAR_GALLERY_IMAGES,
         badge: "Топ продажів",
       },
       {
@@ -550,7 +554,17 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Перекидний блок", val: "Крейдований 150–200 г/м², двосторонній повноколір" },
           { label: "Основа", val: "Цупкий білий картон або каширована основа з тисненням" },
         ],
-        image: "/images/products/calendars-planner-mockup.jpg",
+        image: "/images/calendars/calendar-7.jpg",
+        images: [
+          "/images/calendars/calendar-7.jpg",
+          "/images/calendars/calendar-1.jpg",
+          "/images/calendars/calendar-2.jpg",
+          "/images/calendars/calendar-5.jpg",
+          "/images/calendars/calendar-3.jpg",
+          "/images/calendars/calendar-4.jpg",
+          "/images/calendars/calendar-6.jpg",
+          "/images/calendars/calendar-8.jpg",
+        ],
       },
       {
         id: "wall-flip-calendars",
@@ -562,7 +576,17 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Папір", val: "Крейдований шовковистий 200–250 г/м²" },
           { label: "Оздоблення", val: "Гібридний Twin-Spot лак, тиснення на обкладинці" },
         ],
-        image: "/images/branding/alfa-omega-showcase.jpg",
+        image: "/images/calendars/calendar-1.jpg",
+        images: [
+          "/images/calendars/calendar-1.jpg",
+          "/images/calendars/calendar-5.jpg",
+          "/images/calendars/calendar-2.jpg",
+          "/images/calendars/calendar-7.jpg",
+          "/images/calendars/calendar-3.jpg",
+          "/images/calendars/calendar-4.jpg",
+          "/images/calendars/calendar-6.jpg",
+          "/images/calendars/calendar-8.jpg",
+        ],
       },
       {
         id: "pocket-calendars",
@@ -1050,6 +1074,18 @@ export default function ProductsPage() {
                   className="bg-white border border-slate-200 rounded-sm p-6 sm:p-8 flex flex-col justify-between hover:border-slate-950 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
                 >
                   <div className="space-y-4">
+                    {/* Карусель реальних фото (для календарів тощо) */}
+                    {item.images && item.images.length > 1 && (
+                      <div className="mb-2">
+                        <ProductImageGallery
+                          images={item.images}
+                          alt={item.name}
+                          fit="contain"
+                          compact
+                        />
+                      </div>
+                    )}
+
                     {/* Заголовок */}
                     <div className="flex items-start justify-between gap-4">
                       <h3 className="font-serif text-2xl sm:text-[26px] text-slate-950 font-normal group-hover:text-edelvin-blue transition-colors leading-snug">

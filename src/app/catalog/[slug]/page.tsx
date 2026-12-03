@@ -9,6 +9,7 @@ import {
   getAllCatalogSlugs,
 } from "@/data/catalog";
 import ProductInquiryForm from "@/components/ProductInquiryForm";
+import ProductImageGallery from "@/components/ProductImageGallery";
 import { ChevronRight, ArrowRight, Check, Layers, Sliders, Truck } from "lucide-react";
 
 interface PageProps {
@@ -96,18 +97,13 @@ export default async function ProductDetailPage({ params }: PageProps) {
         {/* 1. ГОЛОВНИЙ ПРЕЗЕНТАЦІЙНИЙ БЛОК ПРОДУКТУ */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start pb-16 border-b border-slate-200">
           
-          {/* Фотографія виробу */}
+          {/* Фотографія виробу або інтерактивна галерея варіантів */}
           <div className="lg:col-span-6 space-y-4">
-            <div className="relative aspect-square w-full max-w-[640px] bg-slate-50 overflow-hidden rounded-xs border border-slate-200 shadow-sm group">
-              <Image
-                src={productImage}
-                alt={product.name}
-                fill
-                priority
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover group-hover:scale-103 transition-transform duration-700 ease-out"
-              />
-            </div>
+            <ProductImageGallery
+              images={product.images && product.images.length > 0 ? product.images : [productImage]}
+              alt={product.name}
+              fit={product.images && product.images.length > 1 ? "contain" : "cover"}
+            />
             <div className="flex items-center justify-between text-xs font-sans text-slate-500 pt-1 max-w-[640px]">
               <span>ТОВ «Альфа і Омега» • Виробничий комплекс у Вінниці</span>
               <span>Сертифікований друк ISO</span>

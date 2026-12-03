@@ -13,6 +13,7 @@ import {
 import { Search, ArrowRight } from "lucide-react";
 import ProductCarousel from "@/components/ProductCarousel";
 import PromCarousel from "@/components/PromCarousel";
+import ProductImageGallery from "@/components/ProductImageGallery";
 
 export default function CatalogPage() {
   const [selectedCluster, setSelectedCluster] = useState<string>("all");
@@ -181,8 +182,17 @@ export default function CatalogPage() {
                     className="border border-slate-200/90 bg-white p-5 sm:p-6 flex flex-col justify-between shadow-xs hover:border-slate-950 hover:shadow-xl transition-all duration-300 group rounded-xs"
                   >
                     <div>
-                      {/* Зображення виробу */}
-                      {item.image && (
+                      {/* Зображення виробу або карусель варіантів */}
+                      {item.images && item.images.length > 1 ? (
+                        <div className="mb-4.5">
+                          <ProductImageGallery
+                            images={item.images}
+                            alt={item.name}
+                            fit="contain"
+                            compact
+                          />
+                        </div>
+                      ) : item.image ? (
                         <Link
                           href={`/catalog/${item.slug}`}
                           className="block relative aspect-square w-full bg-slate-50 overflow-hidden mb-4.5 rounded-xs border border-slate-100"
@@ -195,7 +205,7 @@ export default function CatalogPage() {
                             className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                           />
                         </Link>
-                      )}
+                      ) : null}
 
                       <Link href={`/catalog/${item.slug}`} className="block">
                         <h3 className="font-serif text-xl sm:text-2xl font-normal text-slate-950 mt-1.5 group-hover:text-edelvin-blue transition-colors leading-snug">
