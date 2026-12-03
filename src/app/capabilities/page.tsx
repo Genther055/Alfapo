@@ -305,8 +305,8 @@ export default function CapabilitiesPage() {
             </div>
           </ScrollFadeIn>
 
-          {/* 4 Метрики: чиста типографіка з рівними лінійними цифрами */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 py-12 border-b border-[#E8E2D7]">
+          {/* 2 Метрики: чиста типографіка з рівними лінійними цифрами */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-12 py-12 border-b border-[#E8E2D7] max-w-2xl">
             <ScrollFadeIn delay={0}>
               <div className="group">
                 <span className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 block group-hover:text-edelvin-blue transition-colors whitespace-nowrap">
@@ -318,29 +318,7 @@ export default function CapabilitiesPage() {
               </div>
             </ScrollFadeIn>
 
-            <ScrollFadeIn delay={80}>
-              <div className="group">
-                <span className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 block group-hover:text-edelvin-blue transition-colors whitespace-nowrap">
-                  5 500 м²
-                </span>
-                <span className="text-xs sm:text-sm text-slate-500 mt-2 block font-normal whitespace-nowrap">
-                  власної інфраструктури
-                </span>
-              </div>
-            </ScrollFadeIn>
-
-            <ScrollFadeIn delay={160}>
-              <div className="group">
-                <span className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 block group-hover:text-edelvin-blue transition-colors whitespace-nowrap">
-                  ≈ 1 000 000
-                </span>
-                <span className="text-xs sm:text-sm text-slate-500 mt-2 block font-normal whitespace-nowrap">
-                  од. продукції щомісяця
-                </span>
-              </div>
-            </ScrollFadeIn>
-
-            <ScrollFadeIn delay={240}>
+            <ScrollFadeIn delay={120}>
               <div className="group">
                 <div className="flex items-baseline gap-2 sm:gap-3 whitespace-nowrap">
                   <span className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 block group-hover:text-edelvin-blue transition-colors">
