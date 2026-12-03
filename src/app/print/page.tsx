@@ -348,8 +348,8 @@ export default function PrintPage() {
             <section className="relative pt-20 pb-20 md:pt-28 md:pb-28 border-b border-slate-200 overflow-hidden bg-[#101215] text-white">
         <div className="absolute inset-0 pointer-events-none opacity-25 mix-blend-screen filter contrast-125 brightness-95">
           <video
-            src="/videos/production/konica-press-printing.mp4"
-            poster="/videos/production/posters/konica-press-printing-poster.jpg"
+            src="/videos/production/luxury-notebooks-planners.mp4"
+            poster="/videos/production/posters/luxury-notebooks-planners-poster.jpg"
             autoPlay
             loop
             muted
@@ -524,8 +524,8 @@ export default function PrintPage() {
 
       {/* ВІДЕО НА ВСЮ ШИРИНУ: ДРУК НА KONICA MINOLTA ТА АВТОМАТИЧНА ПОДАЧА */}
       <FullWidthVideoSection
-        videoSrc="/videos/production/konica-press-printing.mp4"
-        posterSrc="/videos/production/posters/konica-press-printing-poster.jpg"
+        videoSrc="/videos/production/luxury-notebooks-planners.mp4"
+        posterSrc="/videos/production/posters/luxury-notebooks-planners-poster.jpg"
         eyebrow="ЦИФРОВИЙ КОМПЛЕКС KONICA MINOLTA"
         title="Швидкісний друк високої чіткості та автоматичний контроль"
         description="Флагманська продуктивність цифрового друку зі швидкістю понад 70 сторінок за хвилину. Тонер полімеризованого типу Simitri V забезпечує чіткі лінії креслень, соковиту плашку та глибокий матовий блиск без відблисків."

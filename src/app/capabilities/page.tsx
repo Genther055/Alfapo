@@ -298,24 +298,19 @@ export default function CapabilitiesPage() {
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
           <ScrollFadeIn>
-            <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-6 border-b border-slate-200 gap-6">
-              <div>
-                <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 tracking-tight">
-                  Виробництво, якому можна довіряти
-                </h2>
-              </div>
-              <p className="text-base sm:text-lg text-slate-600 font-normal max-w-md leading-relaxed">
-                Коротко про компанію
-              </p>
+            <div className="mb-12 pb-6 border-b border-[#E8E2D7]">
+              <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 tracking-tight">
+                Виробництво, якому можна довіряти
+              </h2>
             </div>
           </ScrollFadeIn>
 
-          {/* 4 Метрики: чиста типографіка */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 py-12 border-b border-slate-200">
+          {/* 4 Метрики: чиста типографіка з рівними лінійними цифрами */}
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 py-12 border-b border-[#E8E2D7]">
             <ScrollFadeIn delay={0}>
               <div className="group">
                 <span className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 block group-hover:text-edelvin-blue transition-colors whitespace-nowrap">
-                  1998
+                  2018
                 </span>
                 <span className="text-xs sm:text-sm text-slate-500 mt-2 block font-normal whitespace-nowrap">
                   рік заснування
@@ -326,7 +321,7 @@ export default function CapabilitiesPage() {
             <ScrollFadeIn delay={80}>
               <div className="group">
                 <span className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 block group-hover:text-edelvin-blue transition-colors whitespace-nowrap">
-                  5500 м²
+                  5 500 м²
                 </span>
                 <span className="text-xs sm:text-sm text-slate-500 mt-2 block font-normal whitespace-nowrap">
                   власної інфраструктури
@@ -336,8 +331,8 @@ export default function CapabilitiesPage() {
 
             <ScrollFadeIn delay={160}>
               <div className="group">
-                <span className="font-serif text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-normal text-slate-950 block group-hover:text-edelvin-blue transition-colors whitespace-nowrap">
-                  ≈1 000 000
+                <span className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 block group-hover:text-edelvin-blue transition-colors whitespace-nowrap">
+                  ≈ 1 000 000
                 </span>
                 <span className="text-xs sm:text-sm text-slate-500 mt-2 block font-normal whitespace-nowrap">
                   од. продукції щомісяця
@@ -502,13 +497,13 @@ export default function CapabilitiesPage() {
           </div>
         </section>
 
-        {/* ВІДЕО-ПРОЦЕС: РУЛОННА ЕТИКЕТКА ТА ФІГУРНА ВИСІЧКА */}
+        {/* ВІДЕО-РЕЗУЛЬТАТ: ПРЕМІАЛЬНІ БЛОКНОТИ ТА ТИСНЕННЯ ФОЛЬГОЮ */}
         <FullWidthVideoSection
-          videoSrc="/videos/production/roll-label-scorpio-vorey.mp4"
-          posterSrc="/videos/production/posters/roll-label-scorpio-vorey-poster.jpg"
-          eyebrow="РУЛОННА ЕТИКЕТКА ДЛЯ БІЗНЕСУ"
-          title="Поліпропіленові та харчові етикетки з фігурною висічкою"
-          description="Повний цикл виготовлення самоклейної етикетки в рулонах: ламінування, контурна висічка будь-якої форми та намотка під автоматичні лінії розливу."
+          videoSrc="/videos/production/luxury-notebooks-planners.mp4"
+          posterSrc="/videos/production/posters/luxury-notebooks-planners-poster.jpg"
+          eyebrow="ПРЕМІАЛЬНА ПОЛІГРАФІЯ ТА ОЗДОБЛЕННЯ"
+          title="Оксамитові блокноти, щоденники та тиснення золотою фольгою"
+          description="Тактильні обкладинки з оксамиту й дизайнерських матеріалів, чітке гаряче тиснення фольгою та бездоганний друк внутрішніх блоків для брендів."
         />
 
         {/* Розділ: Серійні лінійки SKU */}

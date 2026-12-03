@@ -59,8 +59,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Високоточний повноколірний друк ділових матеріалів, презентацій та комерційної документації на промислових машинах Konica Minolta. Чіткість найдрібніших шрифтів, насичені відтінки та видача готових накладів від 24 годин.",
     bannerImage: "/images/products/stationery-mockup.jpg",
-    videoSrc: "/videos/production/konica-press-printing.mp4",
-    posterSrc: "/videos/production/posters/konica-press-printing-poster.jpg",
+    videoSrc: "/videos/production/luxury-notebooks-planners.mp4",
+    posterSrc: "/videos/production/posters/luxury-notebooks-planners-poster.jpg",
     badge: "Терміново від 24 год",
     processName: "Друк Konica Minolta AccurioPress",
     products: [
@@ -148,8 +148,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Фірмові папки для документів, презентаційні каталоги продукції, корпоративні блокноти та настільні планінги. Створюємо набори для виставок, семінарів та партнерів.",
     bannerImage: "/images/branding/alfa-omega-showcase.jpg",
-    videoSrc: "/videos/production/offset-production-line.mp4",
-    posterSrc: "/videos/production/posters/offset-production-line-poster.jpg",
+    videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
+    posterSrc: "/videos/production/posters/hardcover-bookbinding-7bc-poster.jpg",
     badge: "Іміджевий стандарт",
     processName: "Офсетний комплекс Dominant: листова подача",
     products: [
@@ -236,8 +236,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Офіційні бланки суворої звітності, багатошарові самокопіювальні комплекти для логістики й складів, квитанції з захисною нумерацією та книги реєстрації наказів у відповідності до державних стандартів діловодства.",
     bannerImage: "/images/cases/luxury-hospitality.jpg",
-    videoSrc: "/videos/production/business-records-stitching.mp4",
-    posterSrc: "/videos/production/posters/business-records-stitching-poster.jpg",
+    videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
+    posterSrc: "/videos/production/posters/hardcover-bookbinding-7bc-poster.jpg",
     badge: "Звітність за ДСТУ",
     processName: "Ниткошвейне скріплення журналів та папок",
     products: [
@@ -422,8 +422,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Особливий напрямок мануфактури: випуск делікатних видань для психологів, коучів, центрів ментального здоров'я та корпоративного well-being. Приємні на дотик папери, надихаюча естетика, колоди карт у жорстких подарункових футлярах.",
     bannerImage: "/images/products/wellness-cards-mockup.jpg",
-    videoSrc: "/videos/production/wellness-workbooks-printing.mp4",
-    posterSrc: "/videos/production/posters/wellness-workbooks-printing-poster.jpg",
+    videoSrc: "/videos/production/luxury-notebooks-planners.mp4",
+    posterSrc: "/videos/production/posters/luxury-notebooks-planners-poster.jpg",
     badge: "Well-being напрямок",
     processName: "Повноколірний друк воркбуків та щоденників",
     products: [
@@ -585,8 +585,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Повний цикл виготовлення самоклейної маркувальної продукції: рулонна етикетка для автоматичних ліній розливу, стікерпаки з надсічкою Kiss-Cut, коробки зі щільного мікрогофрокартону та брендовані крафтові пакети з золотим тисненням.",
     bannerImage: "/images/capabilities/polypropylene-roll-labels.jpg",
-    videoSrc: "/videos/production/roll-label-scorpio-vorey.mp4",
-    posterSrc: "/videos/production/posters/roll-label-scorpio-vorey-poster.jpg",
+    videoSrc: "/videos/production/rigid-boxes-packaging.mp4",
+    posterSrc: "/videos/production/posters/rigid-boxes-packaging-poster.jpg",
     badge: "Власна лінія Konica Minolta",
     processName: "Контурна висічка етикетки Scorpio Vorey",
     products: [
@@ -673,8 +673,8 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     leadText:
       "Фінішне оздоблення, що перетворює звичайний відбиток на витвір поліграфічного мистецтва. Прецизійне гаряче тиснення золотою фольгою преміум-серій Kurz, об'ємні 3D-лаки, фігурна висічка штанцформами та бігування без заламування фарби.",
     bannerImage: "/images/branding/spirits-gold-foil.png",
-    videoSrc: "/videos/production/hot-foil-stamping.mp4",
-    posterSrc: "/videos/production/posters/hot-foil-stamping-poster.jpg",
+    videoSrc: "/videos/production/rigid-boxes-packaging.mp4",
+    posterSrc: "/videos/production/posters/rigid-boxes-packaging-poster.jpg",
     badge: "Німецька фольга Kurz",
     processName: "Гаряче тиснення золотою фольгою Kurz",
     products: [
@@ -1111,8 +1111,8 @@ export default function ProductsPage() {
 
       {/* 4. ВІДЕО-БЛОК ВИРОБНИЦТВА (ТЕМНО-СИНІЙ АКЦЕНТ) */}
       <FullWidthVideoSection
-        videoSrc="/videos/production/roll-label-scorpio-vorey.mp4"
-        posterSrc="/videos/production/posters/roll-label-scorpio-vorey-poster.jpg"
+        videoSrc="/videos/production/rigid-boxes-packaging.mp4"
+        posterSrc="/videos/production/posters/rigid-boxes-packaging-poster.jpg"
         title="Промислове виробництво та обробка у Вінниці"
         description="Комплекс промислового обладнання для цифрового й офсетного друку, фінішні плотери, ниткошвейні комплекси та потужна гільйотинна порізка."
       />

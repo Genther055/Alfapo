@@ -584,34 +584,53 @@ export default function AboutPage() {
 
                   <div className="lg:col-span-6">
                     {(() => {
-                      const tabVideos = [
+                      const tabMedia: Array<
+                        | { type: "video"; video: string; poster: string; process: string }
+                        | { type: "image"; src: string; alt: string }
+                      > = [
                         {
-                          video: "/videos/production/konica-press-printing.mp4",
-                          poster: "/videos/production/posters/konica-press-printing-poster.jpg",
-                          process: "Цифровий друк продукції",
+                          type: "video",
+                          video: "/videos/production/luxury-notebooks-planners.mp4",
+                          poster: "/videos/production/posters/luxury-notebooks-planners-poster.jpg",
+                          process: "Блокноти та фірмова поліграфія",
                         },
                         {
-                          video: "/videos/production/roll-label-scorpio-vorey.mp4",
-                          poster: "/videos/production/posters/roll-label-scorpio-vorey-poster.jpg",
-                          process: "Виготовлення рулонної етикетки",
+                          type: "image",
+                          src: "/images/catalog/labels-roll-labels.jpg",
+                          alt: "Поліпропіленові та харчові рулонні етикетки Альфа і Омега",
                         },
                         {
+                          type: "video",
                           video: "/videos/production/hardcover-bookbinding-7bc.mp4",
                           poster: "/videos/production/posters/hardcover-bookbinding-7bc-poster.jpg",
-                          process: "Книжкова палітурка 7БЦ",
+                          process: "Книги у твердій палітурці 7БЦ",
                         },
                         {
-                          video: "/videos/production/offset-production-line.mp4",
-                          poster: "/videos/production/posters/offset-production-line-poster.jpg",
-                          process: "Офсетні серійні тиражі",
+                          type: "image",
+                          src: "/images/catalog/pub-catalogs.jpg",
+                          alt: "Каталоги, журнали та корпоративна поліграфія Альфа і Омега",
                         },
                         {
-                          video: "/videos/production/hot-foil-stamping.mp4",
-                          poster: "/videos/production/posters/hot-foil-stamping-poster.jpg",
-                          process: "Гаряче тиснення фольгою",
+                          type: "video",
+                          video: "/videos/production/rigid-boxes-packaging.mp4",
+                          poster: "/videos/production/posters/rigid-boxes-packaging-poster.jpg",
+                          process: "Преміальні бокси та тиснення фольгою",
                         },
                       ];
-                      const activeMedia = tabVideos[activeProductionTab] || tabVideos[0];
+                      const activeMedia = tabMedia[activeProductionTab] || tabMedia[0];
+                      if (activeMedia.type === "image") {
+                        return (
+                          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm border border-[#E8E2D7] bg-white shadow-md">
+                            <Image
+                              src={activeMedia.src}
+                              alt={activeMedia.alt}
+                              fill
+                              sizes="(max-width: 1024px) 100vw, 50vw"
+                              className="object-cover object-center"
+                            />
+                          </div>
+                        );
+                      }
                       return (
                         <ProductionVideoPlayer
                           key={activeMedia.video}
@@ -619,7 +638,7 @@ export default function AboutPage() {
                           posterSrc={activeMedia.poster}
                           title={current.title}
                           processName={activeMedia.process}
-                          badge="Відео з виробництва"
+                          badge="Готовий результат"
                         />
                       );
                     })()}

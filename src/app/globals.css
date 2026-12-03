@@ -29,10 +29,11 @@ body {
   overflow-x: clip;
 }
 
-/* Вишукана журнальна антиква з бездоганною кирилицею */
+/* Вишукана журнальна антиква з бездоганною кирилицею та рівними лінійними цифрами */
 .font-serif,
 .font-editorial {
   font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  font-variant-numeric: lining-nums tabular-nums;
   letter-spacing: -0.01em;
 }
 
