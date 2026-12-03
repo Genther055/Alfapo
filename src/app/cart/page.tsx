@@ -127,24 +127,24 @@ export default function CartPage() {
             </div>
           </div>
         ) : (
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-            {/* ЛІВА ЧАСТИНА: ВИБІР ПРОДУКЦІЇ, ЕТАПИ ТА КОНТАКТИ */}
-            <div className="lg:col-span-6 space-y-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+            {/* ЛІВА ЧАСТИНА: ВИБІР ПРОДУКЦІЇ, ЕТАПИ ТА КОНТАКТИ (ВИРІВНЯНА ПО ВИСОТІ З ФОРМОЮ) */}
+            <div className="lg:col-span-6 flex flex-col justify-between gap-6">
               {/* Вибір напрямів продукції */}
-              <div className="bg-white border border-slate-200 p-6 sm:p-8 rounded-xs space-y-5">
+              <div className="bg-white border border-slate-200 p-6 sm:p-8 rounded-xs space-y-5 shadow-xs">
                 <div>
-                  <span className="font-sans text-[11px] font-bold uppercase tracking-widest text-edelvin-blue block mb-1.5">
-                    Крок 1 (за бажанням)
+                  <span className="font-sans text-[11px] font-bold uppercase tracking-[0.22em] text-edelvin-blue block mb-1.5">
+                    Крок 1 • Вибір напряму
                   </span>
                   <h2 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950">
                     Що саме плануєте друкувати?
                   </h2>
                   <p className="font-sans text-xs sm:text-sm text-slate-600 mt-1">
-                    Можна обрати один або кілька напрямів – вони автоматично додадуться до вашого запиту.
+                    Оберіть один або кілька напрямів – вони автоматично додадуться до вашого запиту.
                   </p>
                 </div>
 
-                <div className="flex flex-wrap gap-2.5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   {ORDER_CATEGORIES.map((item) => {
                     const isSelected = selectedProducts.includes(item);
                     return (
@@ -152,14 +152,22 @@ export default function CartPage() {
                         key={item}
                         type="button"
                         onClick={() => toggleProduct(item)}
-                        className={`inline-flex items-center gap-2 px-3.5 py-2.5 text-xs font-sans border rounded-xs transition-all cursor-pointer ${
+                        className={`flex items-center justify-between gap-2 px-3.5 py-2.5 text-left text-xs font-sans border rounded-xs transition-all cursor-pointer ${
                           isSelected
                             ? "bg-slate-950 text-white border-slate-950 font-semibold shadow-xs"
-                            : "bg-slate-50 text-slate-800 border-slate-200 hover:border-slate-950 hover:bg-white"
+                            : "bg-slate-50/80 text-slate-800 border-slate-200 hover:border-slate-950 hover:bg-white"
                         }`}
                       >
-                        {isSelected && <Check className="w-3.5 h-3.5 text-blue-400 shrink-0" />}
-                        <span>{item}</span>
+                        <span className="leading-snug">{item}</span>
+                        <span
+                          className={`w-4 h-4 rounded-xs border flex items-center justify-center shrink-0 transition-colors ${
+                            isSelected
+                              ? "border-blue-400 bg-blue-500/20 text-blue-300"
+                              : "border-slate-300 bg-white"
+                          }`}
+                        >
+                          {isSelected && <Check className="w-3 h-3" />}
+                        </span>
                       </button>
                     );
                   })}
@@ -180,84 +188,86 @@ export default function CartPage() {
               </div>
 
               {/* Як відбувається оформлення */}
-              <div className="bg-slate-50 border border-slate-200 p-6 sm:p-8 rounded-xs space-y-4">
-                <span className="font-sans text-[11px] font-bold uppercase tracking-widest text-slate-500 block">
+              <div className="bg-slate-50 border border-slate-200 p-6 sm:p-7 rounded-xs space-y-3.5">
+                <span className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500 block">
                   Як відбувається замовлення
                 </span>
-                <div className="space-y-3.5 font-sans text-xs sm:text-sm text-slate-700">
-                  <div className="flex items-start gap-3">
-                    <span className="font-bold text-edelvin-blue shrink-0">01</span>
-                    <span>Ви залишаєте заявку з коротким описом виробу, тиражем або готовим макетом.</span>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 font-sans text-xs text-slate-700 leading-relaxed">
+                  <div className="space-y-1">
+                    <span className="font-bold text-edelvin-blue text-sm block">01</span>
+                    <p>Залишаєте заявку з описом виробу, тиражем або макетом.</p>
                   </div>
-                  <div className="flex items-start gap-3">
-                    <span className="font-bold text-edelvin-blue shrink-0">02</span>
-                    <span>Менеджер підбирає оптимальні матеріали, перевіряє макет і надсилає точну вартість.</span>
+                  <div className="space-y-1">
+                    <span className="font-bold text-edelvin-blue text-sm block">02</span>
+                    <p>Менеджер підбирає матеріали та надсилає точну вартість.</p>
                   </div>
-                  <div className="flex items-start gap-3">
-                    <span className="font-bold text-edelvin-blue shrink-0">03</span>
-                    <span>Після погодження запускаємо друк у Вінниці та відправляємо замовлення по всій Україні.</span>
+                  <div className="space-y-1">
+                    <span className="font-bold text-edelvin-blue text-sm block">03</span>
+                    <p>Запускаємо друк у Вінниці та доставляємо по Україні.</p>
                   </div>
                 </div>
               </div>
 
-              {/* Актуальні контакти напряму */}
-              <div className="border border-slate-200 bg-white p-6 sm:p-8 rounded-xs space-y-5">
-                <span className="font-sans text-[11px] font-bold uppercase tracking-widest text-slate-400 block">
-                  Або зв&apos;яжіться з нами напряму
-                </span>
+              {/* Акцентний темно-синій блок прямих контактів */}
+              <div className="bg-slate-950 text-white border border-slate-900 p-6 sm:p-8 rounded-xs space-y-5 flex-1 flex flex-col justify-between">
+                <div className="space-y-4">
+                  <span className="font-sans text-[11px] font-bold uppercase tracking-[0.22em] text-blue-400 block">
+                    Прямий зв&apos;язок із менеджером
+                  </span>
 
-                <div className="flex flex-col gap-2 font-sans">
-                  <a
-                    href="tel:+380689860016"
-                    className="text-base sm:text-lg font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
-                  >
-                    <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                    <span>+380 (68) 986-00-16</span>
-                  </a>
-                  <a
-                    href="tel:+380961793454"
-                    className="text-base sm:text-lg font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
-                  >
-                    <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                    <span>+380 (96) 179-34-54</span>
-                  </a>
-                  <a
-                    href="tel:+380987669737"
-                    className="text-base sm:text-lg font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
-                  >
-                    <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
-                    <span>+380 (98) 766-97-37</span>
-                  </a>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 font-sans">
+                    <a
+                      href="tel:+380689860016"
+                      className="text-base font-bold text-white hover:text-blue-400 transition-colors flex items-center gap-2 w-fit"
+                    >
+                      <Phone className="w-4 h-4 text-blue-400 shrink-0" />
+                      <span>+380 (68) 986-00-16</span>
+                    </a>
+                    <a
+                      href="tel:+380961793454"
+                      className="text-base font-bold text-white hover:text-blue-400 transition-colors flex items-center gap-2 w-fit"
+                    >
+                      <Phone className="w-4 h-4 text-blue-400 shrink-0" />
+                      <span>+380 (96) 179-34-54</span>
+                    </a>
+                    <a
+                      href="tel:+380987669737"
+                      className="text-base font-bold text-white hover:text-blue-400 transition-colors flex items-center gap-2 w-fit"
+                    >
+                      <Phone className="w-4 h-4 text-blue-400 shrink-0" />
+                      <span>+380 (98) 766-97-37</span>
+                    </a>
+                  </div>
                 </div>
 
-                <div className="pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-sans text-slate-700">
+                <div className="pt-4 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-sans text-slate-300">
                   <div className="space-y-1">
                     <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-                      <Mail className="w-3.5 h-3.5 text-edelvin-blue" />
+                      <Mail className="w-3.5 h-3.5 text-blue-400" />
                       <span>Електронна пошта</span>
                     </span>
-                    <a href="mailto:print@edelvin.com.ua" className="block hover:text-edelvin-blue transition-colors">
+                    <a href="mailto:print@edelvin.com.ua" className="block hover:text-white transition-colors">
                       print@edelvin.com.ua
                     </a>
-                    <a href="mailto:etiqueta.es@gmail.com" className="block hover:text-edelvin-blue transition-colors">
+                    <a href="mailto:etiqueta.es@gmail.com" className="block hover:text-white transition-colors">
                       etiqueta.es@gmail.com
                     </a>
                   </div>
                   <div className="space-y-1">
                     <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-                      <MapPin className="w-3.5 h-3.5 text-edelvin-blue" />
+                      <MapPin className="w-3.5 h-3.5 text-blue-400" />
                       <span>Наша локація</span>
                     </span>
-                    <p className="text-slate-700">м. Вінниця, вул. 600-річчя, 17</p>
+                    <p className="text-slate-200">м. Вінниця, вул. 600-річчя, 17</p>
                   </div>
                 </div>
               </div>
             </div>
 
             {/* ПРАВА ЧАСТИНА: АКТИВНА ФОРМА ЗАПИТУ */}
-            <div className="lg:col-span-6 bg-white border border-slate-300 p-7 sm:p-10 space-y-6 shadow-sm rounded-xs">
-              <div className="border-b border-slate-200 pb-4">
-                <span className="font-sans text-[11px] font-bold tracking-widest text-edelvin-blue uppercase block mb-1">
+            <div className="lg:col-span-6 bg-slate-50/70 border border-slate-200 p-7 sm:p-10 flex flex-col justify-between shadow-sm rounded-xs">
+              <div className="border-b border-slate-200 pb-4 mb-6">
+                <span className="font-sans text-[11px] font-bold tracking-[0.22em] text-edelvin-blue uppercase block mb-1.5">
                   Крок 2 • Заявка на прорахунок
                 </span>
                 <h2 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950">
@@ -265,7 +275,7 @@ export default function CartPage() {
                 </h2>
               </div>
 
-              <form onSubmit={handleCheckout} className="space-y-5 text-xs font-sans">
+              <form onSubmit={handleCheckout} className="space-y-5 text-xs font-sans flex-1 flex flex-col justify-between">
                 <div>
                   <label className="block text-slate-700 text-[10px] uppercase font-bold tracking-wider mb-1.5">
                     Контактна особа або назва компанії *
@@ -328,8 +338,8 @@ export default function CartPage() {
                       onClick={() => setDeliveryType("pickup")}
                       className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer ${
                         deliveryType === "pickup"
-                          ? "border-slate-950 bg-slate-50 text-slate-950 font-bold"
-                          : "border-slate-300 text-slate-600 hover:border-slate-400"
+                          ? "border-slate-950 ring-1 ring-slate-950 bg-white text-slate-950 font-bold shadow-xs"
+                          : "border-slate-200 bg-white/70 text-slate-600 hover:border-slate-400 hover:bg-white"
                       }`}
                     >
                       <Building2 className="w-4 h-4 mb-1 text-edelvin-blue" />
@@ -342,8 +352,8 @@ export default function CartPage() {
                       onClick={() => setDeliveryType("novaposhta")}
                       className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer ${
                         deliveryType === "novaposhta"
-                          ? "border-slate-950 bg-slate-50 text-slate-950 font-bold"
-                          : "border-slate-300 text-slate-600 hover:border-slate-400"
+                          ? "border-slate-950 ring-1 ring-slate-950 bg-white text-slate-950 font-bold shadow-xs"
+                          : "border-slate-200 bg-white/70 text-slate-600 hover:border-slate-400 hover:bg-white"
                       }`}
                     >
                       <Truck className="w-4 h-4 mb-1 text-edelvin-blue" />
@@ -364,8 +374,8 @@ export default function CartPage() {
                       onClick={() => setPaymentType("vat")}
                       className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer ${
                         paymentType === "vat"
-                          ? "border-slate-950 bg-slate-50 text-slate-950 font-bold"
-                          : "border-slate-300 text-slate-600 hover:border-slate-400"
+                          ? "border-slate-950 ring-1 ring-slate-950 bg-white text-slate-950 font-bold shadow-xs"
+                          : "border-slate-200 bg-white/70 text-slate-600 hover:border-slate-400 hover:bg-white"
                       }`}
                     >
                       <Building2 className="w-4 h-4 mb-1 text-edelvin-blue" />
@@ -378,8 +388,8 @@ export default function CartPage() {
                       onClick={() => setPaymentType("transfer")}
                       className={`p-3.5 text-left border rounded-xs transition-all cursor-pointer ${
                         paymentType === "transfer"
-                          ? "border-slate-950 bg-slate-50 text-slate-950 font-bold"
-                          : "border-slate-300 text-slate-600 hover:border-slate-400"
+                          ? "border-slate-950 ring-1 ring-slate-950 bg-white text-slate-950 font-bold shadow-xs"
+                          : "border-slate-200 bg-white/70 text-slate-600 hover:border-slate-400 hover:bg-white"
                       }`}
                     >
                       <FileText className="w-4 h-4 mb-1 text-edelvin-blue" />
