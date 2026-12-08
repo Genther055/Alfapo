@@ -1,4 +1,4 @@
-export const TELEGRAM_BOT_URL = "https://t.me/edelveis_i_k_bot";
+export const TELEGRAM_BOT_URL = "https://t.me/alfa_i_omega_print_bot";
 
 export interface TelegramLeadPayload {
   source: string;
