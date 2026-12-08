@@ -30,6 +30,8 @@ import {
   MapPin,
   CheckCircle2,
   ChevronDown,
+  X,
+  ZoomIn,
 } from "lucide-react";
 
 // Scroll fade-in animation container
@@ -88,6 +90,7 @@ export default function HomePage() {
   const [scrollProgress, setScrollProgress] = useState(0);
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [addedItem, setAddedItem] = useState<string | null>(null);
+  const [zoomPoster, setZoomPoster] = useState<{ src: string; alt: string } | null>(null);
 
   const [formData, setFormData] = useState({
     firstName: "",
@@ -192,6 +195,148 @@ export default function HomePage() {
 
         </div>
       </section>
+
+      {/* ЕКСКЛЮЗИВНА РІЗДВЯНА ПРОПОЗИЦІЯ: КНИЖКОВІ ПОДАРУНКИ ТОП-30 (ЗВЕРХУ НА ГОЛОВНІЙ) */}
+      <section className="py-16 sm:py-24 bg-white border-b border-[#E8E2D7]">
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
+          <ScrollFadeIn>
+            <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-12 pb-6 border-b border-[#E8E2D7]">
+              <div className="space-y-2.5 max-w-3xl">
+                <span className="font-sans text-[11px] font-semibold tracking-[0.28em] text-edelvin-blue uppercase block">
+                  Сезонна пропозиція • Кількість книг обмежена
+                </span>
+                <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 tracking-tight leading-[1.08]">
+                  Ексклюзивні книжкові подарунки до Різдва та Нового року
+                </h2>
+              </div>
+              <p className="font-sans text-sm sm:text-base text-slate-600 font-normal max-w-md leading-relaxed">
+                Добірка <strong className="text-slate-950 font-semibold">ТОП-30</strong> книжкових хітів у готовому святковому пакуванні з вітальною листівкою-компліментом від ТД «Альфа і Омега».
+              </p>
+            </div>
+          </ScrollFadeIn>
+
+          {/* 2 великі постери поруч у повну пропорцію без обрізання + збільшення по кліку */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-10 items-start">
+            <ScrollFadeIn delay={0}>
+              <button
+                type="button"
+                onClick={() =>
+                  setZoomPoster({
+                    src: "/images/seasonal/christmas-books-offer.jpg",
+                    alt: "Ексклюзивні книжкові подарунки до Різдва та Нового року від ТД Альфа і Омега",
+                  })
+                }
+                className="group relative block w-full bg-[#FAF8F4] p-2.5 sm:p-3.5 border border-[#E8E2D7] hover:border-[#9F7E42] rounded-xs shadow-[0_24px_60px_-22px_rgba(18,19,22,0.16)] hover:shadow-[0_28px_70px_-20px_rgba(18,19,22,0.24)] transition-all duration-500 cursor-zoom-in text-left"
+              >
+                <div className="relative aspect-[721/1024] w-full overflow-hidden rounded-xs bg-white">
+                  <Image
+                    src="/images/seasonal/christmas-books-offer.jpg"
+                    alt="Ексклюзивні книжкові подарунки до Різдва та Нового року від ТД Альфа і Омега"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 48vw"
+                    className="object-contain group-hover:scale-[1.015] transition-transform duration-700 ease-out"
+                  />
+                </div>
+                <span className="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/90 text-slate-800 border border-[#E8E2D7] shadow-md flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <ZoomIn className="w-4 h-4" />
+                </span>
+              </button>
+            </ScrollFadeIn>
+
+            <ScrollFadeIn delay={100}>
+              <button
+                type="button"
+                onClick={() =>
+                  setZoomPoster({
+                    src: "/images/seasonal/christmas-books-price.jpg",
+                    alt: "Добірка ТОП-30 книжкових хітів з цінами – Торговий Дім Альфа і Омега",
+                  })
+                }
+                className="group relative block w-full bg-[#FAF8F4] p-2.5 sm:p-3.5 border border-[#E8E2D7] hover:border-[#9F7E42] rounded-xs shadow-[0_24px_60px_-22px_rgba(18,19,22,0.16)] hover:shadow-[0_28px_70px_-20px_rgba(18,19,22,0.24)] transition-all duration-500 cursor-zoom-in text-left"
+              >
+                <div className="relative aspect-[721/1024] w-full overflow-hidden rounded-xs bg-white">
+                  <Image
+                    src="/images/seasonal/christmas-books-price.jpg"
+                    alt="Добірка ТОП-30 книжкових хітів з цінами – Торговий Дім Альфа і Омега"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 48vw"
+                    className="object-contain group-hover:scale-[1.015] transition-transform duration-700 ease-out"
+                  />
+                </div>
+                <span className="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/90 text-slate-800 border border-[#E8E2D7] shadow-md flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <ZoomIn className="w-4 h-4" />
+                </span>
+              </button>
+            </ScrollFadeIn>
+          </div>
+
+          {/* Нижня панель швидкого замовлення */}
+          <div className="mt-10 pt-8 border-t border-[#E8E2D7] flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div className="flex flex-wrap items-center gap-x-8 gap-y-2 text-xs sm:text-sm font-sans text-slate-700">
+              <span className="inline-flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-edelvin-blue" />
+                <span>Готове святкове пакування зі стрічкою</span>
+              </span>
+              <span className="inline-flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-edelvin-blue" />
+                <span>Вітальна листівка-комплімент у комплекті</span>
+              </span>
+              <span className="inline-flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-edelvin-blue" />
+                <span>Клікніть на прайс для збільшення</span>
+              </span>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => {
+                setFormData((prev) => ({
+                  ...prev,
+                  message:
+                    prev.message ||
+                    "Доброго дня! Хочу замовити книжковий подарунок із різдвяної добірки ТОП-30: ",
+                }));
+                document.getElementById("direct-contact")?.scrollIntoView({ behavior: "smooth" });
+              }}
+              className="inline-flex items-center gap-2.5 px-8 py-4 bg-[#101215] text-white hover:bg-edelvin-blue transition-colors duration-300 font-sans text-xs font-semibold uppercase tracking-[0.2em] rounded-xs shadow-sm cursor-pointer shrink-0"
+            >
+              <span>Обрати та замовити подарунок</span>
+              <ArrowRight className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Повноекранний перегляд постера по кліку */}
+      {zoomPoster && (
+        <div
+          onClick={() => setZoomPoster(null)}
+          className="fixed inset-0 z-[100] bg-[#101215]/90 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8 cursor-zoom-out"
+        >
+          <button
+            type="button"
+            onClick={() => setZoomPoster(null)}
+            aria-label="Закрити"
+            className="fixed top-5 right-5 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white border border-white/25 flex items-center justify-center transition-colors cursor-pointer z-10"
+          >
+            <X className="w-5 h-5" />
+          </button>
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative w-full max-w-[820px] max-h-[92vh] aspect-[721/1024] cursor-default"
+          >
+            <Image
+              src={zoomPoster.src}
+              alt={zoomPoster.alt}
+              fill
+              sizes="95vw"
+              className="object-contain rounded-xs shadow-2xl"
+            />
+          </div>
+        </div>
+      )}
 
       {/* АКТУАЛЬНА ПРОПОЗИЦІЯ: 2 АКЦЕНТНІ БЛОКИ + КАРУСЕЛІ НА ТЕПЛОМУ ПАПЕРОВОМУ ФОНІ */}
       <section className="py-16 sm:py-20 bg-[#FAF8F4] border-b border-[#E8E2D7]">
