@@ -253,6 +253,7 @@ export default function Header() {
   const navLinks = [
     { label: t.header.products, href: "/products" },
     { label: t.header.capabilities, href: "/capabilities" },
+    { label: t.header.shop, href: "/shop" },
     { label: t.header.about, href: "/about" },
   ];
 
@@ -364,7 +365,10 @@ export default function Header() {
                 </div>
 
                 {navLinks.map((link) => {
-                  const isActive = !isCatalogOpen && pathname === link.href;
+                  const isActive =
+                    !isCatalogOpen &&
+                    (pathname === link.href ||
+                      (link.href === "/shop" && pathname.startsWith("/shop")));
                   return (
                     <Link
                       key={link.href}
@@ -480,6 +484,13 @@ export default function Header() {
                 className="block font-serif text-2xl text-slate-950 hover:text-edelvin-blue transition-colors"
               >
                 {t.header.capabilities}
+              </Link>
+              <Link
+                href="/shop"
+                onClick={() => setMobileMenuOpen(false)}
+                className="block font-serif text-2xl text-slate-950 hover:text-edelvin-blue transition-colors"
+              >
+                {t.header.shop}
               </Link>
               <Link
                 href="/about"
