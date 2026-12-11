@@ -6,7 +6,6 @@ import Link from "next/link";
 import { submitLeadToTelegram } from "@/lib/telegram";
 import { ArrowRight, ArrowUpRight, Check, Phone, Mail } from "lucide-react";
 import ScrollRevealText from "@/components/ScrollRevealText";
-import FullWidthVideoSection from "@/components/FullWidthVideoSection";
 
 // Scroll fade-in animation container
 function ScrollFadeIn({
@@ -206,18 +205,16 @@ export default function CapabilitiesPage() {
         className="fixed top-0 left-0 h-[3px] bg-edelvin-blue z-50 pointer-events-none transition-all duration-150"
       />
 
-            {/* Hero Section with Ambient Factory Video */}
+            {/* Hero Section with Static Factory Backdrop */}
             <section className="relative pt-24 pb-20 md:pt-32 md:pb-28 border-b border-slate-200 overflow-hidden bg-[#101215] text-white">
-        {/* Subtle Ambient Video Background */}
+        {/* Lightweight Static Backdrop (replaces background video to save Vercel bandwidth) */}
         <div className="absolute inset-0 pointer-events-none opacity-30 mix-blend-screen filter contrast-125 brightness-90">
-          <video
-            src="/videos/hero-ambient.mp4"
-            poster="/videos/hero-ambient-poster.jpg"
-            autoPlay
-            loop
-            muted
-            playsInline
-            className="w-full h-full object-cover scale-105"
+          <Image
+            src="/videos/hero-ambient-poster.jpg"
+            alt="Виробництво ТОВ «Альфа і Омега»"
+            fill
+            priority
+            className="object-cover scale-105"
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-950/85 to-slate-950 pointer-events-none" />
@@ -475,15 +472,6 @@ export default function CapabilitiesPage() {
           </div>
         </section>
 
-        {/* ВІДЕО-РЕЗУЛЬТАТ: ПРЕМІАЛЬНІ БЛОКНОТИ ТА ТИСНЕННЯ ФОЛЬГОЮ */}
-        <FullWidthVideoSection
-          videoSrc="/videos/production/luxury-notebooks-planners.mp4"
-          posterSrc="/videos/production/posters/luxury-notebooks-planners-poster.jpg"
-          eyebrow="ПРЕМІАЛЬНА ПОЛІГРАФІЯ ТА ОЗДОБЛЕННЯ"
-          title="Оксамитові блокноти, щоденники та тиснення золотою фольгою"
-          description="Тактильні обкладинки з оксамиту й дизайнерських матеріалів, чітке гаряче тиснення фольгою та бездоганний друк внутрішніх блоків для брендів."
-        />
-
         {/* Розділ: Серійні лінійки SKU */}
         <section id="sku" className="py-20 lg:py-28 border-b border-slate-200 bg-white">
           <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
@@ -727,15 +715,6 @@ export default function CapabilitiesPage() {
 
           </div>
         </section>
-
-        {/* ВІДЕО-ПРОЦЕС 1: КНИЖКОВА ПРОДУКЦІЯ 7БЦ */}
-        <FullWidthVideoSection
-          videoSrc="/videos/production/hardcover-bookbinding-7bc.mp4"
-          posterSrc="/videos/production/posters/hardcover-bookbinding-7bc-poster.jpg"
-          eyebrow="КНИГИ ТА ТВЕРДА ПАЛІТУРКА 7БЦ"
-          title="Книги, щоденники та каталоги з прошивкою ниткою"
-          description="Виготовлення книжкових блоків із ниткошвейним скріпленням і міцною твердою палітуркою 7БЦ. Зручне розкриття на 180° та висока зносостійкість при щоденному використанні."
-        />
 
         {/* Розділ: Косметика, масла та непродовольчі товари */}
         <section id="nonfood" className="py-20 lg:py-28 border-b border-slate-200 bg-white">
@@ -983,15 +962,6 @@ export default function CapabilitiesPage() {
 
         </div>
       </section>
-
-        {/* ВІДЕО-ПРОЦЕС 2: ПОДАРУНКОВЕ ПАКУВАННЯ ТА КАШИРОВАНІ БОКСИ */}
-        <FullWidthVideoSection
-          videoSrc="/videos/production/rigid-boxes-packaging.mp4"
-          posterSrc="/videos/production/posters/rigid-boxes-packaging-poster.jpg"
-          eyebrow="ПАКУВАННЯ ТА ПОДАРУНКОВІ БОКСИ"
-          title="Жорсткі кашировані коробки та комплектація тиражів"
-          description="Виготовлення брендованих коробок, подарункових наборів і захисне пакування готових партій для безпечної доставки по Вінниці та всій Україні."
-        />
 
             {/* 6. ISO ТА ЧОМУ ЦЕ ПРАЦЮЄ ДЛЯ B2B                             */}
             <section className="py-20 lg:py-28 border-b border-slate-200 bg-white">
