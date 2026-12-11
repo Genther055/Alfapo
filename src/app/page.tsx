@@ -133,16 +133,14 @@ export default function HomePage() {
 
             {/* Hero Section with Ambient Factory Video */}
             <section className="relative pt-24 pb-24 md:pt-36 md:pb-36 border-b border-[#E8E2D7] overflow-hidden bg-[#101215] text-white">
-        {/* Subtle Ambient Video Background */}
+        {/* Lightweight Static Backdrop */}
         <div className="absolute inset-0 pointer-events-none opacity-30 mix-blend-screen filter contrast-115 brightness-90">
-          <video
-            src="/videos/plant-hero.mp4"
-            poster="/videos/plant-hero-poster.jpg"
-            autoPlay
-            loop
-            muted
-            playsInline
-            className="w-full h-full object-cover scale-105"
+          <Image
+            src="/videos/plant-hero-poster.jpg"
+            alt="Виробництво ТОВ «Альфа і Омега»"
+            fill
+            priority
+            className="object-cover scale-105"
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-[#101215]/75 via-[#101215]/80 to-[#101215] pointer-events-none" />

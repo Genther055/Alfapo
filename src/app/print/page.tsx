@@ -347,14 +347,12 @@ export default function PrintPage() {
             {/* 1. HERO SECTION WITH AMBIENT VIDEO                           */}
             <section className="relative pt-20 pb-20 md:pt-28 md:pb-28 border-b border-slate-200 overflow-hidden bg-[#101215] text-white">
         <div className="absolute inset-0 pointer-events-none opacity-25 mix-blend-screen filter contrast-125 brightness-95">
-          <video
-            src="/videos/production/luxury-notebooks-planners.mp4"
-            poster="/videos/production/posters/luxury-notebooks-planners-poster.jpg"
-            autoPlay
-            loop
-            muted
-            playsInline
-            className="w-full h-full object-cover scale-105"
+          <Image
+            src="/videos/production/posters/luxury-notebooks-planners-poster.jpg"
+            alt="Поліграфічний парк «Альфа і Омега»"
+            fill
+            priority
+            className="object-cover scale-105"
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-slate-950/85 to-slate-950 pointer-events-none" />

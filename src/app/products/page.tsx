@@ -831,16 +831,14 @@ export default function ProductsPage() {
     <div className="bg-white min-h-screen text-slate-900 selection:bg-edelvin-blue selection:text-white relative">
       {/* 1. HERO СЕКЦІЯ: ЕЛЕГАНТНИЙ ФОРМАТ БЕЗ КАЛЬКУЛЯТОРНИХ ПАНЕЛЕЙ */}
       <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 bg-[#101215] text-white border-b border-slate-200 overflow-hidden">
-        {/* Subtle Ambient Video Background */}
+        {/* Lightweight Static Backdrop */}
         <div className="absolute inset-0 pointer-events-none opacity-20 mix-blend-screen filter contrast-125 brightness-95">
-          <video
-            src="/videos/plant-hero.mp4"
-            poster="/videos/plant-hero-poster.jpg"
-            autoPlay
-            loop
-            muted
-            playsInline
-            className="w-full h-full object-cover"
+          <Image
+            src="/videos/plant-hero-poster.jpg"
+            alt="Поліграфічна продукція «Альфа і Омега»"
+            fill
+            priority
+            className="object-cover"
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-950/90 to-slate-950 pointer-events-none" />

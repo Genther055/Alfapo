@@ -285,14 +285,12 @@ export default function AboutPage() {
             {/* Hero Section with Ambient Video */}
             <section className="relative pt-20 pb-20 md:pt-28 md:pb-28 border-b border-slate-200 overflow-hidden bg-[#101215] text-white">
         <div className="absolute inset-0 pointer-events-none opacity-25 mix-blend-screen filter contrast-125 brightness-95">
-          <video
-            src="/videos/plant-hero.mp4"
-            poster="/videos/plant-hero-poster.jpg"
-            autoPlay
-            loop
-            muted
-            playsInline
-            className="w-full h-full object-cover scale-105"
+          <Image
+            src="/videos/plant-hero-poster.jpg"
+            alt="Виробничий комплекс «Альфа і Омега»"
+            fill
+            priority
+            className="object-cover scale-105"
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-slate-950/85 to-slate-950 pointer-events-none" />
