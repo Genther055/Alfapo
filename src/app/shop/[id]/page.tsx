@@ -55,9 +55,9 @@ export default async function ShopBookDetailPage({
       {/* Детальна картка книги */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="bg-white border border-[#E8E2D7] p-6 sm:p-10 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
-          {/* Ліва колонка – фото книги */}
+          {/* Ліва колонка – фото книги без зайвих плашок поверх обкладинки */}
           <div className="lg:col-span-5">
-            <div className="relative aspect-[3/4] w-full bg-[#FAF8F4] border border-[#E8E2D7] overflow-hidden">
+            <div className="relative aspect-[3/4] w-full rounded-xl bg-[#FAF8F4] border border-[#EFECE6] overflow-hidden">
               <Image
                 src={book.image}
                 alt={`${book.title} – ${book.author}`}
@@ -66,11 +66,6 @@ export default async function ShopBookDetailPage({
                 priority
                 className="object-cover"
               />
-              {book.badge && (
-                <span className="absolute top-4 left-4 px-3 py-1 bg-white/95 backdrop-blur-xs border border-[#E8E2D7] text-[#101215] font-sans text-[10px] font-semibold uppercase tracking-[0.16em]">
-                  {book.badge}
-                </span>
-              )}
             </div>
           </div>
 
