@@ -879,30 +879,27 @@ export default function ProductsPage() {
         </div>
       </section>
 
-      {/* 2. ЗРУЧНА ПАНЕЛЬ НАВІГАЦІЇ ПО КОЛЕКЦІЯХ (ЗАКРІПЛЕНА ЗВЕРХУ, НІЧОГО НЕ ПЕРЕКРИВАЄ) */}
-      <div className="sticky top-0 z-30 border-b border-slate-200 bg-slate-50/95 backdrop-blur-md py-3.5 shadow-xs">
+      {/* 2. ЗРУЧНА ПАНЕЛЬ НАВІГАЦІЇ ПО КОЛЕКЦІЯХ */}
+      <div className="sticky top-0 z-30 border-b border-[#E8E2D7] bg-white/95 backdrop-blur-md py-3.5">
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <button
               type="button"
               onClick={() => setIsDrawerOpen(true)}
-              className="inline-flex items-center gap-2.5 px-5 py-2.5 bg-[#101215] text-white hover:bg-edelvin-blue rounded-xs text-xs font-sans font-bold uppercase tracking-wider transition-all cursor-pointer shadow-xs group"
+              className="inline-flex items-center gap-2.5 px-5 py-2.5 bg-[#FAF8F4] text-[#101215] border border-[#E8E2D7] hover:border-[#9F7E42] hover:text-[#9F7E42] rounded-full text-xs font-sans font-semibold uppercase tracking-[0.16em] transition-all cursor-pointer group"
             >
-              <Menu className="w-4 h-4 text-gold-300 group-hover:rotate-90 transition-transform duration-300" />
-              <span>Каталог колекцій (9 напрямів)</span>
+              <Menu className="w-4 h-4 text-[#9F7E42] group-hover:rotate-90 transition-transform duration-300" />
+              <span>9 напрямів</span>
             </button>
-            <span className="text-xs font-sans text-slate-500 hidden md:inline">
-              Швидкий перехід до будь-якого виду поліграфії та пакування
-            </span>
           </div>
 
-          <div className="flex items-center gap-3 text-xs font-sans">
-            <span className="text-slate-500 hidden sm:inline">Консультація менеджера:</span>
+          <div className="flex items-center gap-2.5 text-xs font-sans">
+            <span className="text-slate-500 hidden sm:inline">Консультація</span>
             <a
               href="tel:+380689860016"
-              className="font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-1.5"
+              className="font-semibold text-[#101215] hover:text-[#9F7E42] transition-colors flex items-center gap-1.5"
             >
-              <Phone className="w-3.5 h-3.5 text-edelvin-blue" />
+              <Phone className="w-3.5 h-3.5 text-[#9F7E42]" />
               <span>+380 (68) 986-00-16</span>
             </a>
           </div>
