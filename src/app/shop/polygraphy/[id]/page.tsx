@@ -59,16 +59,16 @@ export default async function PolygraphyDetailPage({
       {/* Детальна картка виробу */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="bg-white border border-[#EFECE6] rounded-2xl p-6 sm:p-10 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
-          {/* Ліва колонка – чисте фото без обрізання */}
+          {/* Ліва колонка – чисте вертикальне фото 3:4 */}
           <div className="lg:col-span-5">
-            <div className="relative aspect-[4/5] w-full rounded-xl bg-[#F8F6F1] border border-[#EFECE6] overflow-hidden">
+            <div className="relative aspect-[3/4] w-full rounded-xl bg-[#F8F6F1] border border-[#EFECE6] overflow-hidden">
               <Image
                 src={item.image}
                 alt={item.title}
                 fill
                 sizes="(max-width: 1024px) 100vw, 540px"
                 priority
-                className="object-contain p-5"
+                className="object-cover"
               />
             </div>
           </div>
@@ -183,13 +183,13 @@ export default async function PolygraphyDetailPage({
                 href={`/shop/polygraphy/${rel.id}`}
                 className="group bg-white rounded-2xl border border-[#EFECE6] hover:border-[#D4C3A1] transition-all p-3.5 flex flex-col"
               >
-                <div className="relative aspect-[4/5] w-full rounded-xl bg-[#F8F6F1] overflow-hidden mb-3.5">
+                <div className="relative aspect-[3/4] w-full rounded-xl bg-[#F8F6F1] overflow-hidden mb-3.5">
                   <Image
                     src={rel.image}
                     alt={rel.title}
                     fill
                     sizes="(max-width: 768px) 50vw, 280px"
-                    className="object-contain p-3 group-hover:scale-[1.03] transition-transform duration-500 ease-out"
+                    className="object-cover group-hover:scale-[1.03] transition-transform duration-500 ease-out"
                   />
                 </div>
                 <span className="font-sans text-[11px] text-[#9F7E42]">
