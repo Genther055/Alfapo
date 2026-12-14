@@ -159,6 +159,7 @@ export default function Header() {
   const [activeClusterId, setActiveClusterId] = useState<string>("promo");
   const [catalogViewMode, setCatalogViewMode] = useState<"lookbook" | "grid">("lookbook");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [shopDropdownOpen, setShopDropdownOpen] = useState(false);
   const [showTopBar, setShowTopBar] = useState(true);
   const [isVisible, setIsVisible] = useState(true);
 
@@ -235,6 +236,7 @@ export default function Header() {
   useEffect(() => {
     setIsCatalogOpen(false);
     setMobileMenuOpen(false);
+    setShopDropdownOpen(false);
     setIsRegionModalOpen(false);
     setIsVisible(true);
   }, [pathname, setIsCatalogOpen, setIsRegionModalOpen]);
@@ -369,6 +371,80 @@ export default function Header() {
                     !isCatalogOpen &&
                     (pathname === link.href ||
                       (link.href === "/shop" && pathname.startsWith("/shop")));
+
+                  if (link.href === "/shop") {
+                    return (
+                      <div
+                        key={link.href}
+                        className="relative"
+                        onMouseEnter={() => setShopDropdownOpen(true)}
+                        onMouseLeave={() => setShopDropdownOpen(false)}
+                      >
+                        <button
+                          type="button"
+                          onClick={() => setShopDropdownOpen((v) => !v)}
+                          aria-expanded={shopDropdownOpen}
+                          className={`inline-flex items-center gap-1 font-serif text-lg lg:text-xl xl:text-2xl font-normal transition-colors py-1 cursor-pointer select-none ${
+                            isActive || shopDropdownOpen
+                              ? "text-edelvin-blue font-medium"
+                              : "text-slate-950 hover:text-edelvin-blue"
+                          }`}
+                        >
+                          <span>{link.label}</span>
+                          <ChevronDown
+                            className={`w-4 h-4 transition-transform duration-300 ease-out ${
+                              shopDropdownOpen
+                                ? "rotate-180 text-edelvin-blue"
+                                : "text-slate-500"
+                            }`}
+                          />
+                        </button>
+
+                        {shopDropdownOpen && (
+                          <div className="absolute left-0 top-full pt-2 w-72 z-50">
+                            <div className="bg-white border border-[#E8E2D7] rounded-xl shadow-[0_20px_50px_-15px_rgba(16,18,21,0.16)] p-2 space-y-1">
+                              <Link
+                                href="/shop/polygraphy"
+                                onClick={() => setShopDropdownOpen(false)}
+                                className={`block px-4 py-3 rounded-lg transition-colors ${
+                                  pathname.startsWith("/shop/polygraphy")
+                                    ? "bg-[#FAF8F4] text-[#9F7E42]"
+                                    : "hover:bg-[#FAF8F4] text-[#141619]"
+                                }`}
+                              >
+                                <span className="font-serif text-xl block leading-tight">
+                                  Поліграфія
+                                </span>
+                                <span className="font-sans text-xs text-slate-500 block mt-0.5">
+                                  Журнали, книги обліку, бланки та дипломи
+                                </span>
+                              </Link>
+
+                              <Link
+                                href="/shop"
+                                onClick={() => setShopDropdownOpen(false)}
+                                className={`block px-4 py-3 rounded-lg transition-colors ${
+                                  pathname === "/shop" ||
+                                  (pathname.startsWith("/shop/") &&
+                                    !pathname.startsWith("/shop/polygraphy"))
+                                    ? "bg-[#FAF8F4] text-[#9F7E42]"
+                                    : "hover:bg-[#FAF8F4] text-[#141619]"
+                                }`}
+                              >
+                                <span className="font-serif text-xl block leading-tight">
+                                  Книги
+                                </span>
+                                <span className="font-sans text-xs text-slate-500 block mt-0.5">
+                                  Дара Корній та бестселери
+                                </span>
+                              </Link>
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  }
+
                   return (
                     <Link
                       key={link.href}
@@ -485,13 +561,27 @@ export default function Header() {
               >
                 {t.header.capabilities}
               </Link>
-              <Link
-                href="/shop"
-                onClick={() => setMobileMenuOpen(false)}
-                className="block font-serif text-2xl text-slate-950 hover:text-edelvin-blue transition-colors"
-              >
-                {t.header.shop}
-              </Link>
+              <div className="space-y-2">
+                <span className="block font-serif text-2xl text-slate-950">
+                  {t.header.shop}
+                </span>
+                <div className="pl-4 border-l border-[#E8E2D7] space-y-2">
+                  <Link
+                    href="/shop/polygraphy"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block font-sans text-base text-slate-700 hover:text-[#9F7E42] transition-colors"
+                  >
+                    1. Поліграфія
+                  </Link>
+                  <Link
+                    href="/shop"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block font-sans text-base text-slate-700 hover:text-[#9F7E42] transition-colors"
+                  >
+                    2. Книги
+                  </Link>
+                </div>
+              </div>
               <Link
                 href="/about"
                 onClick={() => setMobileMenuOpen(false)}
