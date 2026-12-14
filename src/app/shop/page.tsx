@@ -164,7 +164,7 @@ export default function ShopPage() {
               <div className="pt-2 flex flex-wrap items-center gap-3">
                 <a
                   href="#dara-kornii"
-                  onClick={() => setActiveTab("all")}
+                  onClick={() => setActiveTab("kornii")}
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#141619] hover:bg-[#9F7E42] text-white font-sans text-xs font-medium tracking-[0.14em] uppercase transition-colors"
                 >
                   <span>Полиця Дари Корній</span>
@@ -172,7 +172,7 @@ export default function ShopPage() {
                 </a>
                 <a
                   href="#bestsellers"
-                  onClick={() => setActiveTab("all")}
+                  onClick={() => setActiveTab("bestsellers")}
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white hover:border-[#9F7E42] text-[#141619] hover:text-[#9F7E42] border border-[#E2D9C8] font-sans text-xs font-medium tracking-[0.14em] uppercase transition-colors"
                 >
                   <span>Бестселери</span>
@@ -180,28 +180,41 @@ export default function ShopPage() {
               </div>
             </div>
 
-            {/* Права колонка: жива вітрина з 3 реальних книг */}
+            {/* Права колонка: на вкладці «Дара Корній» показуємо повну полицю її книг, на інших – 3 книги */}
             <div className="lg:col-span-5 hidden sm:block">
-              <div className="grid grid-cols-3 gap-3.5 items-end">
-                {featuredTrio.map((item, idx) => (
-                  <Link
-                    key={item.id}
-                    href={`/shop/${item.id}`}
-                    className={`group relative aspect-[3/4] rounded-xl overflow-hidden border border-[#E8E2D7] bg-white shadow-[0_18px_40px_-18px_rgba(16,18,21,0.18)] hover:shadow-[0_24px_50px_-16px_rgba(159,126,66,0.28)] hover:-translate-y-2 transition-all duration-500 ${
-                      idx === 1 ? "-translate-y-4" : ""
-                    }`}
-                  >
-                    <Image
-                      src={item.image}
-                      alt={item.alt}
-                      fill
-                      sizes="220px"
-                      priority
-                      className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                    />
-                  </Link>
-                ))}
-              </div>
+              {activeTab === "kornii" ? (
+                <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-[#E8E2D7] bg-white shadow-[0_22px_50px_-20px_rgba(16,18,21,0.18)]">
+                  <Image
+                    src="/images/shop/books/kornii-shelf-banner.webp"
+                    alt="Повна книжкова полиця Дари Корній у магазині Альфа і Омега"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 600px"
+                    priority
+                    className="object-cover object-center"
+                  />
+                </div>
+              ) : (
+                <div className="grid grid-cols-3 gap-3.5 items-end">
+                  {featuredTrio.map((item, idx) => (
+                    <Link
+                      key={item.id}
+                      href={`/shop/${item.id}`}
+                      className={`group relative aspect-[3/4] rounded-xl overflow-hidden border border-[#E8E2D7] bg-white shadow-[0_18px_40px_-18px_rgba(16,18,21,0.18)] hover:shadow-[0_24px_50px_-16px_rgba(159,126,66,0.28)] hover:-translate-y-2 transition-all duration-500 ${
+                        idx === 1 ? "-translate-y-4" : ""
+                      }`}
+                    >
+                      <Image
+                        src={item.image}
+                        alt={item.alt}
+                        fill
+                        sizes="220px"
+                        priority
+                        className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                      />
+                    </Link>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
 
@@ -294,21 +307,6 @@ export default function ShopPage() {
                   <span>Доступні примірники з автографом</span>
                 </span>
               </div>
-
-              {/* Жива книжкова полиця Дари Корній перед каталогом */}
-              {!q && (
-                <div className="mb-8 sm:mb-10 overflow-hidden rounded-2xl border border-[#EFECE6] bg-[#FAF8F4]">
-                  <div className="relative aspect-[16/9] sm:aspect-[21/10] w-full">
-                    <Image
-                      src="/images/shop/books/kornii-shelf-banner.webp"
-                      alt="Повна книжкова полиця Дари Корній у магазині Альфа і Омега"
-                      fill
-                      sizes="(max-width: 1440px) 100vw, 1440px"
-                      className="object-cover object-center"
-                    />
-                  </div>
-                </div>
-              )}
 
               <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
                 {filteredKornii.map((book) => (
