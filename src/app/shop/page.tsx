@@ -19,22 +19,15 @@ function BookCard({ book }: { book: BookItem }) {
       href={`/shop/${book.id}`}
       className="group flex flex-col bg-white rounded-2xl p-3 sm:p-4 border border-[#EFECE6] hover:border-[#D4C3A1] hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-20px_rgba(16,18,21,0.14)] transition-all duration-500 ease-out cursor-pointer"
     >
-      {/* Чиста книжкова обкладинка без плашок, із м'яким інтерактивним акцентом при наведенні */}
-      <div className="relative aspect-[3/4] w-full rounded-xl bg-[#F6F2EA] overflow-hidden mb-4">
+      {/* Чиста книжкова обкладинка без плашок і спливаючих кнопок */}
+      <div className="relative aspect-[3/4] w-full rounded-xl bg-white overflow-hidden mb-4">
         <Image
           src={book.image}
           alt={`${book.title} – ${book.author}`}
           fill
           sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 290px"
-          className="object-cover group-hover:scale-[1.04] transition-transform duration-700 ease-out"
+          className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#101215]/25 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
-        <div className="absolute inset-x-3 bottom-3 translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 pointer-events-none">
-          <div className="bg-white/95 backdrop-blur-sm text-[#141619] rounded-lg px-3.5 py-2 flex items-center justify-between text-xs font-sans font-medium shadow-sm">
-            <span>Переглянути книгу</span>
-            <ArrowRight className="w-3.5 h-3.5 text-[#9F7E42]" />
-          </div>
-        </div>
       </div>
 
       {/* Вишукана книгарнева типографіка */}
