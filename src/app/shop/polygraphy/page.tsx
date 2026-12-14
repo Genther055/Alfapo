@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Search, X, BookOpen, ShieldCheck, Building2, Truck } from "lucide-react";
+import { ArrowRight, Search, X, BookOpen, ShieldCheck, Building2, Truck, ChevronDown, Check } from "lucide-react";
 import {
   POLYGRAPHY_CATEGORIES,
   POLYGRAPHY_SHOP_ITEMS,
@@ -64,6 +64,12 @@ function PolygraphyCard({ item }: { item: PolygraphyItem }) {
 export default function PolygraphyShopPage() {
   const [activeTab, setActiveTab] = useState<TabKey>("all");
   const [searchQuery, setSearchQuery] = useState("");
+  const [mobileCatOpen, setMobileCatOpen] = useState(false);
+
+  const activeCategoryLabel =
+    activeTab === "all"
+      ? "Усі позиції"
+      : POLYGRAPHY_CATEGORIES.find((c) => c.key === activeTab)?.label || "Усі позиції";
 
   const q = searchQuery.trim().toLowerCase();
 
@@ -126,7 +132,7 @@ export default function PolygraphyShopPage() {
   return (
     <div className="bg-white min-h-screen text-[#141619] selection:bg-[#9F7E42] selection:text-white">
       {/* Тепла світла вітрина магазину поліграфії */}
-      <section className="relative pt-28 pb-12 sm:pt-36 sm:pb-16 bg-gradient-to-b from-[#FAF8F4] via-[#FAF8F4] to-white border-b border-[#EFECE6] overflow-hidden">
+      <section className="relative pt-24 pb-8 sm:pt-36 sm:pb-16 bg-gradient-to-b from-[#FAF8F4] via-[#FAF8F4] to-white border-b border-[#EFECE6] overflow-x-clip">
         <div
           className="pointer-events-none absolute -top-24 right-0 w-[520px] h-[520px] rounded-full opacity-40 blur-3xl"
           style={{
@@ -228,7 +234,87 @@ export default function PolygraphyShopPage() {
               </span>
             </div>
 
-            <div className="flex flex-wrap items-center gap-2">
+            {/* Мобільна версія: компактне випадаюче меню категорій (не займає весь екран) */}
+            <div className="relative md:hidden">
+              <button
+                type="button"
+                onClick={() => setMobileCatOpen((v) => !v)}
+                aria-expanded={mobileCatOpen}
+                className="w-full px-4 py-3 rounded-xl bg-white border border-[#E8E2D7] hover:border-[#9F7E42] flex items-center justify-between gap-3 text-left transition-colors cursor-pointer"
+              >
+                <div className="min-w-0">
+                  <span className="font-sans text-[10px] uppercase tracking-[0.16em] text-[#9F7E42] font-semibold block">
+                    Категорія
+                  </span>
+                  <span className="font-sans text-sm font-medium text-[#141619] truncate block">
+                    {activeCategoryLabel}{" "}
+                    <span className="text-slate-400 font-normal">
+                      ({categoryCounts[activeTab]})
+                    </span>
+                  </span>
+                </div>
+                <ChevronDown
+                  className={`w-4 h-4 text-[#9F7E42] shrink-0 transition-transform duration-300 ${
+                    mobileCatOpen ? "rotate-180" : ""
+                  }`}
+                />
+              </button>
+
+              {mobileCatOpen && (
+                <div className="mt-2 bg-white border border-[#E8E2D7] rounded-2xl shadow-[0_20px_50px_-15px_rgba(16,18,21,0.16)] p-1.5 space-y-0.5 relative z-30">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setActiveTab("all");
+                      setMobileCatOpen(false);
+                    }}
+                    className={`w-full px-3.5 py-2.5 rounded-xl font-sans text-sm flex items-center justify-between gap-2 transition-colors cursor-pointer ${
+                      activeTab === "all"
+                        ? "bg-[#FAF8F4] text-[#9F7E42] font-medium"
+                        : "text-[#141619] hover:bg-[#FAF8F4]"
+                    }`}
+                  >
+                    <span>Усі позиції</span>
+                    <span className="inline-flex items-center gap-1.5 text-xs text-slate-400">
+                      <span>{categoryCounts.all}</span>
+                      {activeTab === "all" && (
+                        <Check className="w-3.5 h-3.5 text-[#9F7E42]" />
+                      )}
+                    </span>
+                  </button>
+
+                  {POLYGRAPHY_CATEGORIES.map((cat) => {
+                    const isActive = activeTab === cat.key;
+                    return (
+                      <button
+                        key={cat.key}
+                        type="button"
+                        onClick={() => {
+                          setActiveTab(cat.key);
+                          setMobileCatOpen(false);
+                        }}
+                        className={`w-full px-3.5 py-2.5 rounded-xl font-sans text-sm flex items-center justify-between gap-2 text-left transition-colors cursor-pointer ${
+                          isActive
+                            ? "bg-[#FAF8F4] text-[#9F7E42] font-medium"
+                            : "text-[#141619] hover:bg-[#FAF8F4]"
+                        }`}
+                      >
+                        <span className="truncate">{cat.label}</span>
+                        <span className="inline-flex items-center gap-1.5 text-xs text-slate-400 shrink-0">
+                          <span>{categoryCounts[cat.key]}</span>
+                          {isActive && (
+                            <Check className="w-3.5 h-3.5 text-[#9F7E42]" />
+                          )}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+
+            {/* Десктопна версія: зручні вкладки-пігулки */}
+            <div className="hidden md:flex flex-wrap items-center gap-2">
               <button
                 type="button"
                 onClick={() => setActiveTab("all")}
