@@ -295,6 +295,21 @@ export default function ShopPage() {
                 </span>
               </div>
 
+              {/* Жива книжкова полиця Дари Корній перед каталогом */}
+              {!q && (
+                <div className="mb-8 sm:mb-10 overflow-hidden rounded-2xl border border-[#EFECE6] bg-[#FAF8F4]">
+                  <div className="relative aspect-[16/9] sm:aspect-[21/10] w-full">
+                    <Image
+                      src="/images/shop/books/kornii-shelf-banner.webp"
+                      alt="Повна книжкова полиця Дари Корній у магазині Альфа і Омега"
+                      fill
+                      sizes="(max-width: 1440px) 100vw, 1440px"
+                      className="object-cover object-center"
+                    />
+                  </div>
+                </div>
+              )}
+
               <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
                 {filteredKornii.map((book) => (
                   <BookCard key={book.id} book={book} />
