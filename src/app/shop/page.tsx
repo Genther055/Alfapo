@@ -46,9 +46,16 @@ function BookCard({ book }: { book: BookItem }) {
 
         <div className="mt-4 pt-3 border-t border-[#F4F0E8] flex items-center justify-between gap-2">
           {book.price !== null ? (
-            <span className="font-sans text-base font-semibold text-[#141619]">
-              {book.price.toLocaleString("uk-UA")} ₴
-            </span>
+            <div className="font-sans text-[#141619] flex items-baseline gap-1">
+              <span className="text-base font-semibold">
+                {book.price.toLocaleString("uk-UA")} ₴
+              </span>
+              {book.unit !== "шт" && (
+                <span className="text-[11px] text-slate-400">
+                  / {book.unit}
+                </span>
+              )}
+            </div>
           ) : (
             <span className="font-sans text-xs text-slate-500">
               Ціна за запитом
