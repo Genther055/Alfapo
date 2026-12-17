@@ -63,7 +63,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       "Високоточний повноколірний друк ділових матеріалів, презентацій та комерційної документації на промислових машинах Konica Minolta. Чіткість найдрібніших шрифтів, насичені відтінки та видача готових накладів від 24 годин.",
     bannerImage: "/images/products/stationery-mockup.jpg",
     videoSrc: "/videos/production/luxury-notebooks-planners.mp4",
-    posterSrc: "/videos/production/posters/luxury-notebooks-planners-poster.jpg",
+    posterSrc: "/images/catalog/promo-business-cards.jpg",
     badge: "Терміново від 24 год",
     processName: "Друк Konica Minolta AccurioPress",
     products: [
@@ -152,7 +152,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       "Фірмові папки для документів, презентаційні каталоги продукції, корпоративні блокноти та настільні планінги. Створюємо набори для виставок, семінарів та партнерів.",
     bannerImage: "/images/branding/alfa-omega-showcase.jpg",
     videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
-    posterSrc: "/videos/production/posters/hardcover-bookbinding-7bc-poster.jpg",
+    posterSrc: "/images/catalog/pub-catalogs.jpg",
     badge: "Іміджевий стандарт",
     processName: "Офсетний комплекс Dominant: листова подача",
     products: [
@@ -240,7 +240,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       "Офіційні бланки суворої звітності, багатошарові самокопіювальні комплекти для логістики й складів, квитанції з захисною нумерацією та книги реєстрації наказів у відповідності до державних стандартів діловодства.",
     bannerImage: "/images/cases/luxury-hospitality.jpg",
     videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
-    posterSrc: "/videos/production/posters/hardcover-bookbinding-7bc-poster.jpg",
+    posterSrc: "/images/catalog/corp-official-books.jpg",
     badge: "Звітність за ДСТУ",
     processName: "Ниткошвейне скріплення журналів та папок",
     products: [
@@ -338,7 +338,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       "Власна автоматична лінія виготовлення твердої палітурки 7БЦ. Випускаємо художні книги, ювілейні монографії, дипломні роботи, корпоративні хроніки та дорогі каталоги з золотим тисненням фольгою Kurz і шовковими стрічками-закладками (лясе).",
     bannerImage: "/images/products/hardcover-books-mockup.jpg",
     videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
-    posterSrc: "/videos/production/posters/hardcover-bookbinding-7bc-poster.jpg",
+    posterSrc: "/images/catalog/pub-hardcover-books.jpg",
     badge: "Гарантія 10+ років",
     processName: "Автоматична лінія твердої палітурки 7БЦ",
     products: [
@@ -426,7 +426,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       "Особливий напрямок мануфактури: випуск делікатних видань для психологів, коучів, центрів ментального здоров'я та корпоративного well-being. Приємні на дотик папери, надихаюча естетика, колоди карт у жорстких подарункових футлярах.",
     bannerImage: "/images/products/wellness-cards-mockup.jpg",
     videoSrc: "/videos/production/luxury-notebooks-planners.mp4",
-    posterSrc: "/videos/production/posters/luxury-notebooks-planners-poster.jpg",
+    posterSrc: "/images/products/alfa-omega-mac-cards.jpg",
     badge: "Well-being напрямок",
     processName: "Повноколірний друк воркбуків та щоденників",
     products: [
@@ -526,7 +526,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       "Квартальні календарі з курсором для бухгалтерів та офісів, елегантні настільні перекидні будиночки, настінні художні календарі великих форматів А3/А2 та кишенькові ламіновані візитки-календарі.",
     bannerImage: "/images/calendars/calendar-9-flip.jpg",
     videoSrc: "/videos/production/luxury-notebooks-planners.mp4",
-    posterSrc: "/videos/production/posters/luxury-notebooks-planners-poster.jpg",
+    posterSrc: "/images/calendars/calendar-1.jpg",
     badge: "365 днів реклами",
     processName: "Палітурка та тиснення оксамитових планінгів",
     products: [
@@ -601,7 +601,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       "Повний цикл виготовлення самоклейної маркувальної продукції: рулонна етикетка для автоматичних ліній розливу, стікерпаки з надсічкою Kiss-Cut, коробки зі щільного мікрогофрокартону та брендовані крафтові пакети з золотим тисненням.",
     bannerImage: "/images/capabilities/polypropylene-roll-labels.jpg",
     videoSrc: "/videos/production/rigid-boxes-packaging.mp4",
-    posterSrc: "/videos/production/posters/rigid-boxes-packaging-poster.jpg",
+    posterSrc: "/images/catalog/labels-roll-labels.jpg",
     badge: "Власна лінія Konica Minolta",
     processName: "Контурна висічка етикетки Scorpio Vorey",
     products: [
@@ -689,7 +689,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       "Фінішне оздоблення, що перетворює звичайний відбиток на витвір поліграфічного мистецтва. Прецизійне гаряче тиснення золотою фольгою преміум-серій Kurz, об'ємні 3D-лаки, фігурна висічка штанцформами та бігування без заламування фарби.",
     bannerImage: "/images/branding/spirits-gold-foil.png",
     videoSrc: "/videos/production/rigid-boxes-packaging.mp4",
-    posterSrc: "/videos/production/posters/rigid-boxes-packaging-poster.jpg",
+    posterSrc: "/images/cart-editorial.jpg",
     badge: "Німецька фольга Kurz",
     processName: "Гаряче тиснення золотою фольгою Kurz",
     products: [
@@ -752,7 +752,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       "Практичні та довговічні сувеніри з вашою фірмовою символікою. Комплектуємо подарункові набори разом із щоденниками та діловою поліграфією для партнерів, виставок та співробітників.",
     bannerImage: "/images/capabilities/mockup-delivery-box.jpg",
     videoSrc: "/videos/production/rigid-boxes-packaging.mp4",
-    posterSrc: "/videos/production/posters/rigid-boxes-packaging-poster.jpg",
+    posterSrc: "/images/catalog/spec-souvenirs.jpg",
     badge: "Брендований мерч",
     processName: "Каширування та збирання преміум-коробок",
     products: [
@@ -1134,7 +1134,7 @@ export default function ProductsPage() {
       {/* 4. ВІДЕО-БЛОК ВИРОБНИЦТВА (ТЕМНО-СИНІЙ АКЦЕНТ) */}
       <FullWidthVideoSection
         videoSrc="/videos/production/rigid-boxes-packaging.mp4"
-        posterSrc="/videos/production/posters/rigid-boxes-packaging-poster.jpg"
+        posterSrc="/images/products/alfa-omega-rigid-box.jpg"
         title="Промислове виробництво та обробка у Вінниці"
         description="Комплекс промислового обладнання для цифрового й офсетного друку, фінішні плотери, ниткошвейні комплекси та потужна гільйотинна порізка."
       />
