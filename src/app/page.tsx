@@ -9,6 +9,7 @@ import {
   WELLBEING_MENTAL_ITEMS,
   HOME_CAROUSEL_ITEMS,
 } from "@/data/catalog";
+import { BESTSELLERS_BOOKS_ITEMS } from "@/data/shopData";
 import { useLanguage } from "@/context/LanguageContext";
 import ScrollRevealText from "@/components/ScrollRevealText";
 import ProductCarousel from "@/components/ProductCarousel";
@@ -213,64 +214,19 @@ export default function HomePage() {
             </div>
           </ScrollFadeIn>
 
-          {/* 2 великі постери поруч у повну пропорцію без обрізання + збільшення по кліку */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-10 items-start">
-            <ScrollFadeIn delay={0}>
-              <button
-                type="button"
-                onClick={() =>
-                  setZoomPoster({
-                    src: "/images/seasonal/christmas-books-offer.jpg",
-                    alt: "Ексклюзивні книжкові подарунки до Різдва та Нового року від ТД Альфа і Омега",
-                  })
-                }
-                className="group relative block w-full bg-[#FAF8F4] p-2.5 sm:p-3.5 border border-[#E8E2D7] hover:border-[#9F7E42] rounded-xs shadow-[0_24px_60px_-22px_rgba(18,19,22,0.16)] hover:shadow-[0_28px_70px_-20px_rgba(18,19,22,0.24)] transition-all duration-500 cursor-zoom-in text-left"
-              >
-                <div className="relative aspect-[721/1024] w-full overflow-hidden rounded-xs bg-white">
-                  <Image
-                    src="/images/seasonal/christmas-books-offer.jpg"
-                    alt="Ексклюзивні книжкові подарунки до Різдва та Нового року від ТД Альфа і Омега"
-                    fill
-                    priority
-                    sizes="(max-width: 1024px) 100vw, 48vw"
-                    className="object-contain group-hover:scale-[1.015] transition-transform duration-700 ease-out"
-                  />
-                </div>
-                <span className="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/90 text-slate-800 border border-[#E8E2D7] shadow-md flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <ZoomIn className="w-4 h-4" />
-                </span>
-              </button>
-            </ScrollFadeIn>
+          {/* Карусель з категорії Бестселери */}
+          <PromCarousel
+            title="Бестселери"
+            items={BESTSELLERS_BOOKS_ITEMS.map((book) => ({
+              id: book.id,
+              title: `${book.title} — ${book.author}`,
+              image: book.image,
+              link: `/shop/${book.id}`,
+            }))}
+            direction="right"
+          />
 
-            <ScrollFadeIn delay={100}>
-              <button
-                type="button"
-                onClick={() =>
-                  setZoomPoster({
-                    src: "/images/seasonal/christmas-books-price.jpg",
-                    alt: "Добірка ТОП-30 книжкових хітів з цінами – Торговий Дім Альфа і Омега",
-                  })
-                }
-                className="group relative block w-full bg-[#FAF8F4] p-2.5 sm:p-3.5 border border-[#E8E2D7] hover:border-[#9F7E42] rounded-xs shadow-[0_24px_60px_-22px_rgba(18,19,22,0.16)] hover:shadow-[0_28px_70px_-20px_rgba(18,19,22,0.24)] transition-all duration-500 cursor-zoom-in text-left"
-              >
-                <div className="relative aspect-[721/1024] w-full overflow-hidden rounded-xs bg-white">
-                  <Image
-                    src="/images/seasonal/christmas-books-price.jpg"
-                    alt="Добірка ТОП-30 книжкових хітів з цінами – Торговий Дім Альфа і Омега"
-                    fill
-                    priority
-                    sizes="(max-width: 1024px) 100vw, 48vw"
-                    className="object-contain group-hover:scale-[1.015] transition-transform duration-700 ease-out"
-                  />
-                </div>
-                <span className="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/90 text-slate-800 border border-[#E8E2D7] shadow-md flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <ZoomIn className="w-4 h-4" />
-                </span>
-              </button>
-            </ScrollFadeIn>
-          </div>
-
-          {/* Нижня панель швидкого замовлення */}
+          {/* Нижня панель швидкого переходу */}
           <div className="mt-10 pt-8 border-t border-[#E8E2D7] flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="flex flex-wrap items-center gap-x-8 gap-y-2 text-xs sm:text-sm font-sans text-slate-700">
               <span className="inline-flex items-center gap-2">
@@ -283,26 +239,17 @@ export default function HomePage() {
               </span>
               <span className="inline-flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-edelvin-blue" />
-                <span>Клікніть на прайс для збільшення</span>
+                <span>Натисніть на книгу, щоб переглянути опис</span>
               </span>
             </div>
 
-            <button
-              type="button"
-              onClick={() => {
-                setFormData((prev) => ({
-                  ...prev,
-                  message:
-                    prev.message ||
-                    "Доброго дня! Хочу замовити книжковий подарунок із різдвяної добірки ТОП-30: ",
-                }));
-                document.getElementById("direct-contact")?.scrollIntoView({ behavior: "smooth" });
-              }}
+            <Link
+              href="/shop#bestsellers"
               className="inline-flex items-center gap-2.5 px-8 py-4 bg-[#101215] text-white hover:bg-edelvin-blue transition-colors duration-300 font-sans text-xs font-semibold uppercase tracking-[0.2em] rounded-xs shadow-sm cursor-pointer shrink-0"
             >
-              <span>Обрати та замовити подарунок</span>
+              <span>Переглянути всі книги</span>
               <ArrowRight className="w-4 h-4" />
-            </button>
+            </Link>
           </div>
         </div>
       </section>
