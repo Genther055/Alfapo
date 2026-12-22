@@ -217,8 +217,8 @@ export default function HomePage() {
             aria-label="Перейти до магазину поліграфії"
           >
             <Image
-              src="/images/products/alfa-omega-rigid-box.jpg"
-              alt="Жорсткі кашировані коробки та офіційна поліграфія"
+              src="/images/calendars/calendar-1.jpg"
+              alt="Квартальний настінний календар 2027 – друкована продукція Альфа і Омега"
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 33vw"
