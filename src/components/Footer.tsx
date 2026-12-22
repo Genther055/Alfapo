@@ -19,7 +19,7 @@ export default function Footer() {
             <Link href="/" className="inline-flex items-center gap-3.5 group">
               <div className="relative w-12 h-12 shrink-0">
                 <Image
-                  src="/images/ao-logo.png"
+                  src="/images/branding/ao-gold-crest-trans.png"
                   alt={brandName}
                   fill
                   className="object-contain transition-transform duration-500 group-hover:scale-105"

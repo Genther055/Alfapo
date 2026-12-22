@@ -322,8 +322,8 @@ export default function Header() {
                 title="ТОВ «Альфа і Омега»"
               >
                 <Image
-                  src="/images/ao-logo.png"
-                  alt="ТОВ «Альфа і Омега»"
+                  src="/images/branding/ao-gold-crest-trans.png"
+                  alt="Альфа і Омега"
                   fill
                   className="object-contain"
                   priority

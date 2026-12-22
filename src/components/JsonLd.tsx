@@ -16,7 +16,7 @@ export default function JsonLd() {
           "Поліграфічне підприємство Альфа і Омега"
         ],
         "url": "https://edelvin.com.ua",
-        "logo": "https://edelvin.com.ua/images/ao-logo.png",
+        "logo": "https://edelvin.com.ua/images/branding/ao-gold-crest-trans.png",
         "image": [
           "https://edelvin.com.ua/images/production/plant-facade.jpg",
           "https://edelvin.com.ua/images/production/roll-label-machine.jpg",

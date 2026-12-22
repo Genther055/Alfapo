@@ -129,63 +129,94 @@ export default function HomePage() {
       {/* Top scroll progress bar */}
       <div
         style={{ width: `${scrollProgress}%` }}
-        className="fixed top-0 left-0 h-[3px] bg-edelvin-blue z-50 pointer-events-none transition-all duration-150"
+        className="fixed top-0 left-0 h-[2px] bg-[#9F7E42] z-50 pointer-events-none transition-all duration-150"
       />
 
-            {/* Hero Section with Ambient Factory Video */}
-            <section className="relative pt-24 pb-24 md:pt-36 md:pb-36 border-b border-[#E8E2D7] overflow-hidden bg-[#101215] text-white">
-        {/* Lightweight Static Backdrop */}
-        <div className="absolute inset-0 pointer-events-none opacity-30 mix-blend-screen filter contrast-115 brightness-90">
-          <Image
-            src="/videos/plant-hero-poster.jpg"
-            alt="Виробництво ТОВ «Альфа і Омега»"
-            fill
-            priority
-            className="object-cover scale-105"
-          />
-        </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-[#101215]/75 via-[#101215]/80 to-[#101215] pointer-events-none" />
-
-        <div className="relative z-10 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
-          
-          <div className="max-w-5xl mx-auto text-center space-y-6">
-              <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-[92px] font-light tracking-[-0.02em] text-white leading-[1.02] animate-slide-up">
+      {/* ASYMMETRIC LUXURY EDITORIAL HERO */}
+      <section className="relative pt-28 pb-16 sm:pt-36 sm:pb-20 lg:pt-40 lg:pb-24 bg-[#FAF8F4] text-[#101215] border-b border-[#E8E2D7] overflow-hidden">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Ліва колонка: виразна типографіка та чітка пропозиція */}
+            <div className="lg:col-span-7 space-y-7">
+              <h1 className="font-serif text-5xl sm:text-7xl xl:text-[88px] font-light tracking-[-0.025em] text-[#101215] leading-[0.98] animate-slide-up">
                 Якість друку. <br />
-                <span className="font-light text-[#D4B87A]">
+                <span className="italic font-light text-[#9F7E42]">
                   Традиції та інновації.
                 </span>
               </h1>
 
-              <div className="max-w-xl mx-auto">
-                <ScrollRevealText
-                  theme="dark"
-                  text="Одна виробнича база. Рішення для різних ринків: від макета до серійної лінійки."
-                  className="font-sans text-sm sm:text-base md:text-lg leading-relaxed text-[#E8E2D7]/90"
-                />
-              </div>
+              <p className="font-sans text-base sm:text-lg text-slate-600 font-light max-w-xl leading-relaxed">
+                Поліграфічний комплекс повного циклу у Вінниці: книги у твердій
+                палітурці 7БЦ, рулонна етикетка, дизайнерське пакування та
+                фірмові видання від макета до серійної лінійки.
+              </p>
 
-              {/* Action Links */}
-              <div className="pt-6 flex flex-wrap items-center justify-center gap-6 sm:gap-10">
+              <div className="pt-2 flex flex-wrap items-center gap-4 sm:gap-6">
                 <button
                   type="button"
                   onClick={() => {
                     window.scrollTo({ top: 0, behavior: "smooth" });
                     setIsCatalogOpen(true);
                   }}
-                  className="inline-flex items-center gap-3 text-xs font-semibold tracking-[0.22em] uppercase text-[#101215] bg-[#FAF8F4] hover:bg-[#C8A962] hover:text-[#101215] px-9 py-4 transition-colors duration-300 cursor-pointer rounded-xs"
+                  className="px-8 py-4 bg-[#101215] hover:bg-[#9F7E42] text-white font-sans text-xs font-semibold tracking-[0.22em] uppercase transition-colors duration-300 cursor-pointer"
                 >
-                  <span>Каталог продукції</span>
+                  Каталог продукції
                 </button>
 
-                <a
-                  href="#direct-contact"
-                  className="luxury-link text-xs font-semibold tracking-[0.22em] uppercase text-[#FAF8F4] hover:text-[#C8A962] pb-1.5 transition-colors duration-300 cursor-pointer"
+                <Link
+                  href="/shop"
+                  className="px-8 py-4 bg-white border border-[#D8CFC0] hover:border-[#9F7E42] text-[#101215] hover:text-[#9F7E42] font-sans text-xs font-semibold tracking-[0.22em] uppercase transition-colors duration-300"
                 >
-                  <span>Консультація менеджера</span>
-                </a>
+                  Магазин
+                </Link>
+              </div>
+
+              <div className="pt-6 border-t border-[#E8E2D7] flex flex-wrap items-center gap-x-8 gap-y-2 font-sans text-xs tracking-[0.14em] uppercase text-slate-500">
+                <span>Вінниця</span>
+                <span className="w-1 h-1 rounded-full bg-[#C8A962]" />
+                <span>З 2018 року</span>
+                <span className="w-1 h-1 rounded-full bg-[#C8A962]" />
+                <span>ISO 9001 / 14001</span>
               </div>
             </div>
 
+            {/* Права колонка: жива тактильна композиція (оксамит + золота фольга) */}
+            <div className="lg:col-span-5">
+              <div className="grid grid-cols-12 gap-3.5 sm:gap-4 items-end">
+                <div className="col-span-7 relative aspect-[3/4] overflow-hidden bg-[#EDE7DC]">
+                  <Image
+                    src="/images/cart-editorial.jpg"
+                    alt="Оксамитові блокноти з тисненням золотою фольгою Альфа і Омега"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 58vw, 32vw"
+                    className="object-cover object-center"
+                  />
+                </div>
+                <div className="col-span-5 space-y-3.5 sm:space-y-4">
+                  <div className="relative aspect-[4/5] overflow-hidden bg-[#EDE7DC]">
+                    <Image
+                      src="/images/catalog/pub-hardcover-books.jpg"
+                      alt="Книги у твердій палітурці 7БЦ"
+                      fill
+                      priority
+                      sizes="(max-width: 1024px) 40vw, 20vw"
+                      className="object-cover object-center"
+                    />
+                  </div>
+                  <div className="relative aspect-square overflow-hidden bg-[#EDE7DC]">
+                    <Image
+                      src="/images/products/alfa-omega-rigid-box.jpg"
+                      alt="Подарункове пакування та кашировані коробки"
+                      fill
+                      sizes="(max-width: 1024px) 40vw, 20vw"
+                      className="object-cover object-center"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -219,60 +250,30 @@ export default function HomePage() {
 
           {/* Нижня панель швидкого переходу */}
           <div className="mt-10 pt-8 border-t border-[#E8E2D7] flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-            <div className="flex flex-wrap items-center gap-x-8 gap-y-2 text-xs sm:text-sm font-sans text-slate-700">
+            <div className="flex flex-wrap items-center gap-x-8 gap-y-2 text-xs sm:text-sm font-sans text-slate-600">
               <span className="inline-flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-edelvin-blue" />
+                <span className="w-1.5 h-1.5 rounded-full bg-[#9F7E42]" />
                 <span>Готове святкове пакування зі стрічкою</span>
               </span>
               <span className="inline-flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-edelvin-blue" />
+                <span className="w-1.5 h-1.5 rounded-full bg-[#9F7E42]" />
                 <span>Вітальна листівка-комплімент у комплекті</span>
               </span>
               <span className="inline-flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-edelvin-blue" />
+                <span className="w-1.5 h-1.5 rounded-full bg-[#9F7E42]" />
                 <span>Натисніть на книгу, щоб переглянути опис</span>
               </span>
             </div>
 
             <Link
               href="/shop#bestsellers"
-              className="inline-flex items-center gap-2.5 px-8 py-4 bg-[#101215] text-white hover:bg-edelvin-blue transition-colors duration-300 font-sans text-xs font-semibold uppercase tracking-[0.2em] rounded-xs shadow-sm cursor-pointer shrink-0"
+              className="inline-flex items-center gap-2.5 px-8 py-4 bg-[#101215] text-white hover:bg-[#9F7E42] transition-colors duration-300 font-sans text-xs font-semibold uppercase tracking-[0.2em] cursor-pointer shrink-0"
             >
               <span>Переглянути всі книги</span>
-              <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>
       </section>
-
-      {/* Повноекранний перегляд постера по кліку */}
-      {zoomPoster && (
-        <div
-          onClick={() => setZoomPoster(null)}
-          className="fixed inset-0 z-[100] bg-[#101215]/90 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8 cursor-zoom-out"
-        >
-          <button
-            type="button"
-            onClick={() => setZoomPoster(null)}
-            aria-label="Закрити"
-            className="fixed top-5 right-5 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white border border-white/25 flex items-center justify-center transition-colors cursor-pointer z-10"
-          >
-            <X className="w-5 h-5" />
-          </button>
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-[820px] max-h-[92vh] aspect-[721/1024] cursor-default"
-          >
-            <Image
-              src={zoomPoster.src}
-              alt={zoomPoster.alt}
-              fill
-              sizes="95vw"
-              className="object-contain rounded-xs shadow-2xl"
-            />
-          </div>
-        </div>
-      )}
 
       {/* АКТУАЛЬНА ПРОПОЗИЦІЯ: 2 АКЦЕНТНІ БЛОКИ + КАРУСЕЛІ НА ТЕПЛОМУ ПАПЕРОВОМУ ФОНІ */}
       <section className="py-16 sm:py-20 bg-[#FAF8F4] border-b border-[#E8E2D7]">
@@ -296,19 +297,15 @@ export default function HomePage() {
               </div>
               <div className="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-5">
                 <div className="space-y-3">
-                  <span className="font-sans text-[11px] font-semibold tracking-[0.24em] text-edelvin-blue uppercase block">
-                    Зимова колекція
-                  </span>
-                  <h2 className="font-serif text-2xl sm:text-[30px] font-normal text-slate-950 leading-snug group-hover:text-edelvin-blue transition-colors duration-300">
+                  <h2 className="font-serif text-2xl sm:text-[30px] font-light text-[#101215] leading-snug group-hover:text-[#9F7E42] transition-colors duration-300">
                     Подаруйте історію, що зігріває взимку
                   </h2>
-                  <p className="font-sans text-sm sm:text-[15px] text-slate-600 font-normal leading-relaxed">
+                  <p className="font-sans text-sm sm:text-[15px] text-slate-600 font-light leading-relaxed">
                     Найкращі подарунки – це ті, в яких живуть дивовижні історії. Цієї зими подаруйте не просто книгу, а маленький світ, сповнений добра, магії та чарівних пригод.
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-2 text-xs font-sans font-semibold uppercase tracking-[0.18em] text-slate-950 group-hover:text-edelvin-blue transition-colors pt-4 border-t border-[#E8E2D7]">
+                <span className="inline-flex items-center gap-2 text-xs font-sans font-semibold uppercase tracking-[0.18em] text-[#101215] group-hover:text-[#9F7E42] transition-colors pt-4 border-t border-[#E8E2D7]">
                   <span>Замовити до Нового року</span>
-                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-300" />
                 </span>
               </div>
             </a>
