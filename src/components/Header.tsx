@@ -59,7 +59,7 @@ const PRODUCTION_DIRECTIONS: CatalogDirection[] = [
     shortDesc: "Класична тверда палітурка 7БЦ, м'яка обкладинка та ниткошвейка",
     badge: "7БЦ • PUR-клей • Ниткошвейка НШС",
     specs: "Палітурний картон 1.5–3.0 мм, лясе, каптал, золоте тиснення фольгою",
-    image: "/images/catalog/pub-hardcover-books.jpg",
+    image: "/images/shop/books/kornii-shelf-banner.webp",
     items: [
       { name: "Книги у твердій палітурці 7БЦ", detail: "Ниткошвейний блок, прямий або круглений корінець, лясе", minQty: "50 шт", turnaround: "5–7 днів", slug: "books-hardcover" },
       { name: "Книги у м'якій обкладинці PUR", detail: "Високоміцний поліуретановий клей, розгортання на 180°", minQty: "50 шт", turnaround: "3–4 дні", slug: "books-soft" },

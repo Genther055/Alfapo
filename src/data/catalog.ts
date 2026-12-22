@@ -62,7 +62,7 @@ export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
   {
     id: "ny-vip-notebooks",
     title: "VIP-блокноти для партнерів",
-    image: "/images/products/square/hardcover-books-mockup.jpg",
+    image: "/images/shop/books/kornii-shelf-banner.webp",
     link: "/catalog/ny-vip-notebooks",
   },
   {
@@ -98,7 +98,7 @@ export const NEW_YEAR_GIFT_ITEMS: PromCarouselItem[] = [
   {
     id: "ny-pens",
     title: "Фірмові ручки з нанесенням",
-    image: "/images/catalog/corp-banking-blanks.jpg",
+    image: "/images/shop/polygraphy/poly-091.webp",
     link: "/catalog/ny-pens",
   },
   {
@@ -150,7 +150,7 @@ export const WELLBEING_MENTAL_ITEMS: PromCarouselItem[] = [
   {
     id: "wb-workbooks",
     title: "Воркбуки для саморефлексії",
-    image: "/images/products/square/hardcover-books-mockup.jpg",
+    image: "/images/shop/books/kornii-shelf-banner.webp",
     link: "/catalog/wb-workbooks",
   },
   {
@@ -168,7 +168,7 @@ export const WELLBEING_MENTAL_ITEMS: PromCarouselItem[] = [
   {
     id: "wb-books",
     title: "Добірка книг для ресурсу",
-    image: "/images/products/square/hardcover-books-mockup.jpg",
+    image: "/images/shop/books/kornii-shelf-banner.webp",
     link: "/catalog/wb-books",
   },
   {
@@ -302,7 +302,7 @@ export const PACKAGING_SHOWCASE_ITEMS: CarouselItem[] = [
     title: "Етикетки для лінійки органічної косметики",
     subtitle: "Флакони, баночки, туби та дозатори",
     category: "Косметичний сектор",
-    image: "/images/catalog/showcase-organic-cosmetics.jpg",
+    image: "/images/branding/cosmetics-natural-line.jpg",
     description: "Вологостійкі та олієстійкі плівкові етикетки з захисним лаком для флаконів, банок та косметичних туб.",
     badge: "Стійка плівка",
     link: "/catalog/case-cosmetics",
@@ -488,7 +488,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "1–2 робочих дні",
         minQty: 10,
         featured: true,
-        image: "/images/catalog/promo-certificates.jpg",
+        image: "/images/shop/polygraphy/poly-137.webp",
         badge: "Дизайнерський папір",
       },
       {
@@ -529,7 +529,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Формат А4 на європейському папері 80–100 г/м², сумісному з усіма типами офісних лазерних і струменевих принтерів.",
         turnaround: "1–2 робочих дні",
         minQty: 200,
-        image: "/images/catalog/corp-letterheads.jpg",
+        image: "/images/shop/polygraphy/poly-111.webp",
         badge: "Сертифікований папір",
       },
       {
@@ -541,7 +541,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "1–2 робочих дні",
         minQty: 100,
         featured: true,
-        image: "/images/catalog/corp-banking-blanks.jpg",
+        image: "/images/shop/polygraphy/poly-091.webp",
         badge: "Банківські бланки",
       },
       {
@@ -553,7 +553,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–5 робочих днів",
         minQty: 20,
         featured: true,
-        image: "/images/catalog/corp-vip-notebooks.jpg",
+        image: "/images/cart-editorial.jpg",
         badge: "VIP-серія",
       },
       {
@@ -565,7 +565,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–5 робочих днів",
         minQty: 20,
         featured: true,
-        image: "/images/catalog/corp-notebooks.jpg",
+        image: "/images/cart-editorial.jpg",
         badge: "Пружина / Тверда",
       },
       {
@@ -631,7 +631,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Тверда коленкорова або бумвінілова обкладинка з тисненням золотом, вклейка бланків з захисними танкірними сітками, трудові книжки.",
         turnaround: "3–5 робочих днів",
         minQty: 20,
-        image: "/images/catalog/corp-official-books.jpg",
+        image: "/images/shop/polygraphy/poly-106.webp",
         badge: "Держстандарт",
       },
     ],
@@ -751,7 +751,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "5–7 робочих днів",
         minQty: 10,
         featured: true,
-        image: "/images/catalog/pub-hardcover-books.jpg",
+        image: "/images/shop/books/kornii-shelf-banner.webp",
         badge: "7БЦ Horizon",
       },
       {
@@ -775,7 +775,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "3–5 робочих днів",
         minQty: 25,
         featured: true,
-        image: "/images/catalog/pub-catalogs.jpg",
+        image: "/images/book/image2.png",
         badge: "Євроскоба / КБС",
       },
       {
@@ -787,7 +787,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         turnaround: "4–6 робочих днів",
         minQty: 50,
         featured: true,
-        image: "/images/catalog/pub-kids-print.jpg",
+        image: "/images/shop/books/kornii-5.webp",
         badge: "Kids & Games",
       },
       {
@@ -798,7 +798,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Листовий друк Dominant 744 та Roland для періодики тиражами від 500 до 50 000+ примірників. Вигідна собівартість одиниці.",
         turnaround: "5–7 робочих днів",
         minQty: 500,
-        image: "/images/catalog/pub-offset-magazines.jpg",
+        image: "/images/shop/polygraphy/poly-001.webp",
         badge: "Dominant 744",
       },
       {
@@ -809,7 +809,7 @@ export const CATALOG_CLUSTERS: CatalogCluster[] = [
         shortDesc: "Виробництво бухгалтерських, кадрових, медичних, складських книг у твердій («то») та м'якій («мо») обкладинці з нумерацією сторінок і прошнуруванням.",
         turnaround: "2–4 робочих дні",
         minQty: 1,
-        image: "/images/catalog/pub-notary-books.jpg",
+        image: "/images/shop/polygraphy/poly-049.webp",
         badge: "Тверда («то») / М'яка («мо»)",
       },
     ],

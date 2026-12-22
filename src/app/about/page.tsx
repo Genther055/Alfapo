@@ -405,8 +405,8 @@ export default function AboutPage() {
                 <div className="lg:col-span-6 order-2 lg:order-1">
                   <ScrollParallaxImage
                     images={[
-                      "/images/products/hardcover-books-mockup.jpg",
-                      "/images/catalog/pub-catalogs.jpg",
+                      "/images/shop/books/kornii-shelf-banner.webp",
+                      "/images/book/image2.png",
                       "/images/calendars/calendar-9-flip.jpg",
                     ]}
                     alt="Зразки твердої палітурки 7БЦ та фірмових видань"
@@ -605,7 +605,7 @@ export default function AboutPage() {
                         },
                         {
                           type: "image",
-                          src: "/images/catalog/pub-catalogs.jpg",
+                          src: "/images/book/image2.png",
                           alt: "Каталоги, журнали та корпоративна поліграфія Альфа і Омега",
                         },
                         {
@@ -710,11 +710,11 @@ export default function AboutPage() {
           <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {productsList.map((prod, idx) => {
               const productImages = [
-                "/images/catalog/pub-hardcover-books.jpg",
-                "/images/catalog/pub-kids-print.jpg",
+                "/images/shop/books/kornii-shelf-banner.webp",
+                "/images/shop/books/kornii-5.webp",
                 "/images/catalog/labels-roll-labels.jpg",
                 "/images/catalog/promo-flyers.jpg",
-                "/images/catalog/corp-banking-blanks.jpg",
+                "/images/shop/polygraphy/poly-091.webp",
                 "/images/catalog/large-signage.jpg",
               ];
               const productLinks = [

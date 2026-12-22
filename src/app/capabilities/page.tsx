@@ -778,7 +778,7 @@ export default function CapabilitiesPage() {
                 sub="Посилена адгезія до боксів та контейнерів"
               />
               <ScrollParallaxCard
-                src="/images/catalog/showcase-organic-cosmetics.jpg"
+                src="/images/branding/cosmetics-natural-line.jpg"
                 alt="Спеціалізована маркувальна смуга"
                 title="Спеціалізована маркувальна смуга"
                 sub="Для флаконів, тубусів та косметичних засобів"

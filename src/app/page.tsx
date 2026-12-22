@@ -276,7 +276,7 @@ export default function HomePage() {
               className="group relative aspect-[16/9] sm:aspect-[21/10] overflow-hidden bg-[#FAF8F4] block"
             >
               <Image
-                src="/images/catalog/pub-hardcover-books.jpg"
+                src="/images/shop/books/kornii-shelf-banner.webp"
                 alt="Друк книг та корпоративної поліграфії"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -622,7 +622,7 @@ export default function HomePage() {
                 tag: "Палітурка 7БЦ",
                 title: "Книжкова мануфактура",
                 desc: "Ниткошвейне скріплення, рівне розкриття на 180°, лясе, каптал та архівна довговічність.",
-                image: "/images/catalog/pub-hardcover-books.jpg",
+                image: "/images/shop/books/kornii-shelf-banner.webp",
                 href: "/catalog/hardcover-books",
               },
               {

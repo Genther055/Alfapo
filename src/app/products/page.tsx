@@ -139,7 +139,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Блок", val: "Кремовий папір Munken 90–120 г/м²" },
           { label: "Комплектація", val: "Можлива у подарунковий каширований бокс" },
         ],
-        image: "/images/products/hardcover-books-mockup.jpg",
+        image: "/images/shop/books/kornii-shelf-banner.webp",
         badge: "VIP-подарунки",
       },
     ],
@@ -152,7 +152,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       "Фірмові папки для документів, презентаційні каталоги продукції, корпоративні блокноти та настільні планінги. Створюємо набори для виставок, семінарів та партнерів.",
     bannerImage: "/images/branding/alfa-omega-showcase.jpg",
     videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
-    posterSrc: "/images/catalog/pub-catalogs.jpg",
+    posterSrc: "/images/book/image2.png",
     badge: "Іміджевий стандарт",
     processName: "Офсетний комплекс Dominant: листова подача",
     products: [
@@ -191,7 +191,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Палітурка", val: "Скоба, термобіндер або тверда палітурка" },
           { label: "Оздоблення", val: "Вибірковий 3D-лак, фольгування" },
         ],
-        image: "/images/products/hardcover-books-mockup.jpg",
+        image: "/images/shop/books/kornii-shelf-banner.webp",
       },
       {
         id: "cubes-blocks",
@@ -240,7 +240,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
       "Офіційні бланки суворої звітності, багатошарові самокопіювальні комплекти для логістики й складів, квитанції з захисною нумерацією та книги реєстрації наказів у відповідності до державних стандартів діловодства.",
     bannerImage: "/images/cases/luxury-hospitality.jpg",
     videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
-    posterSrc: "/images/catalog/corp-official-books.jpg",
+    posterSrc: "/images/shop/polygraphy/poly-106.webp",
     badge: "Звітність за ДСТУ",
     processName: "Ниткошвейне скріплення журналів та папок",
     products: [
@@ -278,7 +278,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Блок", val: "Офсетний 80 г/м², від 50 до 200 сторінок" },
           { label: "Готовність", val: "Отвори під прошнурування та контрольна наклейка" },
         ],
-        image: "/images/products/hardcover-books-mockup.jpg",
+        image: "/images/shop/books/kornii-shelf-banner.webp",
       },
       {
         id: "custom-folders-archive",
@@ -336,9 +336,9 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     subtitle: "Тверда класична палітурка 7БЦ та міцне ниткошвейне скріплення",
     leadText:
       "Власна автоматична лінія виготовлення твердої палітурки 7БЦ. Випускаємо художні книги, ювілейні монографії, дипломні роботи, корпоративні хроніки та дорогі каталоги з золотим тисненням фольгою Kurz і шовковими стрічками-закладками (лясе).",
-    bannerImage: "/images/products/hardcover-books-mockup.jpg",
+    bannerImage: "/images/shop/books/kornii-shelf-banner.webp",
     videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
-    posterSrc: "/images/catalog/pub-hardcover-books.jpg",
+    posterSrc: "/images/shop/books/kornii-shelf-banner.webp",
     badge: "Гарантія 10+ років",
     processName: "Автоматична лінія твердої палітурки 7БЦ",
     products: [
@@ -352,7 +352,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Матеріали", val: "Крейдований або пухкий книжковий папір Munken" },
           { label: "Оздоблення", val: "Гаряче тиснення золотом, вибірковий УФ-лак, каптал" },
         ],
-        image: "/images/products/hardcover-books-mockup.jpg",
+        image: "/images/shop/books/kornii-shelf-banner.webp",
         badge: "Еталонна якість",
       },
       {
@@ -389,7 +389,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Місткість", val: "Від 30 до 300 аркушів А4" },
           { label: "Додатково", val: "Вклеювання файлів під відгук, кишеня для CD або креслень" },
         ],
-        image: "/images/products/hardcover-books-mockup.jpg",
+        image: "/images/shop/books/kornii-shelf-banner.webp",
       },
       {
         id: "accounting-books-to-mo-prod",
@@ -716,7 +716,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Сумісність", val: "Ідеальна основа під нанесення глянцевого вибіркового лаку чи фольги" },
           { label: "Застосування", val: "Обкладинки каталогів, коробки парфумів, візитки, воркбуки" },
         ],
-        image: "/images/products/hardcover-books-mockup.jpg",
+        image: "/images/shop/books/kornii-shelf-banner.webp",
       },
       {
         id: "spot-uv-3d",
