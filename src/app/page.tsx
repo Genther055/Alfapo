@@ -132,90 +132,171 @@ export default function HomePage() {
         className="fixed top-0 left-0 h-[2px] bg-[#9F7E42] z-50 pointer-events-none transition-all duration-150"
       />
 
-      {/* ASYMMETRIC LUXURY EDITORIAL HERO */}
-      <section className="relative pt-28 pb-16 sm:pt-36 sm:pb-20 lg:pt-40 lg:pb-24 bg-[#FAF8F4] text-[#101215] border-b border-[#E8E2D7] overflow-hidden">
-        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-            {/* Ліва колонка: виразна типографіка та чітка пропозиція */}
-            <div className="lg:col-span-7 space-y-7">
-              <h1 className="font-serif text-5xl sm:text-7xl xl:text-[88px] font-light tracking-[-0.025em] text-[#101215] leading-[0.98] animate-slide-up">
-                Якість друку. <br />
-                <span className="italic font-light text-[#9F7E42]">
-                  Традиції та інновації.
+      {/* TRIPTYCH EDITORIAL HERO — inspired by Taste Skill (Haus August) */}
+      <section className="relative pt-20 sm:pt-24 bg-[#FAF6EE] text-[#1C1612] border-b border-[#E8E0D2] overflow-hidden">
+        <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[76vh] lg:min-h-[82vh]">
+          {/* Ліва фото-панель: Книги та оксамитова поліграфія */}
+          <Link
+            href="/shop"
+            className="hidden lg:block lg:col-span-4 relative overflow-hidden bg-[#1D1916] group"
+            aria-label="Перейти до книжкового магазину"
+          >
+            <Image
+              src="/images/cart-editorial.jpg"
+              alt="Оксамитові блокноти з тисненням золотою фольгою"
+              fill
+              priority
+              sizes="33vw"
+              className="object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#101215]/60 via-transparent to-transparent" />
+            <div className="absolute bottom-7 left-7 right-7 flex items-end justify-between text-white">
+              <div>
+                <span className="font-serif text-2xl font-light block leading-tight">
+                  Книги та блокноти
                 </span>
-              </h1>
-
-              <p className="font-sans text-base sm:text-lg text-slate-600 font-light max-w-xl leading-relaxed">
-                Поліграфічний комплекс повного циклу у Вінниці: книги у твердій
-                палітурці 7БЦ, рулонна етикетка, дизайнерське пакування та
-                фірмові видання від макета до серійної лінійки.
-              </p>
-
-              <div className="pt-2 flex flex-wrap items-center gap-4 sm:gap-6">
-                <button
-                  type="button"
-                  onClick={() => {
-                    window.scrollTo({ top: 0, behavior: "smooth" });
-                    setIsCatalogOpen(true);
-                  }}
-                  className="px-8 py-4 bg-[#101215] hover:bg-[#9F7E42] text-white font-sans text-xs font-semibold tracking-[0.22em] uppercase transition-colors duration-300 cursor-pointer"
-                >
-                  Каталог продукції
-                </button>
-
-                <Link
-                  href="/shop"
-                  className="px-8 py-4 bg-white border border-[#D8CFC0] hover:border-[#9F7E42] text-[#101215] hover:text-[#9F7E42] font-sans text-xs font-semibold tracking-[0.22em] uppercase transition-colors duration-300"
-                >
-                  Магазин
-                </Link>
+                <span className="font-sans text-xs text-white/80 tracking-wide">
+                  Дара Корній, бестселери та VIP-видання
+                </span>
               </div>
+              <ArrowRight className="w-5 h-5 text-[#E5C982] group-hover:translate-x-1 transition-transform" />
+            </div>
+          </Link>
 
-              <div className="pt-6 border-t border-[#E8E2D7] flex flex-wrap items-center gap-x-8 gap-y-2 font-sans text-xs tracking-[0.14em] uppercase text-slate-500">
-                <span>Вінниця</span>
-                <span className="w-1 h-1 rounded-full bg-[#C8A962]" />
-                <span>З 2018 року</span>
-                <span className="w-1 h-1 rounded-full bg-[#C8A962]" />
-                <span>ISO 9001 / 14001</span>
-              </div>
+          {/* Центральна типографічна колонка */}
+          <div className="lg:col-span-4 flex flex-col items-center justify-center text-center px-6 sm:px-10 py-14 sm:py-20 bg-[#FAF6EE]">
+            <div className="relative w-16 h-16 sm:w-20 sm:h-20 mb-6">
+              <Image
+                src="/images/branding/ao-gold-crest-trans.png"
+                alt="Альфа і Омега"
+                fill
+                priority
+                className="object-contain"
+              />
             </div>
 
-            {/* Права колонка: жива тактильна композиція (оксамит + золота фольга) */}
-            <div className="lg:col-span-5">
-              <div className="grid grid-cols-12 gap-3.5 sm:gap-4 items-end">
-                <div className="col-span-7 relative aspect-[3/4] overflow-hidden bg-[#EDE7DC]">
-                  <Image
-                    src="/images/cart-editorial.jpg"
-                    alt="Оксамитові блокноти з тисненням золотою фольгою Альфа і Омега"
-                    fill
-                    priority
-                    sizes="(max-width: 1024px) 58vw, 32vw"
-                    className="object-cover object-center"
-                  />
-                </div>
-                <div className="col-span-5 space-y-3.5 sm:space-y-4">
-                  <div className="relative aspect-[4/5] overflow-hidden bg-[#EDE7DC]">
-                    <Image
-                      src="/images/catalog/pub-hardcover-books.jpg"
-                      alt="Книги у твердій палітурці 7БЦ"
-                      fill
-                      priority
-                      sizes="(max-width: 1024px) 40vw, 20vw"
-                      className="object-cover object-center"
-                    />
-                  </div>
-                  <div className="relative aspect-square overflow-hidden bg-[#EDE7DC]">
-                    <Image
-                      src="/images/products/alfa-omega-rigid-box.jpg"
-                      alt="Подарункове пакування та кашировані коробки"
-                      fill
-                      sizes="(max-width: 1024px) 40vw, 20vw"
-                      className="object-cover object-center"
-                    />
-                  </div>
-                </div>
-              </div>
+            <h1 className="font-serif text-5xl sm:text-6xl xl:text-[68px] font-light tracking-[0.04em] text-[#1C1612] leading-[0.98] uppercase animate-slide-up">
+              Альфа <br />і Омега
+            </h1>
+
+            <p className="font-sans text-sm sm:text-base text-[#5A5248] font-normal max-w-xs leading-relaxed mt-6">
+              Поліграфія, подарункове пакування та книгарня у Вінниці.
+            </p>
+
+            <div className="mt-8 flex flex-col sm:flex-row lg:flex-col xl:flex-row items-center gap-3 w-full max-w-xs">
+              <Link
+                href="/shop"
+                className="w-full inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#241A13] hover:bg-[#9F7E42] text-[#FAF6EE] font-sans text-xs font-medium tracking-[0.14em] uppercase transition-colors duration-300"
+              >
+                <span>Купити книги</span>
+              </Link>
+              <Link
+                href="/shop/polygraphy"
+                className="w-full inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-white border border-[#D8CEBE] hover:border-[#9F7E42] text-[#1C1612] hover:text-[#9F7E42] font-sans text-xs font-medium tracking-[0.14em] uppercase transition-colors duration-300"
+              >
+                <span>Поліграфія</span>
+              </Link>
             </div>
+
+            <button
+              type="button"
+              onClick={() => {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+                setIsCatalogOpen(true);
+              }}
+              className="mt-6 font-sans text-xs tracking-[0.16em] uppercase text-[#7A7063] hover:text-[#1C1612] border-b border-[#D8CEBE] hover:border-[#1C1612] pb-0.5 transition-colors cursor-pointer"
+            >
+              Замовити індивідуальний тираж
+            </button>
+          </div>
+
+          {/* Права фото-панель: Пакування та книги 7БЦ */}
+          <Link
+            href="/shop/polygraphy"
+            className="lg:col-span-4 relative min-h-[300px] sm:min-h-[380px] lg:min-h-0 overflow-hidden bg-[#1D1916] group"
+            aria-label="Перейти до магазину поліграфії"
+          >
+            <Image
+              src="/images/products/alfa-omega-rigid-box.jpg"
+              alt="Жорсткі кашировані коробки та офіційна поліграфія"
+              fill
+              priority
+              sizes="(max-width: 1024px) 100vw, 33vw"
+              className="object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#101215]/60 via-transparent to-transparent" />
+            <div className="absolute bottom-7 left-7 right-7 flex items-end justify-between text-white">
+              <div>
+                <span className="font-serif text-2xl font-light block leading-tight">
+                  Поліграфія зі складу
+                </span>
+                <span className="font-sans text-xs text-white/80 tracking-wide">
+                  147 журналів, книг обліку, свідоцтв і дипломів
+                </span>
+              </div>
+              <ArrowRight className="w-5 h-5 text-[#E5C982] group-hover:translate-x-1 transition-transform" />
+            </div>
+          </Link>
+        </div>
+      </section>
+
+      {/* ШВИДКИЙ ВИБІР: 2 ВІЗУАЛЬНІ ДВЕРІ ДЛЯ ПОКУПКИ */}
+      <section className="py-10 sm:py-14 bg-white border-b border-[#E8E2D7]">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <Link
+              href="/shop#dara-kornii"
+              className="group relative aspect-[16/9] sm:aspect-[21/10] overflow-hidden bg-[#FAF8F4] block"
+            >
+              <Image
+                src="/images/shop/books/kornii-shelf-banner.webp"
+                alt="Книжкова полиця Дари Корній"
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#101215]/75 via-[#101215]/15 to-transparent" />
+              <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between text-white">
+                <div>
+                  <h2 className="font-serif text-2xl sm:text-3xl font-light leading-tight">
+                    Книги Дари Корній
+                  </h2>
+                  <p className="font-sans text-xs sm:text-sm text-white/85 mt-1">
+                    14 видань від 230 ₴ · є примірники з автографом
+                  </p>
+                </div>
+                <span className="px-4 py-2 rounded-full bg-white text-[#101215] group-hover:bg-[#C8A962] font-sans text-xs font-medium tracking-wider uppercase transition-colors shrink-0">
+                  Обрати
+                </span>
+              </div>
+            </Link>
+
+            <Link
+              href="/catalog"
+              className="group relative aspect-[16/9] sm:aspect-[21/10] overflow-hidden bg-[#FAF8F4] block"
+            >
+              <Image
+                src="/images/catalog/pub-hardcover-books.jpg"
+                alt="Друк книг та корпоративної поліграфії"
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#101215]/75 via-[#101215]/15 to-transparent" />
+              <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between text-white">
+                <div>
+                  <h2 className="font-serif text-2xl sm:text-3xl font-light leading-tight">
+                    Друк під ваш бренд
+                  </h2>
+                  <p className="font-sans text-xs sm:text-sm text-white/85 mt-1">
+                    Етикетки, коробки, каталоги та книги 7БЦ на замовлення
+                  </p>
+                </div>
+                <span className="px-4 py-2 rounded-full bg-white text-[#101215] group-hover:bg-[#C8A962] font-sans text-xs font-medium tracking-wider uppercase transition-colors shrink-0">
+                  Каталог
+                </span>
+              </div>
+            </Link>
           </div>
         </div>
       </section>
