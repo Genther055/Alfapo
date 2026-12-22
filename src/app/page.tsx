@@ -599,22 +599,21 @@ export default function HomePage() {
                 <div className="pt-2 font-sans text-xs font-bold">
                   <Link
                     href="/capabilities"
-                    className="px-7 py-3.5 bg-slate-950 text-white uppercase tracking-wider rounded-xs hover:bg-edelvin-blue transition-colors inline-flex items-center justify-center gap-2"
+                    className="px-7 py-3.5 bg-[#101215] text-white uppercase tracking-[0.18em] rounded-xs hover:bg-[#9F7E42] transition-colors inline-flex items-center justify-center"
                   >
                     <span>Технічні потужності B2B</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
               </div>
 
               <div className="lg:col-span-7">
-                <div className="relative aspect-[16/10] w-full rounded-xs overflow-hidden border border-slate-200 shadow-xl group">
+                <div className="relative aspect-[16/10] w-full overflow-hidden group">
                   <Image
                     src="/images/production/plant-facade.jpg"
                     alt="Виробничий комплекс ТОВ «ТД «Альфа і Омега» у Вінниці"
                     fill
                     sizes="(max-width: 1024px) 100vw, 60vw"
-                    className="object-cover group-hover:scale-103 transition-transform duration-700 ease-out"
+                    className="object-cover group-hover:scale-[1.02] transition-transform duration-700 ease-out"
                   />
                 </div>
               </div>
@@ -623,74 +622,73 @@ export default function HomePage() {
         </div>
       </section>
 
-            {/* 5. ПРЯМИЙ ЗВ'ЯЗОК З ВИРОБНИЦТВОМ (ТЕЛЕФОНИ В КОЛОНКУ)      */}
-            <section id="direct-contact" className="py-20 lg:py-28 bg-white scroll-mt-24 relative">
+            {/* 5. ПРЯМИЙ ЗВ'ЯЗОК З ВИРОБНИЦТВОМ */}
+            <section id="direct-contact" className="py-20 lg:py-28 bg-[#FAF8F4] border-t border-[#E8E2D7] scroll-mt-24 relative">
         <div id="quote-request" className="absolute -top-24 left-0 pointer-events-none" />
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
           <ScrollFadeIn>
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
               
-              {/* Ліва колонка: Інформація та прямі контакти з ідеальним вирівнюванням верху і низу з правою формою */}
-              <div className="lg:col-span-4 flex flex-col justify-between lg:py-12">
+              {/* Ліва колонка: Інформація та прямі контакти */}
+              <div className="lg:col-span-4 flex flex-col justify-between lg:py-8">
                 <div>
-                  <h2 className="font-serif text-3xl sm:text-4xl lg:text-[40px] font-normal text-slate-950 tracking-tight leading-[1.12]">
+                  <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] font-light text-[#101215] tracking-[-0.015em] leading-[1.1]">
                     {t.contactSection.title}
                   </h2>
-                  <p className="text-sm sm:text-base text-slate-600 font-normal mt-3.5 leading-relaxed">
+                  <p className="text-sm sm:text-base text-slate-600 font-light mt-4 leading-relaxed">
                     {t.contactSection.subtitle}
                   </p>
                 </div>
 
-                {/* Прямі контакти: Номери в колонку */}
-                <div className="pt-6 border-t border-slate-200 mt-6 space-y-5">
+                {/* Прямі контакти */}
+                <div className="pt-6 border-t border-[#E8E2D7] mt-8 space-y-5">
                   <div>
-                    <span className="text-[11px] font-sans text-slate-400 uppercase tracking-widest block mb-2.5 font-bold">
+                    <span className="text-[11px] font-sans text-[#9F7E42] uppercase tracking-[0.2em] block mb-3 font-medium">
                       {t.contactSection.phoneDept}
                     </span>
-                    <div className="flex flex-col gap-2 font-sans">
+                    <div className="flex flex-col gap-2.5 font-sans">
                       <a
                         href="tel:+380689860016"
-                        className="text-lg sm:text-xl font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
+                        className="text-lg sm:text-xl font-medium text-[#101215] hover:text-[#9F7E42] transition-colors flex items-center gap-2.5 w-fit"
                       >
-                        <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
+                        <Phone className="w-4 h-4 text-[#9F7E42] shrink-0" />
                         <span>+380 (68) 986-00-16</span>
                       </a>
                       <a
                         href="tel:+380961793454"
-                        className="text-lg sm:text-xl font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
+                        className="text-lg sm:text-xl font-medium text-[#101215] hover:text-[#9F7E42] transition-colors flex items-center gap-2.5 w-fit"
                       >
-                        <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
+                        <Phone className="w-4 h-4 text-[#9F7E42] shrink-0" />
                         <span>+380 (96) 179-34-54</span>
                       </a>
                       <a
                         href="tel:+380987669737"
-                        className="text-lg sm:text-xl font-bold text-slate-950 hover:text-edelvin-blue transition-colors flex items-center gap-2.5 w-fit"
+                        className="text-lg sm:text-xl font-medium text-[#101215] hover:text-[#9F7E42] transition-colors flex items-center gap-2.5 w-fit"
                       >
-                        <Phone className="w-4 h-4 text-edelvin-blue shrink-0" />
+                        <Phone className="w-4 h-4 text-[#9F7E42] shrink-0" />
                         <span>+380 (98) 766-97-37</span>
                       </a>
                     </div>
                   </div>
 
-                  {/* Email та Адреса компактно у 2 колонки для бездоганного вирівнювання з правою формою */}
-                  <div className="pt-4 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="pt-5 border-t border-[#E8E2D7] grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <span className="text-[11px] font-sans text-slate-400 uppercase tracking-widest block mb-1 font-bold">
+                      <span className="text-[11px] font-sans text-[#9F7E42] uppercase tracking-[0.2em] block mb-1.5 font-medium">
                         {t.contactSection.emailDept}
                       </span>
-                      <div className="space-y-0.5 font-sans text-xs sm:text-sm text-slate-900">
-                        <a href="mailto:print@edelvin.com.ua" className="hover:text-edelvin-blue block transition-colors">
+                      <div className="space-y-0.5 font-sans text-xs sm:text-sm text-[#101215]">
+                        <a href="mailto:print@edelvin.com.ua" className="hover:text-[#9F7E42] block transition-colors">
                           print@edelvin.com.ua
                         </a>
-                        <a href="mailto:etiqueta.es@gmail.com" className="hover:text-edelvin-blue block transition-colors">
+                        <a href="mailto:etiqueta.es@gmail.com" className="hover:text-[#9F7E42] block transition-colors">
                           etiqueta.es@gmail.com
                         </a>
                       </div>
                     </div>
 
                     <div>
-                      <span className="text-[11px] font-sans text-slate-400 uppercase tracking-widest block mb-1 font-bold">
+                      <span className="text-[11px] font-sans text-[#9F7E42] uppercase tracking-[0.2em] block mb-1.5 font-medium">
                         {t.contactSection.addressDept}
                       </span>
                       <span className="font-sans text-xs sm:text-sm text-slate-700 block">
@@ -701,8 +699,8 @@ export default function HomePage() {
                 </div>
               </div>
 
-              {/* Права колонка: Форма */}
-              <div className="lg:col-span-8 bg-white border border-slate-200 shadow-xl p-8 sm:p-12 rounded-xs flex flex-col justify-between">
+              {/* Права колонка: Чиста редакційна форма */}
+              <div className="lg:col-span-8 bg-white border border-[#E8E2D7] p-8 sm:p-12 rounded-xs flex flex-col justify-between">
                 {formSubmitted ? (
                   <div className="py-16 text-center space-y-4">
                     <div className="w-14 h-14 rounded-full bg-slate-950 text-white flex items-center justify-center mx-auto">
@@ -837,10 +835,9 @@ export default function HomePage() {
 
                     <button
                       type="submit"
-                      className="w-full bg-slate-950 hover:bg-edelvin-blue text-white font-sans text-xs font-bold uppercase tracking-[0.2em] py-4 rounded-xs transition-all duration-300 shadow-sm hover:shadow-xl hover:-translate-y-0.5 cursor-pointer flex items-center justify-center gap-2"
+                      className="w-full bg-[#101215] hover:bg-[#9F7E42] text-white font-sans text-xs font-semibold uppercase tracking-[0.22em] py-4 rounded-xs transition-colors duration-300 cursor-pointer flex items-center justify-center"
                     >
                       <span>Надіслати запит на прорахунок</span>
-                      <ArrowRight className="w-4 h-4 text-edelvin-blue" />
                     </button>
                   </form>
                 )}

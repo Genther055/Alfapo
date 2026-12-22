@@ -67,8 +67,9 @@ export default function Footer() {
             </span>
             <ul className="space-y-2.5 text-slate-400 font-normal text-xs sm:text-sm">
               <li><Link href="/products" className="hover:text-white transition-colors duration-300">Продукція</Link></li>
+              <li><Link href="/shop/polygraphy" className="hover:text-white transition-colors duration-300">Магазин поліграфії</Link></li>
+              <li><Link href="/shop" className="hover:text-white transition-colors duration-300">Книжковий магазин</Link></li>
               <li><Link href="/capabilities" className="hover:text-white transition-colors duration-300">Можливості</Link></li>
-              <li><Link href="/b2b" className="hover:text-white transition-colors duration-300">Договір B2B для компаній</Link></li>
               <li><Link href="/about" className="hover:text-white transition-colors duration-300">Про нас</Link></li>
               <li><Link href="/cart" className="hover:text-white transition-colors duration-300">Запит на прорахунок</Link></li>
             </ul>
@@ -82,13 +83,13 @@ export default function Footer() {
             
             <div className="space-y-1.5">
               <span className="text-slate-500 block text-[10px] uppercase font-bold">Зв'язок з нами:</span>
-              <a href="tel:+380689860016" className="text-slate-200 hover:text-edelvin-blue block font-semibold transition-colors text-sm">
+              <a href="tel:+380689860016" className="text-slate-200 hover:text-[#C8A962] block font-medium transition-colors text-sm">
                 +380 (68) 986-00-16
               </a>
-              <a href="tel:+380961793454" className="text-slate-200 hover:text-edelvin-blue block font-semibold transition-colors text-sm">
+              <a href="tel:+380961793454" className="text-slate-200 hover:text-[#C8A962] block font-medium transition-colors text-sm">
                 +380 (96) 179-34-54
               </a>
-              <a href="tel:+380987669737" className="text-slate-200 hover:text-edelvin-blue block font-semibold transition-colors text-sm">
+              <a href="tel:+380987669737" className="text-slate-200 hover:text-[#C8A962] block font-medium transition-colors text-sm">
                 +380 (98) 766-97-37
               </a>
               <span className="text-slate-500 text-[11px] block">print@edelvin.com.ua</span>
