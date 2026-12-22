@@ -148,46 +148,40 @@ export default function HomePage() {
 
         <div className="relative z-10 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           
-          <div className="max-w-5xl mx-auto text-center space-y-7">
-              <span className="font-sans text-[11px] font-semibold tracking-[0.34em] text-[#C8A962] uppercase inline-block animate-fade-in">
-                ТОРГОВИЙ ДІМ «АЛЬФА І ОМЕГА»
-              </span>
-
-              <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-[96px] font-light tracking-tight text-white leading-[1.03] animate-slide-up">
+          <div className="max-w-5xl mx-auto text-center space-y-6">
+              <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-[92px] font-light tracking-[-0.02em] text-white leading-[1.02] animate-slide-up">
                 Якість друку. <br />
-                <span className="italic font-light text-[#D4B87A]">
+                <span className="font-light text-[#D4B87A]">
                   Традиції та інновації.
                 </span>
               </h1>
 
-              <div className="max-w-2xl mx-auto">
+              <div className="max-w-xl mx-auto">
                 <ScrollRevealText
                   theme="dark"
                   text="Одна виробнича база. Рішення для різних ринків: від макета до серійної лінійки."
-                  className="font-sans text-sm sm:text-base md:text-lg leading-relaxed"
+                  className="font-sans text-sm sm:text-base md:text-lg leading-relaxed text-[#E8E2D7]/90"
                 />
               </div>
 
               {/* Action Links */}
-              <div className="pt-8 flex flex-wrap items-center justify-center gap-6 sm:gap-10">
+              <div className="pt-6 flex flex-wrap items-center justify-center gap-6 sm:gap-10">
                 <button
                   type="button"
                   onClick={() => {
                     window.scrollTo({ top: 0, behavior: "smooth" });
                     setIsCatalogOpen(true);
                   }}
-                  className="inline-flex items-center gap-3 text-xs font-semibold tracking-[0.24em] uppercase text-[#101215] bg-[#FAF8F4] hover:bg-[#C8A962] hover:text-[#101215] px-9 py-4 transition-all duration-500 cursor-pointer shadow-lg hover:shadow-2xl rounded-xs"
+                  className="inline-flex items-center gap-3 text-xs font-semibold tracking-[0.22em] uppercase text-[#101215] bg-[#FAF8F4] hover:bg-[#C8A962] hover:text-[#101215] px-9 py-4 transition-colors duration-300 cursor-pointer rounded-xs"
                 >
                   <span>Каталог продукції</span>
-                  <ArrowRight className="w-4 h-4" />
                 </button>
 
                 <a
                   href="#direct-contact"
-                  className="luxury-link text-xs font-semibold tracking-[0.24em] uppercase text-[#FAF8F4] hover:text-[#C8A962] pb-1.5 transition-colors duration-500 cursor-pointer"
+                  className="luxury-link text-xs font-semibold tracking-[0.22em] uppercase text-[#FAF8F4] hover:text-[#C8A962] pb-1.5 transition-colors duration-300 cursor-pointer"
                 >
                   <span>Консультація менеджера</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-[#C8A962]" />
                 </a>
               </div>
             </div>
@@ -199,17 +193,14 @@ export default function HomePage() {
       <section className="py-16 sm:py-24 bg-white border-b border-[#E8E2D7]">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           <ScrollFadeIn>
-            <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-12 pb-6 border-b border-[#E8E2D7]">
-              <div className="space-y-2.5 max-w-3xl">
-                <span className="font-sans text-[11px] font-semibold tracking-[0.28em] text-edelvin-blue uppercase block">
-                  Сезонна пропозиція • Кількість книг обмежена
-                </span>
-                <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 tracking-tight leading-[1.08]">
-                  Ексклюзивні книжкові подарунки до Різдва та Нового року
+            <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 pb-6 border-b border-[#E8E2D7]">
+              <div className="max-w-3xl">
+                <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-light text-[#101215] tracking-[-0.015em] leading-[1.08]">
+                  Книжкові подарунки до Різдва та Нового року
                 </h2>
               </div>
               <p className="font-sans text-sm sm:text-base text-slate-600 font-normal max-w-md leading-relaxed">
-                Добірка <strong className="text-slate-950 font-semibold">ТОП-30</strong> книжкових хітів у готовому святковому пакуванні з вітальною листівкою-компліментом від ТД «Альфа і Омега».
+                Добірка <strong className="text-[#101215] font-semibold">ТОП-30</strong> книжкових хітів у готовому святковому пакуванні з вітальною листівкою від «Альфа і Омега».
               </p>
             </div>
           </ScrollFadeIn>
