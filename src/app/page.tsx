@@ -329,19 +329,15 @@ export default function HomePage() {
               </div>
               <div className="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-5">
                 <div className="space-y-3">
-                  <span className="font-sans text-[11px] font-semibold tracking-[0.24em] text-edelvin-blue uppercase block">
-                    Турбота про команду • Wellbeing
-                  </span>
-                  <h2 className="font-serif text-2xl sm:text-[30px] font-normal text-slate-950 leading-snug group-hover:text-edelvin-blue transition-colors duration-300">
+                  <h2 className="font-serif text-2xl sm:text-[30px] font-light text-[#101215] leading-snug group-hover:text-[#9F7E42] transition-colors duration-300">
                     Підтримка, яку відчувають щодня
                   </h2>
-                  <p className="font-sans text-sm sm:text-[15px] text-slate-600 font-normal leading-relaxed">
+                  <p className="font-sans text-sm sm:text-[15px] text-slate-600 font-light leading-relaxed">
                     Воркбуки, щоденники вдячності та колоди МАК – теплий спосіб підтримати команду, зняти напругу й нагадати про турботу без зайвих слів.
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-2 text-xs font-sans font-semibold uppercase tracking-[0.18em] text-slate-950 group-hover:text-edelvin-blue transition-colors pt-4 border-t border-[#E8E2D7]">
+                <span className="inline-flex items-center gap-2 text-xs font-sans font-semibold uppercase tracking-[0.18em] text-[#101215] group-hover:text-[#9F7E42] transition-colors pt-4 border-t border-[#E8E2D7]">
                   <span>Підібрати набір для команди</span>
-                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </span>
               </div>
             </a>
@@ -385,32 +381,23 @@ export default function HomePage() {
             </div>
           </ScrollFadeIn>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <div className="border-t border-[#E8E2D7] divide-y divide-[#E8E2D7]">
             {CATALOG_CLUSTERS.map((cluster, idx) => (
-              <ScrollFadeIn key={cluster.id} delay={idx * 60}>
-                <div
-                  className="p-8 bg-white border border-slate-200 hover:border-slate-950 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between rounded-xs group h-full"
+              <ScrollFadeIn key={cluster.id} delay={idx * 40}>
+                <Link
+                  href={`/catalog#${cluster.id}`}
+                  className="group py-7 sm:py-9 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-baseline hover:bg-[#FAF8F4]/70 -mx-4 px-4 transition-colors duration-300"
                 >
-                  <div>
-                    <h3 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950 group-hover:text-edelvin-blue transition-colors">
-                      {cluster.title}
-                    </h3>
-
-                    <p className="text-sm sm:text-base text-slate-700 mt-3 font-normal leading-relaxed line-clamp-3">
-                      {cluster.description}
-                    </p>
-                  </div>
-
-                  <div className="mt-8 pt-4 border-t border-slate-100 flex items-center justify-end text-xs font-sans">
-                    <Link
-                      href={`/catalog#${cluster.id}`}
-                      className="text-slate-950 uppercase font-bold tracking-wider hover:text-edelvin-blue transition flex items-center gap-1.5 cursor-pointer"
-                    >
-                      <span>Переглянути</span>
-                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-                    </Link>
-                  </div>
-                </div>
+                  <h3 className="md:col-span-5 font-serif text-2xl sm:text-4xl font-light text-[#101215] group-hover:text-[#9F7E42] transition-colors">
+                    {cluster.title}
+                  </h3>
+                  <p className="md:col-span-5 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
+                    {cluster.description}
+                  </p>
+                  <span className="md:col-span-2 md:text-right font-sans text-xs font-semibold uppercase tracking-[0.18em] text-[#101215] group-hover:text-[#9F7E42] transition-colors">
+                    Переглянути
+                  </span>
+                </Link>
               </ScrollFadeIn>
             ))}
           </div>
@@ -454,23 +441,20 @@ export default function HomePage() {
             
             {/* Кейс 1: Представницька поліграфія та упаковка */}
             <ScrollFadeIn delay={0}>
-              <div className="space-y-4 group">
-                <div className="relative aspect-[4/3] bg-white overflow-hidden border border-slate-200 group-hover:border-slate-950 transition-colors rounded-xs shadow-xs">
+              <div className="space-y-5 group">
+                <div className="relative aspect-[4/3] bg-[#FAF8F4] overflow-hidden">
                   <Image
                     src="/images/products/stationery-mockup.jpg"
                     alt="Фірмова продукція та пакування Альфа і Омега"
                     fill
-                    className="object-cover group-hover:scale-108 transition-transform duration-700 ease-out"
+                    className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                   />
                 </div>
-                <div className="space-y-1.5">
-                  <span className="text-xs font-sans font-bold tracking-wider text-slate-400 uppercase block">
-                    Представницька поліграфія
-                  </span>
-                  <h4 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950 group-hover:text-edelvin-blue transition-colors">
+                <div className="space-y-2">
+                  <h4 className="font-serif text-2xl sm:text-3xl font-light text-[#101215] group-hover:text-[#9F7E42] transition-colors">
                     Фірмові пакети, коробки та розгортки
                   </h4>
-                  <p className="text-sm sm:text-base text-slate-700 font-normal leading-relaxed">
+                  <p className="text-sm sm:text-base text-slate-600 font-light leading-relaxed">
                     Преміальні крафтові пакети, жорсткі коробки з ложементом, гаряче тиснення золотою фольгою та персоналізовані welcome-набори.
                   </p>
                 </div>
@@ -479,23 +463,20 @@ export default function HomePage() {
 
             {/* Кейс 2: Промислова рулонна етикетка */}
             <ScrollFadeIn delay={80}>
-              <div className="space-y-4 group">
-                <div className="relative aspect-[4/3] bg-white overflow-hidden border border-slate-200 group-hover:border-slate-950 transition-colors rounded-xs shadow-xs">
+              <div className="space-y-5 group">
+                <div className="relative aspect-[4/3] bg-[#FAF8F4] overflow-hidden">
                   <Image
-                    src="/images/capabilities/polypropylene-roll-labels.jpg"
+                    src="/images/catalog/labels-roll-labels.jpg"
                     alt="Поліпропіленові рулонні етикетки для ліній розливу"
                     fill
-                    className="object-cover group-hover:scale-108 transition-transform duration-700 ease-out"
+                    className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                   />
                 </div>
-                <div className="space-y-1.5">
-                  <span className="text-xs font-sans font-bold tracking-wider text-slate-400 uppercase block">
-                    Серійне маркування SKU
-                  </span>
-                  <h4 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950 group-hover:text-edelvin-blue transition-colors">
+                <div className="space-y-2">
+                  <h4 className="font-serif text-2xl sm:text-3xl font-light text-[#101215] group-hover:text-[#9F7E42] transition-colors">
                     Рулонні етикетки для ліній розливу
                   </h4>
-                  <p className="text-sm sm:text-base text-slate-700 font-normal leading-relaxed">
+                  <p className="text-sm sm:text-base text-slate-600 font-light leading-relaxed">
                     AccurioLabel 400 + плотер Scorpio Vorey: нанесення на флакони, банки та пляшки. Стійкість до вологи, олій та стирання.
                   </p>
                 </div>
@@ -504,23 +485,20 @@ export default function HomePage() {
 
             {/* Кейс 3: Конструкторські коробки та розгортки */}
             <ScrollFadeIn delay={160}>
-              <div className="space-y-4 group">
-                <div className="relative aspect-[4/3] bg-white overflow-hidden border border-slate-200 group-hover:border-slate-950 transition-colors rounded-xs shadow-xs">
+              <div className="space-y-5 group">
+                <div className="relative aspect-[4/3] bg-[#FAF8F4] overflow-hidden">
                   <Image
-                    src="/images/capabilities/mockup-delivery-box.jpg"
+                    src="/images/branding/carton-dieline-packaging.jpg"
                     alt="Пакування та індивідуальні розгортки коробок"
                     fill
-                    className="object-cover group-hover:scale-108 transition-transform duration-700 ease-out"
+                    className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                   />
                 </div>
-                <div className="space-y-1.5">
-                  <span className="text-xs font-sans font-bold tracking-wider text-slate-400 uppercase block">
-                    Конструкторське пакування
-                  </span>
-                  <h4 className="font-serif text-2xl sm:text-3xl font-normal text-slate-950 group-hover:text-edelvin-blue transition-colors">
+                <div className="space-y-2">
+                  <h4 className="font-serif text-2xl sm:text-3xl font-light text-[#101215] group-hover:text-[#9F7E42] transition-colors">
                     Коробки з висічкою та розгортки
                   </h4>
-                  <p className="text-sm sm:text-base text-slate-700 font-normal leading-relaxed">
+                  <p className="text-sm sm:text-base text-slate-600 font-light leading-relaxed">
                     Конструкторська розробка геометрії коробок, вирубних штампів, ложементів та обгорток для надійного представлення продукту в ритейлі.
                   </p>
                 </div>
@@ -537,15 +515,10 @@ export default function HomePage() {
         <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           <ScrollFadeIn>
             <div className="flex flex-col md:flex-row justify-between items-baseline mb-12 pb-6 border-b border-[#E8E2D7] gap-4">
-              <div>
-                <span className="font-sans text-[11px] font-semibold tracking-[0.26em] text-edelvin-blue uppercase block mb-2">
-                  Ательє матеріалів та оздоблення
-                </span>
-                <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-slate-950 tracking-tight">
-                  Матеріали та тактильність
-                </h2>
-              </div>
-              <span className="text-sm sm:text-base text-slate-600 font-normal max-w-md">
+              <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-light text-[#101215] tracking-[-0.015em]">
+                Матеріали та тактильність
+              </h2>
+              <span className="text-sm sm:text-base text-slate-600 font-light max-w-md">
                 Відчуття дотику до паперу, оксамиту та фольги формує перше враження про ваш бренд.
               </span>
             </div>
@@ -584,23 +557,20 @@ export default function HomePage() {
             ].map((mat, idx) => (
               <ScrollFadeIn key={mat.title} delay={idx * 70}>
                 <Link href={mat.href} className="group block space-y-4">
-                  <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xs border border-[#E8E2D7] bg-white">
+                  <div className="relative aspect-[4/5] w-full overflow-hidden bg-white">
                     <Image
                       src={mat.image}
                       alt={mat.title}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                      className="object-cover group-hover:scale-[1.04] transition-transform duration-700 ease-out"
+                      className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                     />
                   </div>
                   <div className="space-y-1.5 pt-1">
-                    <span className="font-sans text-[10px] font-semibold tracking-[0.24em] text-edelvin-blue uppercase block">
-                      {mat.tag}
-                    </span>
-                    <h3 className="font-serif text-2xl font-normal text-slate-950 group-hover:text-edelvin-blue transition-colors duration-300">
+                    <h3 className="font-serif text-2xl font-light text-[#101215] group-hover:text-[#9F7E42] transition-colors duration-300">
                       {mat.title}
                     </h3>
-                    <p className="font-sans text-xs sm:text-sm text-slate-600 font-normal leading-relaxed">
+                    <p className="font-sans text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
                       {mat.desc}
                     </p>
                   </div>
