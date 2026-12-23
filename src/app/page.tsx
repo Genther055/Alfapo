@@ -133,8 +133,8 @@ export default function HomePage() {
       />
 
       {/* TRIPTYCH EDITORIAL HERO — inspired by Taste Skill (Haus August) */}
-      <section className="relative pt-20 sm:pt-24 bg-[#FAF6EE] text-[#1C1612] border-b border-[#E8E0D2] overflow-hidden">
-        <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[76vh] lg:min-h-[82vh]">
+      <section className="relative pt-[108px] sm:pt-[116px] bg-[#FAF6EE] text-[#1C1612] border-b border-[#E8E0D2] overflow-hidden">
+        <div className="grid grid-cols-1 lg:grid-cols-12 lg:h-[calc(100svh-116px)] lg:min-h-[580px] min-h-[76vh]">
           {/* Ліва фото-панель: Книги та оксамитова поліграфія */}
           <Link
             href="/shop"
