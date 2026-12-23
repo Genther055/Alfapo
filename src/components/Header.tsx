@@ -257,6 +257,7 @@ export default function Header() {
     { label: t.header.capabilities, href: "/capabilities" },
     { label: t.header.shop, href: "/shop" },
     { label: t.header.about, href: "/about" },
+    { label: "Блог", href: "/blog" },
   ];
 
   return (
@@ -588,6 +589,13 @@ export default function Header() {
                 className="block font-serif text-2xl text-slate-950 hover:text-edelvin-blue transition-colors"
               >
                 {t.header.about}
+              </Link>
+              <Link
+                href="/blog"
+                onClick={() => setMobileMenuOpen(false)}
+                className="block font-serif text-2xl text-slate-950 hover:text-edelvin-blue transition-colors"
+              >
+                Блог
               </Link>
               <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
                 <button
