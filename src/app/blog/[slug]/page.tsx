@@ -73,7 +73,7 @@ export default async function BlogPostPage({
           />
         </div>
 
-        <div className="max-w-2xl space-y-5 font-sans text-[15px] sm:text-base text-[#2E2822] leading-[1.78]">
+        <div className="w-full space-y-5 font-sans text-[15px] sm:text-base text-[#2E2822] leading-[1.78] text-justify">
           {post.paragraphs.map((p, idx) => (
             <p key={idx}>{p}</p>
           ))}
