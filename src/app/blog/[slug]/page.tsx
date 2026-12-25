@@ -36,7 +36,7 @@ export default async function BlogPostPage({
 
   return (
     <main className="min-h-screen bg-[#FAF8F4] text-[#1C1612]">
-      <article className="max-w-4xl mx-auto px-5 sm:px-8 pt-6 pb-20 sm:pt-10 sm:pb-28">
+      <article className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 pt-6 pb-20 sm:pt-10 sm:pb-28">
         <nav
           aria-label="Хлібні крихти"
           className="flex flex-wrap items-center gap-2 font-sans text-xs text-[#7A7063] mb-8"
@@ -71,13 +71,13 @@ export default async function BlogPostPage({
         </header>
 
         <figure className="mb-10 sm:mb-12">
-          <div className="relative w-full aspect-[4/3] sm:aspect-[16/10] bg-[#ECE5D8] overflow-hidden rounded-[2px] shadow-[0_18px_45px_-28px_rgba(28,22,18,0.45)]">
+          <div className="relative w-full aspect-[4/3] sm:aspect-[16/9] bg-[#ECE5D8] overflow-hidden rounded-[2px] shadow-[0_18px_45px_-28px_rgba(28,22,18,0.45)]">
             <Image
               src={post.image}
               alt={post.imageAlt}
               fill
               priority
-              sizes="(max-width: 896px) 100vw, 896px"
+              sizes="(max-width: 1280px) 100vw, 1280px"
               className="object-cover object-center"
             />
           </div>
