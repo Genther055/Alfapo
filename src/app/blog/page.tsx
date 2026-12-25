@@ -53,9 +53,13 @@ export default function BlogPage() {
                 </div>
 
                 <div className="md:col-span-7 flex flex-col justify-center">
-                  <h2 className="font-serif text-2xl sm:text-3xl lg:text-[34px] font-light leading-[1.2] text-[#1C1612] group-hover:text-[#9F7E42] transition-colors duration-300">
+                  <h2 className="font-serif text-2xl sm:text-3xl lg:text-[36px] font-medium leading-[1.16] text-[#1C1612] group-hover:text-[#9F7E42] transition-colors duration-300">
                     {post.title}
                   </h2>
+
+                  <p className="mt-4 font-serif text-lg sm:text-xl font-light leading-[1.4] text-[#5A5248]">
+                    {post.subtitle}...
+                  </p>
 
                   <div className="mt-5 flex items-center gap-6 font-sans text-xs text-[#6B6257]">
                     <span className="inline-flex items-center gap-1.5">

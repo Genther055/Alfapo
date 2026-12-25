@@ -2,6 +2,7 @@ export interface BlogPost {
   slug: string;
   date: string;
   title: string;
+  subtitle: string;
   excerpt: string;
   image: string;
   imageAlt: string;
@@ -12,7 +13,8 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "skarby-slova-2026",
     date: "25.12.2026",
-    title:
+    title: "Церемонія нагородження відзнакою «Скарби слова» 2026",
+    subtitle:
       "Справжні дива створюють авторські тексти, а ми лише додаємо до них папір і фарбу",
     excerpt:
       "Церемонія нагородження відзнакою «Скарби слова» 2026, яку організували ТОВ «Альфа і Омега» та ПП ТД «Едельвейс і К».",
