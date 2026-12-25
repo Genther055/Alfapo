@@ -1,88 +1,74 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
+import { Clock, ArrowRight } from "lucide-react";
+import { BLOG_POSTS } from "@/data/blogData";
 
 export const metadata: Metadata = {
   title: "Блог | Альфа і Омега",
   description: "Статті, новини та події друкарні й книгарні «Альфа і Омега».",
 };
 
-interface BlogPost {
-  slug: string;
-  date: string;
-  category: string;
-  title: string;
-  image: string;
-  imageAlt: string;
-  paragraphs: string[];
-}
-
-const BLOG_POSTS: BlogPost[] = [
-  {
-    slug: "skarby-slova-2026",
-    date: "25 грудня 2026",
-    category: "Події",
-    title:
-      "Справжні дива створюють авторські тексти, а ми лише додаємо до них папір і фарбу ✨",
-    image: "/images/blog/skarby-slova-2026.webp",
-    imageAlt:
-      "Церемонія нагородження відзнакою «Скарби слова» 2026 від ТОВ «Альфа і Омега» та ПП ТД «Едельвейс і К»",
-    paragraphs: [
-      "Зустріч, яка залишиться в серці кожного надовго. Саме так відбулася церемонія нагородження відзнакою «Скарби слова» 2026, яку організували ТОВ «Альфа і Омега» та ПП ТД «Едельвейс і К».",
-      "Це свято розпочалося з української традиції — гостей із запашним короваєм та теплими обіймами зустрічала директорка Торгового Дому «Альфа і Омега» Людмила Трофимчук. Від самої першої хвилини в залі панувала атмосфера вдячності, поваги та особливої книжкової магії.",
-      "У нашому колі зібралися неймовірні автори й партнери — люди, завдяки яким народжуються видання, що їх хочеться тримати в руках і дарувати близьким. Кожна ваша робота для нас була і залишається не просто замовленням чи тиражем, а спільною історією, якою ми щиро пишаємося!",
-      "Ми від усього серця віншували кожного лауреата, дякували за багаторічну співпрацю й довіру. Усі гості отримали заслужені відзнаки та подарункові сертифікати як наш внесок у їхні майбутні проєкти, а лідери в номінаціях отримали особливі подарунки.",
-      "Цей день промайнув на одному подиху — у вирі щирих оплесків, усмішок і теплих слів. Дякуємо кожному за слово, натхнення й любов до книги! Нехай у 2027-му на світ з’явиться ще більше ваших бестселерів, а ми будемо завжди поруч, щоб втілювати їх у життя.",
-    ],
-  },
-];
-
 export default function BlogPage() {
   return (
-    <main className="min-h-screen bg-[#FAF8F4] text-[#1C1612] px-6 sm:px-10 py-14 sm:py-20">
-      <div className="max-w-4xl mx-auto">
-        <header className="text-center mb-14 sm:mb-16">
-          <p className="font-sans text-xs uppercase tracking-[0.22em] text-[#9F7E42] mb-3">
-            Альфа і Омега
-          </p>
+    <main className="min-h-[75vh] bg-[#FAF8F4] text-[#1C1612]">
+      <div className="max-w-6xl mx-auto px-5 sm:px-8 pt-6 pb-16 sm:pt-8 sm:pb-24">
+        <nav
+          aria-label="Хлібні крихти"
+          className="flex items-center gap-2 font-sans text-xs text-[#7A7063] mb-6"
+        >
+          <Link href="/" className="hover:text-[#1C1612] transition-colors">
+            Головна
+          </Link>
+          <span className="text-[#C8BFA9]">/</span>
+          <span className="text-[#1C1612]">Блог</span>
+        </nav>
+
+        <div className="flex items-end justify-between border-b border-[#E4DCCD] pb-4 mb-8">
           <h1 className="font-serif text-4xl sm:text-5xl font-light tracking-tight">
             Блог
           </h1>
-        </header>
+          <span className="font-sans text-xs text-[#7A7063]">
+            {BLOG_POSTS.length}{" "}
+            {BLOG_POSTS.length === 1 ? "запис" : "записів"}
+          </span>
+        </div>
 
-        <div className="space-y-16">
+        <div className="divide-y divide-[#E4DCCD]">
           {BLOG_POSTS.map((post) => (
-            <article
-              key={post.slug}
-              className="bg-white border border-[#E8E0D2] overflow-hidden"
-            >
-              <div className="relative w-full aspect-[4/3] sm:aspect-[16/10] bg-[#1C1612]/5">
-                <Image
-                  src={post.image}
-                  alt={post.imageAlt}
-                  fill
-                  priority
-                  sizes="(max-width: 896px) 100vw, 896px"
-                  className="object-cover object-center"
-                />
-              </div>
-
-              <div className="p-7 sm:p-12">
-                <div className="flex items-center gap-3 font-sans text-xs uppercase tracking-[0.18em] text-[#9F7E42] mb-4">
-                  <span>{post.category}</span>
-                  <span className="text-[#D8CEBE]">•</span>
-                  <span className="text-[#7A7063]">{post.date}</span>
+            <article key={post.slug} className="py-7 sm:py-9 first:pt-2">
+              <Link
+                href={`/blog/${post.slug}`}
+                className="group grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-9 items-center"
+              >
+                <div className="md:col-span-5 relative aspect-[4/3] overflow-hidden bg-[#ECE5D8]">
+                  <Image
+                    src={post.image}
+                    alt={post.imageAlt}
+                    fill
+                    priority
+                    sizes="(max-width: 768px) 100vw, 440px"
+                    className="object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out"
+                  />
                 </div>
 
-                <h2 className="font-serif text-2xl sm:text-4xl font-light leading-snug text-[#1C1612] mb-7">
-                  {post.title}
-                </h2>
+                <div className="md:col-span-7 flex flex-col justify-center">
+                  <h2 className="font-serif text-2xl sm:text-3xl lg:text-[34px] font-light leading-[1.2] text-[#1C1612] group-hover:text-[#9F7E42] transition-colors duration-300">
+                    {post.title}
+                  </h2>
 
-                <div className="space-y-5 font-sans text-sm sm:text-base text-[#3E3730] leading-relaxed">
-                  {post.paragraphs.map((p, idx) => (
-                    <p key={idx}>{p}</p>
-                  ))}
+                  <div className="mt-5 flex items-center gap-6 font-sans text-xs text-[#6B6257]">
+                    <span className="inline-flex items-center gap-1.5">
+                      <Clock className="w-3.5 h-3.5 text-[#9F7E42]" />
+                      {post.date}
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 uppercase tracking-[0.14em] text-[#1C1612] group-hover:text-[#9F7E42] transition-colors">
+                      Читати
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                    </span>
+                  </div>
                 </div>
-              </div>
+              </Link>
             </article>
           ))}
         </div>
