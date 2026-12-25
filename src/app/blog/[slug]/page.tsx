@@ -103,7 +103,7 @@ export default async function BlogPostPage({
             ))}
           </div>
 
-          <div className="mt-12 pt-7 border-t border-[#EFE8DA] flex items-center justify-between gap-4">
+          <div className="mt-12 pt-7 border-t border-[#EFE8DA]">
             <Link
               href="/blog"
               className="inline-flex items-center gap-2 font-sans text-xs font-medium uppercase tracking-[0.16em] text-[#1C1612] hover:text-[#9F7E42] transition-colors"
@@ -111,9 +111,6 @@ export default async function BlogPostPage({
               <ArrowLeft className="w-3.5 h-3.5" />
               Усі записи блогу
             </Link>
-            <span className="font-serif text-lg text-[#C8A962]" aria-hidden="true">
-              ✦
-            </span>
           </div>
         </div>
       </article>
