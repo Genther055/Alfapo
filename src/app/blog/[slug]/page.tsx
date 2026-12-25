@@ -53,8 +53,13 @@ export default async function BlogPostPage({
         </nav>
 
         <header className="mb-8">
-          <h1 className="font-serif text-3xl sm:text-5xl font-light leading-[1.15] text-[#1C1612] mb-4">
-            {post.title}
+          <h1 className="font-serif text-3xl sm:text-[42px] lg:text-5xl font-light leading-[1.15] text-[#1C1612] mb-4">
+            {post.title.replace(" відзнакою ", "\u00A0відзнакою\n").split("\n").map((line, i, arr) => (
+              <span key={i}>
+                {line}
+                {i < arr.length - 1 && <br />}
+              </span>
+            ))}
           </h1>
           <div className="inline-flex items-center gap-1.5 font-sans text-xs text-[#6B6257]">
             <Clock className="w-3.5 h-3.5 text-[#9F7E42]" />
@@ -74,7 +79,7 @@ export default async function BlogPostPage({
         </div>
 
         <div className="w-full space-y-5 font-sans text-[15px] sm:text-base text-[#2E2822] leading-[1.78] text-justify">
-          <p className="font-serif text-xl sm:text-2xl font-light leading-snug text-[#1C1612] text-left mb-2">
+          <p className="font-serif text-2xl sm:text-3xl font-semibold leading-snug text-[#1C1612] text-left mb-3">
             {post.subtitle}
           </p>
           {post.paragraphs.map((p, idx) => (
