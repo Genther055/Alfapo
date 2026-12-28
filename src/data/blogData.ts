@@ -11,6 +11,21 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "malenka-knyzhka-dlya-velykykh-pochuttiv",
+    date: "28.12.2026",
+    title: "Маленька книжка для великих почуттів",
+    subtitle: "Ваші слова кохання в оправі тихої розкоші.",
+    excerpt:
+      "Уяви, що всі твої почуття до коханої людини можна помістити на долоні. Преміум-антистрес, який не сплутаєш із мас-маркетом.",
+    image: "/images/blog/malenka-knyzhka-dlya-velykykh-pochuttiv.jpg",
+    imageAlt:
+      "Маленька червона оксамитова книжка з золотим тисненням птаха та металевими кутиками",
+    paragraphs: [
+      "Уяви, що всі твої почуття до коханої людини можна помістити на долоні.",
+      "Преміум-антистрес, який не сплутаєш із мас-маркетом.",
+    ],
+  },
+  {
     slug: "rozkish-pershoho-vrazhennya",
     date: "28.12.2026",
     title: "Розкіш починається ще до того, як ви відкриєте",
