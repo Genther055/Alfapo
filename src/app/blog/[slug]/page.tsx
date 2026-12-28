@@ -70,14 +70,14 @@ export default async function BlogPostPage({
           </h1>
         </header>
 
-        <figure className="mb-10 sm:mb-12">
+        <figure className="mb-10 sm:mb-12 md:max-w-[720px] mx-auto">
           <div className="relative w-full aspect-[4/3] sm:aspect-[16/9] bg-[#ECE5D8] overflow-hidden rounded-[2px] shadow-[0_18px_45px_-28px_rgba(28,22,18,0.45)]">
             <Image
               src={post.image}
               alt={post.imageAlt}
               fill
               priority
-              sizes="(max-width: 1280px) 100vw, 1280px"
+              sizes="(max-width: 768px) 100vw, 720px"
               className="object-cover object-center"
             />
           </div>
