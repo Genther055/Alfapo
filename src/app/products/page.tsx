@@ -1057,7 +1057,7 @@ export default function ProductsPage() {
               {cat.products.map((item) => (
                 <div
                   key={item.id}
-                  className="bg-white border border-slate-200 rounded-sm p-6 sm:p-8 flex flex-col justify-between hover:border-slate-950 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+                  className={`bg-white border border-slate-200 rounded-sm p-6 sm:p-8 flex flex-col justify-between hover:border-[#C8A962] hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group ${!item.images || item.images.length <= 1 ? "border-t-2 border-t-[#C8A962]/70" : ""}`}
                 >
                   <div className="space-y-4">
                     {/* Карусель реальних фото (для календарів тощо) */}
