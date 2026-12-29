@@ -33,7 +33,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     department: "leadership",
     experience: "19 років досвіду",
     bio: "Експерт з технологій додрукарської підготовки (Pre-press), профілювання кольору за стандартом ISO 12647 та підбору матеріалів під складні B2B-тиражі.",
-    image: "/images/team/team-office.jpg",
+    image: "",
   },
 
   // 2. Офсетний та цифровий друк (Manufacturing)
@@ -44,7 +44,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     department: "press",
     experience: "16 років у цифровому друці",
     bio: "Майстер промислового цифрового комплексу Konica Minolta AccurioPress C7090. Спеціалізується на прецизійному друці на щільних крейдованих та дизайнерських картонах із калібруванням системи IQ-501.",
-    image: "/images/cases/fest-limited-edition.jpg",
+    image: "",
   },
   {
     id: "digital-lead",
@@ -62,7 +62,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     department: "press",
     experience: "9 років досвіду",
     bio: "Керує плотерними лініями інтер'єрного друку Mimaki: друк на полотні (холсті), литому банері 510 г/м², самоклейних плівках та плотерній контурній порізці стікерів.",
-    image: "/images/cases/luxury-resort-navigation.jpg",
+    image: "",
   },
 
   // 3. Палітурна мануфактура (Operations)
@@ -73,7 +73,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     department: "bindery",
     experience: "21 рік досвіду",
     bio: "Експерт у виготовленні елітних книг у твердій палітурці: ручне та автоматичне ниткошвейне скріплення блоків, кругляння корінця, вклеювання лясе та тиснення фольгою Kurz.",
-    image: "/images/cases/luxury-restaurant-menu.jpg",
+    image: "",
   },
   {
     id: "postpress-finisher",
@@ -82,7 +82,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     department: "bindery",
     experience: "14 років досвіду",
     bio: "Здійснює рельєфне конгревне тиснення, гаряче нанесення золота та срібла, а також точну фігурну висічку коробок, упаковки та презентаційних папок з кишенею.",
-    image: "/images/cases/luxury-boutique-souvenirs.jpg",
+    image: "",
   },
   {
     id: "pur-binding-operator",
@@ -91,7 +91,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     department: "bindery",
     experience: "12 років досвіду",
     bio: "Відповідає за виготовлення каталогів, звітів та книг у м'якій обкладинці з поліуретановим клеєм, який гарантує вільне розгортання видання на 180° без випадання сторінок.",
-    image: "/images/cases/kids-books-games.jpg",
+    image: "",
   },
 
   // 4. Клієнтський менеджмент та логістика (Sales)
@@ -102,7 +102,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     department: "service",
     experience: "10 років у компанії",
     bio: "Супровід корпоративних клієнтів: укладання річних договорів, взаємодія з казначейськими рахунками, тендерна документація та контроль термінів здачі тиражів.",
-    image: "/images/team/team-office.jpg",
+    image: "",
   },
   {
     id: "logistics-head",

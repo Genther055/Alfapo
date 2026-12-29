@@ -353,9 +353,9 @@ export default function AboutPage() {
                 <div className="lg:col-span-6 order-2 lg:order-1">
                   <ScrollParallaxImage
                     images={[
-                      "/images/products/stationery-mockup.jpg",
-                      "/images/catalog/promo-flyers.jpg",
-                      "/images/catalog/corp-envelopes.jpg",
+                      "",
+                      "",
+                      "",
                     ]}
                     alt="Фірмова поліграфічна продукція ТОВ «Альфа і Омега»"
                   />
@@ -406,7 +406,7 @@ export default function AboutPage() {
                   <ScrollParallaxImage
                     images={[
                       "/images/shop/books/kornii-shelf-banner.webp",
-                      "/images/book/image2.png",
+                      "",
                       "/images/calendars/calendar-9-flip.jpg",
                     ]}
                     alt="Зразки твердої палітурки 7БЦ та фірмових видань"
@@ -594,7 +594,7 @@ export default function AboutPage() {
                         },
                         {
                           type: "image",
-                          src: "/images/catalog/labels-roll-labels.jpg",
+                          src: "",
                           alt: "Поліпропіленові та харчові рулонні етикетки Альфа і Омега",
                         },
                         {
@@ -605,7 +605,7 @@ export default function AboutPage() {
                         },
                         {
                           type: "image",
-                          src: "/images/book/image2.png",
+                          src: "",
                           alt: "Каталоги, журнали та корпоративна поліграфія Альфа і Омега",
                         },
                         {
@@ -712,10 +712,10 @@ export default function AboutPage() {
               const productImages = [
                 "/images/shop/books/kornii-shelf-banner.webp",
                 "/images/shop/books/kornii-5.webp",
-                "/images/catalog/labels-roll-labels.jpg",
-                "/images/catalog/promo-flyers.jpg",
+                "",
+                "",
                 "/images/shop/polygraphy/poly-091.webp",
-                "/images/catalog/large-signage.jpg",
+                "",
               ];
               const productLinks = [
                 "/catalog/hardcover-books",

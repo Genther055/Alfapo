@@ -18,7 +18,7 @@ export default function ProductImageGallery({
   compact = false,
 }: ProductImageGalleryProps) {
   const [activeIdx, setActiveIdx] = useState(0);
-  const slides = images.length > 0 ? images : ["/images/branding/alfa-omega-showcase.jpg"];
+  const slides = images.length > 0 ? images : [""];
   const isGallery = slides.length > 1;
 
   const prev = (e: React.MouseEvent) => {

@@ -61,9 +61,9 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     subtitle: "Швидкий та бездоганний цифровий друк",
     leadText:
       "Високоточний повноколірний друк ділових матеріалів, презентацій та комерційної документації на промислових машинах Konica Minolta. Чіткість найдрібніших шрифтів, насичені відтінки та видача готових накладів від 24 годин.",
-    bannerImage: "/images/products/stationery-mockup.jpg",
+    bannerImage: "",
     videoSrc: "/videos/production/luxury-notebooks-planners.mp4",
-    posterSrc: "/images/catalog/promo-business-cards.jpg",
+    posterSrc: "",
     badge: "Терміново від 24 год",
     processName: "Друк Konica Minolta AccurioPress",
     products: [
@@ -77,7 +77,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення", val: "Золото, срібло, оксамитова ламінація" },
           { label: "Термін", val: "Від 1 робочого дня" },
         ],
-        image: "/images/products/stationery-mockup.jpg",
+        image: "",
         badge: "Хіт замовлень",
       },
       {
@@ -90,7 +90,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Папір", val: "Офсетний 80–120 г/м², льон, верже" },
           { label: "Друк", val: "Повноколірний 4+0 або 4+4" },
         ],
-        image: "/images/branding/alfa-omega-showcase.jpg",
+        image: "",
       },
       {
         id: "flyers-leaflets",
@@ -102,7 +102,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Папір", val: "Крейдований глянець/мат 130–250 г/м²" },
           { label: "Обробка", val: "Прецизійне бігування та фальцювання" },
         ],
-        image: "/images/cases/fest-takeaway-kit.jpg",
+        image: "",
       },
       {
         id: "presentation-materials",
@@ -114,7 +114,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення", val: "Матова ламінація, скоба або пружина" },
           { label: "Наклад", val: "Від 10 примірників" },
         ],
-        image: "/images/branding/alfa-omega-showcase.jpg",
+        image: "",
       },
       {
         id: "banking-operations-blanks",
@@ -126,7 +126,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Друк", val: "1+0, 1+1, 4+0 або 4+4 з нумерацією" },
           { label: "Застосування", val: "Операційні каси, банківські відділення, логістика" },
         ],
-        image: "/images/products/stationery-mockup.jpg",
+        image: "",
         badge: "Діловий документообіг",
       },
       {
@@ -150,9 +150,9 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     subtitle: "Представницькі матеріали, що підкреслюють статус компанії",
     leadText:
       "Фірмові папки для документів, презентаційні каталоги продукції, корпоративні блокноти та настільні планінги. Створюємо набори для виставок, семінарів та партнерів.",
-    bannerImage: "/images/branding/alfa-omega-showcase.jpg",
+    bannerImage: "",
     videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
-    posterSrc: "/images/book/image2.png",
+    posterSrc: "",
     badge: "Іміджевий стандарт",
     processName: "Офсетний комплекс Dominant: листова подача",
     products: [
@@ -166,7 +166,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення", val: "Soft-Touch ламінація, золота фольга Kurz" },
           { label: "Товщина корінця", val: "0 мм (тонкі) або 5–10 мм (ємні)" },
         ],
-        image: "/images/branding/alfa-omega-showcase.jpg",
+        image: "",
         badge: "Обов'язково для переговорів",
       },
       {
@@ -179,7 +179,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Скріплення", val: "Пружина біла, чорна, срібло або золото" },
           { label: "Додатково", val: "Перфорація сторінок для легкого відриву" },
         ],
-        image: "/images/cases/gift-box-cards.jpg",
+        image: "",
       },
       {
         id: "catalogs-brochures",
@@ -203,7 +203,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Друк блоку", val: "1+0, 2+0 або повноколірний логотип" },
           { label: "Упаковка", val: "Термозбіжна плівка або брендований бокс" },
         ],
-        image: "/images/products/stationery-mockup.jpg",
+        image: "",
       },
       {
         id: "hangers-collection",
@@ -215,7 +215,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Матеріал", val: "Крейдований картон 350 г/м², Soft-Touch" },
           { label: "Оздоблення", val: "Контурне вирубування, тиснення фольгою" },
         ],
-        image: "/images/labels/label-kvass.jpg",
+        image: "",
         badge: "Вирубні хенгери",
       },
       {
@@ -228,7 +228,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Кріплення", val: "Двосторонній посилений скотч 3M" },
           { label: "Форма", val: "Кругла, овальна або довільна за штампом" },
         ],
-        image: "/images/branding/packaging-mockup-line.jpg",
+        image: "",
       },
     ],
   },
@@ -238,7 +238,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     subtitle: "Серійні бланки, самокопіювальні комплекти та реєстри",
     leadText:
       "Офіційні бланки суворої звітності, багатошарові самокопіювальні комплекти для логістики й складів, квитанції з захисною нумерацією та книги реєстрації наказів у відповідності до державних стандартів діловодства.",
-    bannerImage: "/images/cases/luxury-hospitality.jpg",
+    bannerImage: "",
     videoSrc: "/videos/production/hardcover-bookbinding-7bc.mp4",
     posterSrc: "/images/shop/polygraphy/poly-106.webp",
     badge: "Звітність за ДСТУ",
@@ -254,7 +254,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Скріплення", val: "Спеціальний мікроклей у блоки по 50/100 комплектів" },
           { label: "Опції", val: "Наскрізна нумерація, відривна перфорація" },
         ],
-        image: "/images/products/stationery-mockup.jpg",
+        image: "",
       },
       {
         id: "receipt-books",
@@ -266,7 +266,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Корінець", val: "Проклеєний або прошитий міцною скобою" },
           { label: "Захист", val: "Захисні фонові сітки проти підробок" },
         ],
-        image: "/images/cases/fest-takeaway-kit.jpg",
+        image: "",
       },
       {
         id: "registers-dstu",
@@ -290,7 +290,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Товщина корінця", val: "40 мм, 60 мм або 80 мм" },
           { label: "Обтяжка", val: "Ламінований повноколірний лайнер або бумвініл" },
         ],
-        image: "/images/branding/alfa-omega-showcase.jpg",
+        image: "",
       },
       {
         id: "badges-lanyards-corp",
@@ -302,7 +302,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Матеріали", val: "Акрил, дерево, метал або прозорий м'який пластик" },
           { label: "Термін виготовлення", val: "2–4 робочих дні" },
         ],
-        image: "/images/branding/alfa-omega-showcase.jpg",
+        image: "",
       },
       {
         id: "stamps-trodat-colop",
@@ -314,7 +314,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Захист", val: "Мікрошрифт, танкірні захисні сітки" },
           { label: "Термін", val: "Від 2 годин до 1 дня" },
         ],
-        image: "/images/history/history-photo-1.jpg",
+        image: "",
       },
       {
         id: "official-record-docs",
@@ -326,7 +326,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Внутрішній блок", val: "Офсет 80–100 г/м² з захисною сіткою" },
           { label: "Наклади", val: "Від 20 до 5 000+ штук" },
         ],
-        image: "/images/shop/registry-book.jpg",
+        image: "",
       },
     ],
   },
@@ -365,7 +365,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Обкладинка", val: "Картон 250–350 г/м² з бігуванням під відкривання" },
           { label: "Ламінація", val: "Матова, глянцева або оксамитова Soft-Touch" },
         ],
-        image: "/images/cases/kids-books-games.jpg",
+        image: "",
       },
       {
         id: "wire-o-binding",
@@ -401,7 +401,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Формати", val: "А4 альбомний/книжковий, А5" },
           { label: "Тиражі", val: "Від 1 примірника до великих партій" },
         ],
-        image: "/images/shop/registry-book.jpg",
+        image: "",
         badge: "Держстандарт діловодства",
       },
       {
@@ -414,7 +414,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Обсяг", val: "Від 8 до 64 сторінок" },
           { label: "Сумісність", val: "Будь-які папки з 2 або 4 кільцями" },
         ],
-        image: "/images/branding/alfa-omega-showcase.jpg",
+        image: "",
       },
     ],
   },
@@ -424,9 +424,9 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     subtitle: "Воркбуки, колоди карт МАК та трекери станів",
     leadText:
       "Особливий напрямок мануфактури: випуск делікатних видань для психологів, коучів, центрів ментального здоров'я та корпоративного well-being. Приємні на дотик папери, надихаюча естетика, колоди карт у жорстких подарункових футлярах.",
-    bannerImage: "/images/products/wellness-cards-mockup.jpg",
+    bannerImage: "",
     videoSrc: "/videos/production/luxury-notebooks-planners.mp4",
-    posterSrc: "/images/products/alfa-omega-mac-cards.jpg",
+    posterSrc: "",
     badge: "Well-being напрямок",
     processName: "Повноколірний друк воркбуків та щоденників",
     products: [
@@ -440,7 +440,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Папір блоку", val: "Шляхетний кремовий Munken Print / Pure 130 г/м²" },
           { label: "Оздоблення", val: "Золоте тиснення, заокруглення кутів, гумка-фіксатор" },
         ],
-        image: "/images/products/wellness-cards-mockup.jpg",
+        image: "",
         badge: "Тренд року",
       },
       {
@@ -453,7 +453,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Кількість у колоді", val: "Від 30 до 120 карт" },
           { label: "Упаковка", val: "Тверда подарункова коробка кришка-дно або пенал з магнітом" },
         ],
-        image: "/images/products/wellness-cards-mockup.jpg",
+        image: "",
       },
       {
         id: "gratitude-journals",
@@ -465,7 +465,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Блок", val: "192 або 240 сторінок із нумерацією та змістом" },
           { label: "Опції", val: "Внутрішня кишенька на задньому форзаці під наліпки" },
         ],
-        image: "/images/cases/gift-box-cards.jpg",
+        image: "",
       },
       {
         id: "resilience-leaflets",
@@ -477,7 +477,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Покриття", val: "Щільна антибактеріальна або матова ламінація" },
           { label: "Наклади", val: "Від 100 шт. для корпоративних програм" },
         ],
-        image: "/images/products/wellness-cards-mockup.jpg",
+        image: "",
       },
       {
         id: "rest-zone-posters",
@@ -489,7 +489,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Друк", val: "Галерейний пігментний друк 1440 DPI" },
           { label: "Оформлення", val: "Можливість монтажу в алюмінієві або дерев'яні рамки" },
         ],
-        image: "/images/products/wellness-cards-mockup.jpg",
+        image: "",
         badge: "Wellbeing у офісі",
       },
       {
@@ -502,7 +502,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення", val: "Тиснення кольоровою фольгою, Soft-Touch" },
           { label: "Упаковка", val: "Крафтові конверти або фірмовий бокс" },
         ],
-        image: "/images/cases/gift-box-cards.jpg",
+        image: "",
       },
       {
         id: "bookmarks-quotes",
@@ -514,7 +514,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Матеріал", val: "Крейдований 350 г/м² або еко-крафт" },
           { label: "Додатково", val: "Вибірковий лак на цитатах, скруглені кути" },
         ],
-        image: "/images/products/wellness-cards-mockup.jpg",
+        image: "",
       },
     ],
   },
@@ -589,7 +589,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Покриття", val: "Глянцева гаряча ламінація (висока жорсткість)" },
           { label: "Тиражі", val: "Від 500 до 50 000+ штук" },
         ],
-        image: "/images/products/stationery-mockup.jpg",
+        image: "",
       },
     ],
   },
@@ -599,9 +599,9 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     subtitle: "Рулонний друк Konica Minolta AccurioLabel 400 та фігурна висічка",
     leadText:
       "Повний цикл виготовлення самоклейної маркувальної продукції: рулонна етикетка для автоматичних ліній розливу, стікерпаки з надсічкою Kiss-Cut, коробки зі щільного мікрогофрокартону та брендовані крафтові пакети з золотим тисненням.",
-    bannerImage: "/images/capabilities/polypropylene-roll-labels.jpg",
+    bannerImage: "",
     videoSrc: "/videos/production/rigid-boxes-packaging.mp4",
-    posterSrc: "/images/catalog/labels-roll-labels.jpg",
+    posterSrc: "",
     badge: "Власна лінія Konica Minolta",
     processName: "Контурна висічка етикетки Scorpio Vorey",
     products: [
@@ -615,7 +615,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Клеї", val: "Стандартний акрил, посилений каучук, знімний" },
           { label: "Фініш", val: "Лакування, ламінація, фігурна плотерна висічка" },
         ],
-        image: "/images/capabilities/polypropylene-roll-labels.jpg",
+        image: "",
         badge: "Промисловий сектор",
       },
       {
@@ -628,7 +628,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Форма наліпки", val: "Кругла, овальна, складна фігурна за вашим векторним контуром" },
           { label: "Особливості", val: "Можливість друку білим кольором на прозорій плівці" },
         ],
-        image: "/images/cases/fest-limited-edition.jpg",
+        image: "",
       },
       {
         id: "carton-boxes",
@@ -640,7 +640,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення", val: "Повноколір, Soft-Touch, вибірковий УФ-лак, віконця з вклейкою плівки" },
           { label: "Наклади", val: "Від пробних 100 шт. до серійних партій" },
         ],
-        image: "/images/capabilities/mockup-pharma-box.jpg",
+        image: "",
       },
       {
         id: "paper-bags",
@@ -652,7 +652,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Ручки", val: "Шнур поліпропіленовий 5 мм, атласна стрічка, репсова тасьма" },
           { label: "Міцність", val: "Витримує вантаж до 5–7 кг" },
         ],
-        image: "/images/branding/alfa-omega-showcase.jpg",
+        image: "",
       },
       {
         id: "shubers-packaging",
@@ -664,7 +664,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення", val: "Soft-Touch ламінація, тиснення фольгою Kurz, вибірковий УФ-лак" },
           { label: "Застосування", val: "Подарункові бокси, текстиль, сувеніри, посуд" },
         ],
-        image: "/images/branding/packaging-mockup-line.jpg",
+        image: "",
         badge: "Преміум пакування",
       },
       {
@@ -677,7 +677,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Розміри", val: "30×20, 40×25, 58×40, 58×60, 100×100, 100×150 мм (Нова Пошта)" },
           { label: "Втулка", val: "25 мм, 40 мм або 76 мм під промислові та настільні принтери" },
         ],
-        image: "/images/shop/paper-reams.jpg",
+        image: "",
       },
     ],
   },
@@ -687,7 +687,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     subtitle: "Тактильний преміум: ламінація Soft-Touch, фольга Kurz та вибірковий лак",
     leadText:
       "Фінішне оздоблення, що перетворює звичайний відбиток на витвір поліграфічного мистецтва. Прецизійне гаряче тиснення золотою фольгою преміум-серій Kurz, об'ємні 3D-лаки, фігурна висічка штанцформами та бігування без заламування фарби.",
-    bannerImage: "/images/branding/spirits-gold-foil.png",
+    bannerImage: "",
     videoSrc: "/videos/production/rigid-boxes-packaging.mp4",
     posterSrc: "/images/cart-editorial.jpg",
     badge: "Німецька фольга Kurz",
@@ -703,7 +703,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Типи тиснення", val: "Плоске гаряче, сліпе блінтове (вдавлене), конгревне (випуклий рельєф)" },
           { label: "Точність", val: "Позиціонування відтиску ±0.1 мм" },
         ],
-        image: "/images/branding/spirits-gold-foil.png",
+        image: "",
         badge: "Ексклюзивне оздоблення",
       },
       {
@@ -728,7 +728,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Формат аркуша", val: "До формату B2 (500×700 мм)" },
           { label: "Точність збігу", val: "Прецизійне оптичне позиціонування" },
         ],
-        image: "/images/capabilities/mockup-craft-distillery.jpg",
+        image: "",
       },
       {
         id: "custom-die-cutting",
@@ -740,7 +740,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Опції", val: "Одночасне бігування та перфорація ліній відриву" },
           { label: "Швидкість", val: "Цифрова порізка одиничних зразків без виготовлення штампу" },
         ],
-        image: "/images/branding/carton-dieline-packaging.jpg",
+        image: "",
       },
     ],
   },
@@ -750,9 +750,9 @@ const CATEGORIES_DATA: CategorySectionData[] = [
     subtitle: "Фірмові ручки з нанесенням та металеві брелоки з лазерним гравіюванням",
     leadText:
       "Практичні та довговічні сувеніри з вашою фірмовою символікою. Комплектуємо подарункові набори разом із щоденниками та діловою поліграфією для партнерів, виставок та співробітників.",
-    bannerImage: "/images/capabilities/mockup-delivery-box.jpg",
+    bannerImage: "",
     videoSrc: "/videos/production/rigid-boxes-packaging.mp4",
-    posterSrc: "/images/catalog/spec-souvenirs.jpg",
+    posterSrc: "",
     badge: "Брендований мерч",
     processName: "Каширування та збирання преміум-коробок",
     products: [
@@ -766,7 +766,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Кольори корпусу", val: "Чорний, синій, срібний, білий, корпоративні кольори" },
           { label: "Стрижень", val: "Синій або чорний гелевий / масляний" },
         ],
-        image: "/images/products/stationery-mockup.jpg",
+        image: "",
       },
       {
         id: "metal-keychains-engraved",
@@ -778,7 +778,7 @@ const CATEGORIES_DATA: CategorySectionData[] = [
           { label: "Оздоблення", val: "Глибоке лазерне гравіювання або заливка міцною кольоровою емаллю" },
           { label: "Кріплення", val: "Посилене кільце з ланцюжком або карабін" },
         ],
-        image: "/images/capabilities/mockup-delivery-box.jpg",
+        image: "",
       },
     ],
   },
@@ -1134,7 +1134,7 @@ export default function ProductsPage() {
       {/* 4. ВІДЕО-БЛОК ВИРОБНИЦТВА (ТЕМНО-СИНІЙ АКЦЕНТ) */}
       <FullWidthVideoSection
         videoSrc="/videos/production/rigid-boxes-packaging.mp4"
-        posterSrc="/images/products/alfa-omega-rigid-box.jpg"
+        posterSrc=""
         title="Промислове виробництво та обробка у Вінниці"
         description="Комплекс промислового обладнання для цифрового й офсетного друку, фінішні плотери, ниткошвейні комплекси та потужна гільйотинна порізка."
       />

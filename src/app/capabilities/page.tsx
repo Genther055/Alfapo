@@ -444,13 +444,13 @@ export default function CapabilitiesPage() {
             {/* Зразки продукції з паралакс-ефектом та збільшенням */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
               <ScrollParallaxCard
-                src="/images/capabilities/polypropylene-roll-labels.jpg"
+                src=""
                 alt="Поліпропіленова етикетка для флаконів"
                 title="Поліпропіленова етикетка для флаконів"
                 sub="Вологостійка поліпропіленова основа • Стійкий друк"
               />
               <ScrollParallaxCard
-                src="/images/capabilities/mockup-craft-distillery.jpg"
+                src=""
                 alt="Фігурна етикетка для дистилерії"
                 title="Фігурна етикетка для дистилерії"
                 sub="Кругова контурна висічка • Крафтовий стиль"
@@ -462,7 +462,7 @@ export default function CapabilitiesPage() {
                 sub="Стійкість до конденсату та низьких температур"
               />
               <ScrollParallaxCard
-                src="/images/capabilities/mockup-seafood-gourmet.jpg"
+                src=""
                 alt="Етикетка для рибної продукції"
                 title="Етикетка для рибної продукції"
                 sub="Стійкість до жирів, розсолів та вологи"
@@ -543,21 +543,21 @@ export default function CapabilitiesPage() {
                 aspect="aspect-[4/3]"
               />
               <ScrollParallaxCard
-                src="/images/branding/cosmetics-natural-line.jpg"
+                src=""
                 alt="Комплексна лінійка для косметики"
                 title="Комплексна лінійка для косметики"
                 sub="Флакони, баночки, тубуси та коробки з ложементом"
                 aspect="aspect-[4/3]"
               />
               <ScrollParallaxCard
-                src="/images/branding/coffee-black-label.jpg"
+                src=""
                 alt="Етикетки для фольгованих пакетів"
                 title="Етикетки для фольгованих пакетів"
                 sub="Диференціація сортів у серійній лінійці з тисненням"
                 aspect="aspect-[4/3]"
               />
               <ScrollParallaxCard
-                src="/images/capabilities/mockup-bakery-patisserie.jpg"
+                src=""
                 alt="Кондитерська фігурна висічка"
                 title="Кондитерська фігурна висічка"
                 sub="Складна геометрія для коробок та упаковок"
@@ -616,25 +616,25 @@ export default function CapabilitiesPage() {
             {/* Зразки продукції */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
               <ScrollParallaxCard
-                src="/images/catalog/showcase-polypropylene.jpg"
+                src=""
                 alt="Поліпропіленова самоклейна етикетка"
                 title="Поліпропіленова самоклейна етикетка"
                 sub="Біла та прозора плівка • Рулонна висічка"
               />
               <ScrollParallaxCard
-                src="/images/branding/craft-beverage-bottles.jpg"
+                src=""
                 alt="Фігурна етикетка для напоїв"
                 title="Фігурна етикетка для напоїв"
                 sub="Складний висічний контур • Живе бродіння"
               />
               <ScrollParallaxCard
-                src="/images/branding/spirits-gold-foil.png"
+                src=""
                 alt="Класична гравірована етикетка"
                 title="Класична гравірована етикетка"
                 sub="Прецизійна передача півтонів для напоїв"
               />
               <ScrollParallaxCard
-                src="/images/labels/label-kvass.jpg"
+                src=""
                 alt="Етикетка для натуральних напоїв"
                 title="Етикетка для натуральних напоїв"
                 sub="Крафтова основа • Пастельна гама"
@@ -688,25 +688,25 @@ export default function CapabilitiesPage() {
             {/* Зразки продукції */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
               <ScrollParallaxCard
-                src="/images/capabilities/mockup-delivery-box.jpg"
+                src=""
                 alt="Стікери для доставки та пакування"
                 title="Стікери для доставки та пакування"
                 sub="QR-код для переходу в онлайн-замовлення"
               />
               <ScrollParallaxCard
-                src="/images/capabilities/mockup-organic-produce.jpg"
+                src=""
                 alt="Етикетка для свіжої агропродукції"
                 title="Етикетка для свіжої агропродукції"
                 sub="Стійкість до вологи в холодильних вітринах"
               />
               <ScrollParallaxCard
-                src="/images/catalog/labels-roll-labels.jpg"
+                src=""
                 alt="Металізована золота етикетка"
                 title="Металізована золота етикетка"
                 sub="Тиснення фольгою для брендової продукції"
               />
               <ScrollParallaxCard
-                src="/images/products/alfa-omega-sticker-sheets.jpg"
+                src=""
                 alt="Багатоколірна контурна емблема"
                 title="Багатоколірна контурна емблема"
                 sub="Точна плотерна висічка складної форми"
@@ -760,25 +760,25 @@ export default function CapabilitiesPage() {
             {/* Зразки продукції */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
               <ScrollParallaxCard
-                src="/images/capabilities/mockup-motor-oil.jpg"
+                src=""
                 alt="Сервісна регламентна наліпка"
                 title="Сервісна регламентна наліпка"
                 sub="Маслостійка основа з полями під запис"
               />
               <ScrollParallaxCard
-                src="/images/capabilities/mockup-automotive-fluid.jpg"
+                src=""
                 alt="Технічна наліпка для автоіндустрії"
                 title="Технічна наліпка для автоіндустрії"
                 sub="Стійкість до агресивних рідин та тертя"
               />
               <ScrollParallaxCard
-                src="/images/catalog/labels-stickers.jpg"
+                src=""
                 alt="Широкоформатна етикетка для пластику"
                 title="Широкоформатна етикетка для пластику"
                 sub="Посилена адгезія до боксів та контейнерів"
               />
               <ScrollParallaxCard
-                src="/images/branding/cosmetics-natural-line.jpg"
+                src=""
                 alt="Спеціалізована маркувальна смуга"
                 title="Спеціалізована маркувальна смуга"
                 sub="Для флаконів, тубусів та косметичних засобів"
@@ -832,21 +832,21 @@ export default function CapabilitiesPage() {
             {/* Зразки продукції */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <ScrollParallaxCard
-                src="/images/products/alfa-omega-craft-bag.jpg"
+                src=""
                 alt="Брендований крафтовий пакет"
                 title="Брендований крафтовий пакет"
                 sub="Цупкий крафт-папір • Кручені ручки"
                 aspect="aspect-[3/4]"
               />
               <ScrollParallaxCard
-                src="/images/branding/carton-dieline-packaging.jpg"
+                src=""
                 alt="Фармацевтична коробка та розгортка"
                 title="Фармацевтична коробка та розгортка"
                 sub="Точне фальцювання • Замкові клапани"
                 aspect="aspect-[3/4]"
               />
               <ScrollParallaxCard
-                src="/images/products/alfa-omega-rigid-box.jpg"
+                src=""
                 alt="Преміальне картонне пакування"
                 title="Преміальне картонне пакування"
                 sub="Матова тактильна поверхня для продукції"

@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description:
       "Понад 30 виробничих категорій поліграфії замкнутого циклу у Вінниці. Швидкий розрахунок тиражу від менеджера.",
     url: "https://edelvin.com.ua/catalog",
-    images: ["/images/cases/luxury-restaurant-menu.jpg"],
+    images: ["/images/capabilities/facility-building.jpg"],
   },
 };
 

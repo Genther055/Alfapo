@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     url: "https://edelvin.com.ua/capabilities",
     images: [
       {
-        url: "/images/book/image2.png",
+        url: "/images/capabilities/facility-building.jpg",
         width: 1200,
         height: 630,
         alt: "Виробничий комплекс ТОВ «Альфа і Омега»",

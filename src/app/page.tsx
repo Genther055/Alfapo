@@ -398,7 +398,7 @@ export default function HomePage() {
             >
               <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[280px] overflow-hidden bg-[#F4F0E8]">
                 <Image
-                  src="/images/seasonal/wellbeing-spotlight.jpg"
+                  src=""
                   alt="Набір карток вдячності «Дякую» для команди та Wellbeing"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 40vw, 25vw"
@@ -522,7 +522,7 @@ export default function HomePage() {
               <div className="space-y-5 group">
                 <div className="relative aspect-[4/3] bg-[#FAF8F4] overflow-hidden">
                   <Image
-                    src="/images/products/stationery-mockup.jpg"
+                    src=""
                     alt="Фірмова продукція та пакування Альфа і Омега"
                     fill
                     className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
@@ -544,7 +544,7 @@ export default function HomePage() {
               <div className="space-y-5 group">
                 <div className="relative aspect-[4/3] bg-[#FAF8F4] overflow-hidden">
                   <Image
-                    src="/images/catalog/labels-roll-labels.jpg"
+                    src=""
                     alt="Поліпропіленові рулонні етикетки для ліній розливу"
                     fill
                     className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
@@ -566,7 +566,7 @@ export default function HomePage() {
               <div className="space-y-5 group">
                 <div className="relative aspect-[4/3] bg-[#FAF8F4] overflow-hidden">
                   <Image
-                    src="/images/branding/carton-dieline-packaging.jpg"
+                    src=""
                     alt="Пакування та індивідуальні розгортки коробок"
                     fill
                     className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
@@ -615,7 +615,7 @@ export default function HomePage() {
                 tag: "Soft-Touch & Оксамит",
                 title: "Тактильні покриття",
                 desc: "Оксамитова ламінація, глибокі матові поверхні та преміальні кашировані бокси.",
-                image: "/images/products/square/alfa-omega-rigid-box.jpg",
+                image: "",
                 href: "/catalog/kashering",
               },
               {
@@ -629,7 +629,7 @@ export default function HomePage() {
                 tag: "Поліпропілен PP",
                 title: "Стійкі плівки та висічка",
                 desc: "Вологостійкі та олієстійкі рулонні етикетки з прецизійним контуром для автоматичних ліній.",
-                image: "/images/catalog/labels-roll-labels.jpg",
+                image: "",
                 href: "/catalog/roll-labels",
               },
             ].map((mat, idx) => (
