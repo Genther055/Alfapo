@@ -177,7 +177,7 @@ export default function CatalogPage() {
                 {cluster.items.map((item) => (
                   <div
                     key={item.id}
-                    className="border border-slate-200/90 bg-white p-5 sm:p-6 flex flex-col justify-between shadow-xs hover:border-slate-950 hover:shadow-xl transition-all duration-300 group rounded-xs"
+                    className={`border border-slate-200/90 bg-white p-5 sm:p-6 flex flex-col justify-between shadow-xs hover:border-[#C8A962] hover:-translate-y-1 hover:shadow-xl transition-all duration-300 ease-out group rounded-xs ${!item.image && (!item.images || item.images.length === 0) ? "border-t-2 border-t-[#C8A962]/70" : ""}`}
                   >
                     <div>
                       {/* Зображення виробу або карусель варіантів */}
