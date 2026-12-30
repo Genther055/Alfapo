@@ -164,7 +164,7 @@ export default function ProductCarousel({
             className="w-[85vw] sm:w-[360px] md:w-[400px] shrink-0 snap-start flex flex-col justify-between bg-white border border-[#E8E2D7] hover:border-[#9F7E42] hover:shadow-[0_20px_40px_-16px_rgba(18,19,22,0.14)] transition-all duration-500 rounded-xs group overflow-hidden"
           >
             {/* Зображення */}
-            {item.link ? (
+            {item.image && (item.link ? (
               <Link
                 href={item.link}
                 className={`block relative ${getAspectClass()} w-full bg-[#FAF8F4] overflow-hidden`}
@@ -187,7 +187,7 @@ export default function ProductCarousel({
                   className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                 />
               </div>
-            )}
+            ))}
 
             {/* Текстовий контент картки */}
             <div className="p-5 sm:p-6 flex flex-col flex-1 justify-between">

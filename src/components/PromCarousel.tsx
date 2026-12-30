@@ -191,15 +191,17 @@ export default function PromCarousel({
           >
             <div className="w-[152px] sm:w-[172px] md:w-[188px] shrink-0 bg-white border border-[#E8E2D7] hover:border-[#9F7E42] hover:shadow-[0_18px_36px_-14px_rgba(18,19,22,0.16)] hover:-translate-y-1.5 transition-all duration-500 ease-out rounded-xs p-2.5 flex flex-col items-center justify-between text-center group cursor-pointer h-full">
               {/* Фото товару */}
-              <div className="w-full aspect-square relative mb-3 rounded-xs overflow-hidden bg-[#FAF8F4]">
-                <Image
-                  src={item.image}
-                  alt={item.title}
-                  fill
-                  sizes="(max-width: 640px) 152px, (max-width: 768px) 172px, 188px"
-                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                />
-              </div>
+              {item.image && (
+                <div className="w-full aspect-square relative mb-3 rounded-xs overflow-hidden bg-[#FAF8F4]">
+                  <Image
+                    src={item.image}
+                    alt={item.title}
+                    fill
+                    sizes="(max-width: 640px) 152px, (max-width: 768px) 172px, 188px"
+                    className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                  />
+                </div>
+              )}
 
               {/* Повна назва без обрізання */}
               <div className="w-full min-h-[3rem] flex items-center justify-center px-1">
