@@ -80,17 +80,19 @@ function ScrollParallaxCard({
     <ScrollFadeIn className="h-full">
       <div
         ref={cardRef}
-        className="bg-white border border-slate-200 hover:border-slate-950 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 p-6 sm:p-7 flex flex-col justify-between group rounded-xs h-full"
+        className={`bg-white border border-slate-200 hover:border-[#C8A962] hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 p-6 sm:p-7 flex flex-col justify-between group rounded-xs h-full ${!src ? "border-t-2 border-t-[#C8A962]/70" : ""}`}
       >
-        <div className={`relative ${aspect} bg-white overflow-hidden border border-slate-100 flex items-center justify-center p-3 mb-6`}>
-          <Image
-            src={src}
-            alt={alt}
-            fill
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-            className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-          />
-        </div>
+        {src && (
+          <div className={`relative ${aspect} bg-white overflow-hidden border border-slate-100 flex items-center justify-center p-3 mb-6`}>
+            <Image
+              src={src}
+              alt={alt}
+              fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+            />
+          </div>
+        )}
         <div>
           <h3 className="font-serif text-2xl sm:text-[26px] text-slate-950 block leading-snug group-hover:text-edelvin-blue transition-colors">
             {title}

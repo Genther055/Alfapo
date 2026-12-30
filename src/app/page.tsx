@@ -396,16 +396,7 @@ export default function HomePage() {
               href="#direct-contact"
               className="group relative grid grid-cols-1 sm:grid-cols-12 overflow-hidden rounded-xs border border-[#E8E2D7] bg-white hover:border-[#9F7E42] hover:shadow-[0_20px_40px_-16px_rgba(18,19,22,0.12)] transition-all duration-500 h-full"
             >
-              <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:min-h-[280px] overflow-hidden bg-[#F4F0E8]">
-                <Image
-                  src=""
-                  alt="Набір карток вдячності «Дякую» для команди та Wellbeing"
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 40vw, 25vw"
-                  className="object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out"
-                />
-              </div>
-              <div className="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-5">
+              <div className="sm:col-span-12 p-6 sm:p-8 flex flex-col justify-between gap-5 border-t-2 border-t-[#C8A962]/70">
                 <div className="space-y-3">
                   <h2 className="font-serif text-2xl sm:text-[30px] font-light text-[#101215] leading-snug group-hover:text-[#9F7E42] transition-colors duration-300">
                     Підтримка, яку відчувають щодня
@@ -519,16 +510,8 @@ export default function HomePage() {
             
             {/* Кейс 1: Представницька поліграфія та упаковка */}
             <ScrollFadeIn delay={0}>
-              <div className="space-y-5 group">
-                <div className="relative aspect-[4/3] bg-[#FAF8F4] overflow-hidden">
-                  <Image
-                    src=""
-                    alt="Фірмова продукція та пакування Альфа і Омега"
-                    fill
-                    className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
-                  />
-                </div>
-                <div className="space-y-2">
+              <div className="p-6 sm:p-8 bg-white border border-[#E8E2D7] border-t-2 border-t-[#C8A962]/70 hover:border-[#9F7E42] hover:-translate-y-1 hover:shadow-lg transition-all duration-300 group h-full">
+                <div className="space-y-3">
                   <h4 className="font-serif text-2xl sm:text-3xl font-light text-[#101215] group-hover:text-[#9F7E42] transition-colors">
                     Фірмові пакети, коробки та розгортки
                   </h4>
@@ -541,16 +524,8 @@ export default function HomePage() {
 
             {/* Кейс 2: Промислова рулонна етикетка */}
             <ScrollFadeIn delay={80}>
-              <div className="space-y-5 group">
-                <div className="relative aspect-[4/3] bg-[#FAF8F4] overflow-hidden">
-                  <Image
-                    src=""
-                    alt="Поліпропіленові рулонні етикетки для ліній розливу"
-                    fill
-                    className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
-                  />
-                </div>
-                <div className="space-y-2">
+              <div className="p-6 sm:p-8 bg-white border border-[#E8E2D7] border-t-2 border-t-[#C8A962]/70 hover:border-[#9F7E42] hover:-translate-y-1 hover:shadow-lg transition-all duration-300 group h-full">
+                <div className="space-y-3">
                   <h4 className="font-serif text-2xl sm:text-3xl font-light text-[#101215] group-hover:text-[#9F7E42] transition-colors">
                     Рулонні етикетки для ліній розливу
                   </h4>
@@ -563,16 +538,8 @@ export default function HomePage() {
 
             {/* Кейс 3: Конструкторські коробки та розгортки */}
             <ScrollFadeIn delay={160}>
-              <div className="space-y-5 group">
-                <div className="relative aspect-[4/3] bg-[#FAF8F4] overflow-hidden">
-                  <Image
-                    src=""
-                    alt="Пакування та індивідуальні розгортки коробок"
-                    fill
-                    className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
-                  />
-                </div>
-                <div className="space-y-2">
+              <div className="p-6 sm:p-8 bg-white border border-[#E8E2D7] border-t-2 border-t-[#C8A962]/70 hover:border-[#9F7E42] hover:-translate-y-1 hover:shadow-lg transition-all duration-300 group h-full">
+                <div className="space-y-3">
                   <h4 className="font-serif text-2xl sm:text-3xl font-light text-[#101215] group-hover:text-[#9F7E42] transition-colors">
                     Коробки з висічкою та розгортки
                   </h4>
