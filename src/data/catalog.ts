@@ -376,7 +376,7 @@ export const HOME_CAROUSEL_ITEMS: CarouselItem[] = [
     title: "Серійні етикетки для скляної тари різного об'єму",
     subtitle: "Масштабування дизайну від мініатюр до пляшок 1 л",
     category: "Олії та делікатеси",
-    image: "/images/capabilities/mockup-food-retail.jpg",
+    image: "",
     description: "Пропорційне масштабування етикеток під будь-який діаметр скляної пляшки з жиростійким покриттям.",
     badge: "Серійний друк",
     link: "/catalog/home-olive-line",

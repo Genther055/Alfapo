@@ -98,20 +98,22 @@ export default async function ProductDetailPage({ params }: PageProps) {
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start pb-16 border-b border-slate-200">
           
           {/* Фотографія виробу або інтерактивна галерея варіантів */}
-          <div className="lg:col-span-6 space-y-4">
-            <ProductImageGallery
-              images={product.images && product.images.length > 0 ? product.images : [productImage]}
-              alt={product.name}
-              fit={product.images && product.images.length > 1 ? "contain" : "cover"}
-            />
-            <div className="flex items-center justify-between text-xs font-sans text-slate-500 pt-1 max-w-[640px]">
-              <span>ТОВ «Альфа і Омега» • Виробничий комплекс у Вінниці</span>
-              <span>Сертифікований друк ISO</span>
+          {((product.images && product.images.length > 0) || Boolean(productImage)) && (
+            <div className="lg:col-span-6 space-y-4">
+              <ProductImageGallery
+                images={product.images && product.images.length > 0 ? product.images : [productImage]}
+                alt={product.name}
+                fit={product.images && product.images.length > 1 ? "contain" : "cover"}
+              />
+              <div className="flex items-center justify-between text-xs font-sans text-slate-500 pt-1 max-w-[640px]">
+                <span>ТОВ «Альфа і Омега» • Виробничий комплекс у Вінниці</span>
+                <span>Сертифікований друк ISO</span>
+              </div>
             </div>
-          </div>
+          )}
 
           {/* Опис та технічні параметри виробу */}
-          <div className="lg:col-span-6 space-y-6">
+          <div className={`${(product.images && product.images.length > 0) || Boolean(productImage) ? "lg:col-span-6" : "lg:col-span-10 lg:col-start-2 border-t-2 border-t-[#C8A962]/70 pt-6"} space-y-6`}>
             <div>
               <span className="font-sans text-xs font-bold text-edelvin-blue uppercase tracking-[0.25em] block mb-2">
                 {currentCluster?.title || "ПОЛІГРАФІЯ ВІД ВИРОБНИКА"}
