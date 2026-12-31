@@ -8,10 +8,11 @@ import {
   ALL_SHOP_BOOKS,
   BESTSELLERS_BOOKS_ITEMS,
   BookItem,
+  DIDACTICS_ITEMS,
   KORNII_BOOKS_ITEMS,
 } from "@/data/shopData";
 
-type TabKey = "all" | "kornii" | "bestsellers";
+type TabKey = "all" | "kornii" | "bestsellers" | "didactics";
 
 function BookCard({ book }: { book: BookItem }) {
   return (
@@ -99,17 +100,30 @@ export default function ShopPage() {
     );
   }, [q]);
 
+  const filteredDidactics = useMemo(() => {
+    if (!q) return DIDACTICS_ITEMS;
+    return DIDACTICS_ITEMS.filter(
+      (d) =>
+        d.title.toLowerCase().includes(q) ||
+        d.category.toLowerCase().includes(q) ||
+        d.desc.toLowerCase().includes(q)
+    );
+  }, [q]);
+
   const totalMatches =
     activeTab === "kornii"
       ? filteredKornii.length
       : activeTab === "bestsellers"
       ? filteredBestsellers.length
-      : filteredKornii.length + filteredBestsellers.length;
+      : activeTab === "didactics"
+      ? filteredDidactics.length
+      : filteredKornii.length + filteredBestsellers.length + filteredDidactics.length;
 
   const tabs: { key: TabKey; label: string; count: number }[] = [
     { key: "all", label: "Усі книги", count: ALL_SHOP_BOOKS.length },
     { key: "kornii", label: "Дара Корній", count: KORNII_BOOKS_ITEMS.length },
     { key: "bestsellers", label: "Бестселери", count: BESTSELLERS_BOOKS_ITEMS.length },
+    { key: "didactics", label: "Дидактика", count: DIDACTICS_ITEMS.length },
   ];
 
   // 3 візуальні акценти для вітрини у верхньому блоці
@@ -383,6 +397,67 @@ export default function ShopPage() {
               <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
                 {filteredBestsellers.map((book) => (
                   <BookCard key={book.id} book={book} />
+                ))}
+              </div>
+            </section>
+          )}
+
+        {/* ПОЛИЦЯ 3: ДИДАКТИКА */}
+        {(activeTab === "all" || activeTab === "didactics") &&
+          filteredDidactics.length > 0 && (
+            <section id="didactics" className="scroll-mt-28 mt-16">
+              <div className="mb-8 sm:mb-10">
+                <h2 className="font-serif text-3xl sm:text-5xl font-light text-[#141619] leading-tight">
+                  Дидактика
+                </h2>
+                <p className="font-sans text-sm sm:text-base text-slate-500 font-light mt-2 max-w-2xl">
+                  Навчальні колекції, гербарії та наочні посібники для шкіл і закладів освіти.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+                {filteredDidactics.map((item) => (
+                  <div
+                    key={item.id}
+                    className={`flex flex-col justify-between bg-white rounded-2xl p-4 border border-[#EFECE6] hover:border-[#C8A962] hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-20px_rgba(16,18,21,0.14)] transition-all duration-500 ease-out group ${!item.image ? "border-t-2 border-t-[#C8A962]/70" : ""}`}
+                  >
+                    <div>
+                      {item.image && (
+                        <div className="relative aspect-[4/3] w-full rounded-xl bg-[#FAF8F4] overflow-hidden mb-4">
+                          <Image
+                            src={item.image}
+                            alt={item.title}
+                            fill
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 33vw, 290px"
+                            className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
+                          />
+                        </div>
+                      )}
+                      <span className="font-sans text-[11px] text-[#9F7E42] block mb-1">
+                        {item.category}
+                      </span>
+                      <h3 className="font-serif text-lg sm:text-[20px] font-normal text-[#141619] leading-[1.25] group-hover:text-[#9F7E42] transition-colors">
+                        {item.title}
+                      </h3>
+                      {item.size && (
+                        <p className="font-sans text-[11.5px] text-slate-400 mt-1">
+                          {item.size}
+                        </p>
+                      )}
+                      <p className="font-sans text-xs text-slate-600 mt-2.5 leading-relaxed line-clamp-4">
+                        {item.desc}
+                      </p>
+                    </div>
+
+                    <div className="mt-4 pt-3 border-t border-[#F4F0E8] flex items-center justify-between gap-2">
+                      <span className="font-sans text-base font-semibold text-[#141619]">
+                        {item.price.toLocaleString("uk-UA")} ₴
+                      </span>
+                      <span className="font-sans text-[11px] text-slate-400">
+                        В наявності
+                      </span>
+                    </div>
+                  </div>
                 ))}
               </div>
             </section>
